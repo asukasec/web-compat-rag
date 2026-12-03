@@ -1,0 +1,152 @@
+[
+  {
+    "feature": "css.selectors.has",
+    "browser": "safari",
+    "version_added": "15.4",
+    "page": "web/css/reference/selectors/_colon_has",
+    "zh_source": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/selectors/_colon_has/index.md",
+    "bcd_source": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/selectors/has.json",
+    "bcd_pointer": "/css/selectors/has/__compat/support/safari",
+    "question": "桌面 Safari 从哪个版本开始支持 CSS 选择器 :has()？",
+    "answer": "桌面 Safari 从 15.4 开始支持 CSS 选择器 :has()。",
+    "gold": {
+      "status": "supported",
+      "version_added": "15.4"
+    }
+  },
+  {
+    "feature": "css.selectors.has",
+    "browser": "firefox",
+    "version_added": "121",
+    "page": "web/css/reference/selectors/_colon_has",
+    "zh_source": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/selectors/_colon_has/index.md",
+    "bcd_source": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/selectors/has.json",
+    "bcd_pointer": "/css/selectors/has/__compat/support/firefox",
+    "question": "桌面 Firefox 从哪个版本开始支持 CSS 选择器 :has()？",
+    "answer": "桌面 Firefox 从 121 开始支持 CSS 选择器 :has()。",
+    "gold": {
+      "status": "supported",
+      "version_added": "121"
+    }
+  },
+  {
+    "feature": "html.elements.dialog",
+    "browser": "chrome",
+    "version_added": "37",
+    "page": "web/html/reference/elements/dialog",
+    "zh_source": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/elements/dialog/index.md",
+    "bcd_source": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/dialog.json",
+    "bcd_pointer": "/html/elements/dialog/__compat/support/chrome",
+    "question": "桌面 Chrome 从哪个版本开始支持 HTML 元素 <dialog>？",
+    "answer": "桌面 Chrome 从 37 开始支持 HTML 元素 <dialog>。",
+    "gold": {
+      "status": "supported",
+      "version_added": "37"
+    }
+  },
+  {
+    "feature": "api.AbortController",
+    "browser": "firefox",
+    "version_added": "57",
+    "page": "web/api/abortcontroller",
+    "zh_source": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/abortcontroller/index.md",
+    "bcd_source": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/AbortController.json",
+    "bcd_pointer": "/api/AbortController/__compat/support/firefox",
+    "question": "桌面 Firefox 从哪个版本开始支持 Web API AbortController？",
+    "answer": "桌面 Firefox 从 57 开始支持 Web API AbortController。",
+    "gold": {
+      "status": "supported",
+      "version_added": "57"
+    }
+  },
+  {
+    "feature": "javascript.builtins.Promise.all",
+    "browser": "safari",
+    "version_added": "8",
+    "page": "web/javascript/reference/global_objects/promise/all",
+    "zh_source": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/promise/all/index.md",
+    "bcd_source": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Promise.json",
+    "bcd_pointer": "/javascript/builtins/Promise/all/__compat/support/safari",
+    "question": "桌面 Safari 从哪个版本开始支持 JavaScript 内置特性 Promise.all？",
+    "answer": "桌面 Safari 从 8 开始支持 JavaScript 内置特性 Promise.all。",
+    "gold": {
+      "status": "supported",
+      "version_added": "8"
+    }
+  },
+  {
+    "feature": "css.properties.display",
+    "browser": "chrome",
+    "version_added": "1",
+    "page": "web/css/reference/properties/display",
+    "zh_source": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/properties/display/index.md",
+    "bcd_source": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/properties/display.json",
+    "bcd_pointer": "/css/properties/display/__compat/support/chrome",
+    "question": "桌面 Chrome 从哪个版本开始支持 CSS 属性 display？",
+    "answer": "桌面 Chrome 从 1 开始支持 CSS 属性 display。",
+    "gold": {
+      "status": "supported",
+      "version_added": "1"
+    }
+  },
+  {
+    "feature": "javascript.builtins.Array.from",
+    "browser": "chrome",
+    "version_added": "45",
+    "page": "web/javascript/reference/global_objects/array/from",
+    "zh_source": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/array/from/index.md",
+    "bcd_source": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Array.json",
+    "bcd_pointer": "/javascript/builtins/Array/from/__compat/support/chrome",
+    "question": "桌面 Chrome 从哪个版本开始支持 JavaScript 内置特性 Array.from？",
+    "answer": "桌面 Chrome 从 45 开始支持 JavaScript 内置特性 Array.from。",
+    "gold": {
+      "status": "supported",
+      "version_added": "45"
+    }
+  },
+  {
+    "feature": "api.HTMLAnchorElement.search",
+    "browser": "safari",
+    "version_added": "1",
+    "page": "web/api/htmlanchorelement/search",
+    "zh_source": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/htmlanchorelement/search/index.md",
+    "bcd_source": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/HTMLAnchorElement.json",
+    "bcd_pointer": "/api/HTMLAnchorElement/search/__compat/support/safari",
+    "question": "桌面 Safari 从哪个版本开始支持 Web API HTMLAnchorElement.search？",
+    "answer": "桌面 Safari 从 1 开始支持 Web API HTMLAnchorElement.search。",
+    "gold": {
+      "status": "supported",
+      "version_added": "1"
+    }
+  },
+  {
+    "feature": "api.Element",
+    "browser": "chrome",
+    "version_added": "1",
+    "page": "web/api/element",
+    "zh_source": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/element/index.md",
+    "bcd_source": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/Element.json",
+    "bcd_pointer": "/api/Element/__compat/support/chrome",
+    "question": "桌面 Chrome 从哪个版本开始支持 Web API Element？",
+    "answer": "桌面 Chrome 从 1 开始支持 Web API Element。",
+    "gold": {
+      "status": "supported",
+      "version_added": "1"
+    }
+  },
+  {
+    "feature": "api.ToggleEvent",
+    "browser": "safari",
+    "version_added": "17",
+    "page": "web/api/toggleevent",
+    "zh_source": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/toggleevent/index.md",
+    "bcd_source": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/ToggleEvent.json",
+    "bcd_pointer": "/api/ToggleEvent/__compat/support/safari",
+    "question": "桌面 Safari 从哪个版本开始支持 Web API ToggleEvent？",
+    "answer": "桌面 Safari 从 17 开始支持 Web API ToggleEvent。",
+    "gold": {
+      "status": "supported",
+      "version_added": "17"
+    }
+  }
+]

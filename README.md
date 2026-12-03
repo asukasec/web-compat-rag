@@ -1,0 +1,96 @@
+# Web 浏览器兼容性多轮问答系统
+
+2026 年方向 01，PR 1 数据交付。用 MDN 简体中文说明定位 Web 特性，再从同一特性的 BCD 桌面浏览器记录生成最低支持版本题。数据层仅用 Python 标准库，服务器实测 Python 3.13.9。长输入试验使用单独的已有推理环境。
+
+| 统计口径 | 特性 × 桌面浏览器 | 特性 | 中文页 |
+|---|---:|---:|---:|
+| 交接包历史值 | 12,985 | 4,908 | 4,377 |
+| 服务器复跑旧口径 | 12,985 | 4,908 | 4,377 |
+| 按中文页面 slug 匹配 | 13,222 | 5,005 | 4,468 |
+| 新增 | 237 | 97 | 91 |
+
+共 13,222 道不同事实的中文题，Chrome 4,708 道、Firefox 4,223 道、Safari 4,291 道。开发集 10,739 题（3,593 页），测试集 2,483 题（875 页），重叠 0 页。十个开发集实例的中英文来源与版本已逐条复核。[十题与来源](reports/examples.md) · [完整统计](data/stats.json) · [校验报告](reports/validation.json)
+
+## 本地复现
+
+在本项目根目录运行。离线小样本随代码提供。下列前两条命令无需网络或原始归档。
+
+```bash
+python3 -m unittest discover -s tests -v
+python3 scripts/build.py --sample
+
+python3 scripts/snapshots.py --with-source
+python3 scripts/build.py
+python3 scripts/validate.py
+```
+
+下载器固定归档内容，已缓存文件也会复核 SHA-256。前两个包用于生成，第三个仅用于把样例与 Git 标签下的独立源文件核对。网络不可用时，从保存了原始包的机器拷贝以下文件，保持文件名，指定本地目录。缺件时下载器逐项报告文件、来源和预期路径。校验失败时须核对输入。[输入及输出 SHA-256 清单](data/manifest.json) · [Git 标签归档 SHA-256](reports/validation.json)
+
+```text
+browser-compat-data-8.1.11.tgz
+translated-content-5aa44e5cb2dd8f50315c23eedb978693dc21b9e4.tar.gz
+bcd-source-v8.1.11.tar.gz
+```
+
+```bash
+python3 scripts/snapshots.py --offline --with-source --inputs /path/to/archives
+python3 scripts/build.py --inputs /path/to/archives
+python3 scripts/validate.py --inputs /path/to/archives
+```
+
+要检查确定性，可另选输出目录重建。固定输入与本机 Python/zlib 下，所有 JSON 与压缩文件均逐字节相同。小样本的输出另存于 `scratch/sample/`。需要重新提取样本时运行 `python3 scripts/sample.py`。
+
+```bash
+python3 scripts/build.py --output scratch/rebuild
+diff -qr data scratch/rebuild
+```
+
+## 筛选、证据与划分
+
+1. 从 npm 包的 `package/data.json` 遍历 `css、api、javascript、html`。只访问 `chrome、firefox、safari` 三个桌面键。对 BCD 的 `mdn_url` 取 `/docs/` 后的路径，URL 解码并转小写。旧口径直接匹配中文源文件目录。改进口径读取固定提交下 6,008 个 `files/zh-cn/web/**/index.md`，按 front matter 的 `slug` 找到实际目录，例如 `:has` 对应 `_colon_has`。保留正文 Markdown，去掉 front matter 和首尾空白。
+2. 仅收单一支持对象，`version_added` 必须为明确数字段字符串，额外字段只允许 `impl_url`、`release_date`。数组、开关、部分实现、附注、曾移除、前缀等记录均退出最低版本出题。统计中的 `no_mdn_url` 与 `no_chinese_page` 单位为特性，其余分类单位为已匹配页面的特性与浏览器组合。数组统一归入 `multiple_statements`，详细条件保存在固定原始记录。
+3. `false` 表示明确不支持，`true` 表示已支持但起始版本未知，`null` 或缺项表示证据未知；上界单列。例如桌面 Safari 的 `Node.baseURI` 是 `≤4`，只能说至迟在 4 已支持，确切起始版未知。测试还覆盖数字段比较和移动端同名记录。[中文说明](https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/node/baseuri/index.md) · [原始支持记录](https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/Node.json)
+4. 每个特性 × 浏览器只出一道题，同时检查题面唯一。页键取源文件相对目录，用 SHA-256 十六进制前 8 位对 5 取模，余数 0 进测试，其余进开发。相同页下所有特性共享划分。检索输入白名单仅含原文与版本事实两份文件；后续建向量索引按清单读取。测试题与标准答案只保存在 QA 分区，演示样例取自开发集。
+5. 每题随附固定提交中文页链接、固定标签的 BCD 源文件链接及 JSON Pointer。定位浏览器记录时，在源文件或 `package/data.json` 中按指针逐级取值。例：`/css/selectors/has/__compat/support/safari`。GitHub 文件链接和文件内指针分别保存。
+
+## 数据文件与评分
+
+| 路径 | 用途 |
+|---|---|
+| `data/qa/{dev,test}.jsonl.gz` | 每行含题面、中文标准答案、结构化 `gold`、特性、浏览器、版本、页键、双来源和指针 |
+| `data/corpus/pages.jsonl.gz` | 4,468 篇带来源的中文 Markdown 正文 |
+| `data/corpus/facts.jsonl.gz` | 13,222 条桌面版本事实和出处 |
+| `data/manifest.json` | 快照、来源 URL、SHA-256、生成命令、检索输入白名单与输出校验和 |
+| `data/stats.json`、`data/examples.json` | 按分类、浏览器、集合的统计，10 条带证据的完整题目 |
+| `tests/sample.json` | 从两个固定包提取的离线 BCD 记录与中文首段，按相同流程出题 |
+
+结构化评分接收 UTF-8 JSONL，每行用 `bcd_pointer` 标识题目，`status` 与 `version_added` 表示预测。引用为中文页 URL 和“BCD 文件 URL + # + JSON Pointer”两个证据标识。版本按整数段比较，准确率的分母是整套题，缺答计错；引用按全套题算 micro-F1。重复或集合外的题号会报错。此处是数据接口，基线模型成绩在 PR 2 实测。
+
+```bash
+python3 scripts/score.py data/qa/dev.jsonl.gz predictions.jsonl
+```
+
+## 首次长输入实验
+
+本地 Qwen2.5-7B-Instruct，单张 RTX 3090，BF16，YaRN factor 4。将 `:has()` 中文说明、BCD 证据放在开头，接入 367 段真实中文 MDN 资料，末尾询问桌面 Safari 15.3 是否支持。Transformers 同进程推理，分块预填充共用同一 KV cache。记录每次 forward 的实际输入长度，并读取首次解码前的缓存长度。
+
+| 输出上限 | 实收输入 | 输入截断 | 推理耗时 | 实际输出与核查 |
+|---:|---:|---|---:|---|
+| 96 | 35,817 tokens | 无 | 20.324 秒 | 96 tokens，版本正确，引用写到一半 |
+| 256 | 35,817 tokens | 无 | 22.383 秒 | 180 tokens，自然结束；答 15.3 不支持、最低 15.4，两个出处均正确 |
+
+耗时含预填充和解码，权重加载分别另耗 24.550 秒、5.305 秒。两次输入的 token ID 哈希一致。这两次只覆盖证据在开头的情形。[首轮原始回答](reports/long-input-first.json) · [复测原始回答](reports/long-input.json)
+
+在支持 CUDA 的宿主机运行。脚本选用空闲显存至少 22,000 MiB 的空闲卡，只读取本地已有权重。此服务器的解释器和权重位置见运行记录。
+
+```bash
+MODEL_DIR=/path/to/Qwen2.5-7B-Instruct/snapshot
+python scripts/long_input.py --model "$MODEL_DIR" --max-new-tokens 96 --report reports/long-input-first.json
+python scripts/long_input.py --model "$MODEL_DIR" --max-new-tokens 256 --report reports/long-input.json
+```
+
+## 资料署名与交接
+
+中文正文及小样本摘自 MDN Web Docs 中文贡献者，保留页面路径、固定修订与原文链接。正文适用 CC BY-SA 2.5，代码示例依上游许可。BCD 数据由 MDN browser-compat-data 贡献者提供，采用 CC0 1.0。[中文资料许可与代码示例条款](https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/LICENSE.md) · [BCD 许可](https://github.com/mdn/browser-compat-data/blob/v8.1.11/LICENSE)
+
+[服务器环境和运行记录](reports/run.md) · [本地 PR 标题和正文](PR1.md)

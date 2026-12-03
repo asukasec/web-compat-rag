@@ -1,0 +1,121 @@
+{
+  "verified_qa": 13222,
+  "unique_questions": 13222,
+  "source_pages": 4468,
+  "splits": {
+    "dev": 10739,
+    "test": 2483
+  },
+  "overlapping_pages": 0,
+  "index_inputs": [
+    "corpus/pages.jsonl.gz",
+    "corpus/facts.jsonl.gz"
+  ],
+  "verified_outputs": 6,
+  "bcd_git_audit": {
+    "url": "https://codeload.github.com/mdn/browser-compat-data/tar.gz/refs/tags/v8.1.11",
+    "archive_sha256": "ce2970c1970744420dcdad59244f495d3202b0510cf0831e082f038661725e9a",
+    "examples": [
+      {
+        "question": "桌面 Safari 从哪个版本开始支持 CSS 选择器 :has()？",
+        "answer": "桌面 Safari 从 15.4 开始支持 CSS 选择器 :has()。",
+        "zh_source": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/selectors/_colon_has/index.md",
+        "bcd_source": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/selectors/has.json",
+        "bcd_pointer": "/css/selectors/has/__compat/support/safari",
+        "git_statement": {
+          "version_added": "15.4"
+        }
+      },
+      {
+        "question": "桌面 Firefox 从哪个版本开始支持 CSS 选择器 :has()？",
+        "answer": "桌面 Firefox 从 121 开始支持 CSS 选择器 :has()。",
+        "zh_source": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/selectors/_colon_has/index.md",
+        "bcd_source": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/selectors/has.json",
+        "bcd_pointer": "/css/selectors/has/__compat/support/firefox",
+        "git_statement": {
+          "version_added": "121"
+        }
+      },
+      {
+        "question": "桌面 Chrome 从哪个版本开始支持 HTML 元素 <dialog>？",
+        "answer": "桌面 Chrome 从 37 开始支持 HTML 元素 <dialog>。",
+        "zh_source": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/elements/dialog/index.md",
+        "bcd_source": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/dialog.json",
+        "bcd_pointer": "/html/elements/dialog/__compat/support/chrome",
+        "git_statement": {
+          "version_added": "37"
+        }
+      },
+      {
+        "question": "桌面 Firefox 从哪个版本开始支持 Web API AbortController？",
+        "answer": "桌面 Firefox 从 57 开始支持 Web API AbortController。",
+        "zh_source": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/abortcontroller/index.md",
+        "bcd_source": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/AbortController.json",
+        "bcd_pointer": "/api/AbortController/__compat/support/firefox",
+        "git_statement": {
+          "version_added": "57"
+        }
+      },
+      {
+        "question": "桌面 Safari 从哪个版本开始支持 JavaScript 内置特性 Promise.all？",
+        "answer": "桌面 Safari 从 8 开始支持 JavaScript 内置特性 Promise.all。",
+        "zh_source": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/promise/all/index.md",
+        "bcd_source": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Promise.json",
+        "bcd_pointer": "/javascript/builtins/Promise/all/__compat/support/safari",
+        "git_statement": {
+          "version_added": "8"
+        }
+      },
+      {
+        "question": "桌面 Chrome 从哪个版本开始支持 CSS 属性 display？",
+        "answer": "桌面 Chrome 从 1 开始支持 CSS 属性 display。",
+        "zh_source": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/properties/display/index.md",
+        "bcd_source": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/properties/display.json",
+        "bcd_pointer": "/css/properties/display/__compat/support/chrome",
+        "git_statement": {
+          "version_added": "1"
+        }
+      },
+      {
+        "question": "桌面 Chrome 从哪个版本开始支持 JavaScript 内置特性 Array.from？",
+        "answer": "桌面 Chrome 从 45 开始支持 JavaScript 内置特性 Array.from。",
+        "zh_source": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/array/from/index.md",
+        "bcd_source": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Array.json",
+        "bcd_pointer": "/javascript/builtins/Array/from/__compat/support/chrome",
+        "git_statement": {
+          "version_added": "45"
+        }
+      },
+      {
+        "question": "桌面 Safari 从哪个版本开始支持 Web API HTMLAnchorElement.search？",
+        "answer": "桌面 Safari 从 1 开始支持 Web API HTMLAnchorElement.search。",
+        "zh_source": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/htmlanchorelement/search/index.md",
+        "bcd_source": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/HTMLAnchorElement.json",
+        "bcd_pointer": "/api/HTMLAnchorElement/search/__compat/support/safari",
+        "git_statement": {
+          "version_added": "1"
+        }
+      },
+      {
+        "question": "桌面 Chrome 从哪个版本开始支持 Web API Element？",
+        "answer": "桌面 Chrome 从 1 开始支持 Web API Element。",
+        "zh_source": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/element/index.md",
+        "bcd_source": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/Element.json",
+        "bcd_pointer": "/api/Element/__compat/support/chrome",
+        "git_statement": {
+          "version_added": "1"
+        }
+      },
+      {
+        "question": "桌面 Safari 从哪个版本开始支持 Web API ToggleEvent？",
+        "answer": "桌面 Safari 从 17 开始支持 Web API ToggleEvent。",
+        "zh_source": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/toggleevent/index.md",
+        "bcd_source": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/ToggleEvent.json",
+        "bcd_pointer": "/api/ToggleEvent/__compat/support/safari",
+        "git_statement": {
+          "version_added": "17"
+        }
+      }
+    ]
+  }
+}

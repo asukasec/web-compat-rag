@@ -1,0 +1,455 @@
+{
+  "bcd": {
+    "css": {
+      "selectors": {
+        "has": {
+          "__compat": {
+            "description": "<code>:has()</code>",
+            "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:has",
+            "source_file": "css/selectors/has.json",
+            "spec_url": "https://drafts.csswg.org/selectors/#relational",
+            "status": {
+              "deprecated": false,
+              "experimental": false,
+              "standard_track": true
+            },
+            "support": {
+              "chrome": {
+                "version_added": "105"
+              },
+              "chrome_android": {
+                "version_added": "105"
+              },
+              "edge": {
+                "version_added": "105"
+              },
+              "firefox": {
+                "version_added": "121"
+              },
+              "firefox_android": {
+                "version_added": "121"
+              },
+              "ie": {
+                "version_added": false
+              },
+              "oculus": {
+                "version_added": "31.2"
+              },
+              "opera": {
+                "version_added": "91"
+              },
+              "opera_android": {
+                "version_added": "72"
+              },
+              "safari": {
+                "version_added": "15.4"
+              },
+              "safari_ios": {
+                "version_added": "15.4"
+              },
+              "samsunginternet_android": {
+                "version_added": "20.0"
+              },
+              "webview_android": {
+                "version_added": "105"
+              },
+              "webview_ios": {
+                "version_added": "15.4"
+              }
+            },
+            "tags": [
+              "web-features:has"
+            ]
+          }
+        }
+      },
+      "properties": {
+        "display": {
+          "__compat": {
+            "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/display",
+            "source_file": "css/properties/display.json",
+            "spec_url": [
+              "https://drafts.csswg.org/css-display/#the-display-properties",
+              "https://w3c.github.io/svgwg/svg2-draft/render.html#VisibilityControl"
+            ],
+            "status": {
+              "deprecated": false,
+              "experimental": false,
+              "standard_track": true
+            },
+            "support": {
+              "chrome": {
+                "version_added": "1"
+              },
+              "chrome_android": {
+                "version_added": "18"
+              },
+              "edge": {
+                "version_added": "12"
+              },
+              "firefox": {
+                "version_added": "1"
+              },
+              "firefox_android": {
+                "version_added": "4"
+              },
+              "ie": {
+                "version_added": "4"
+              },
+              "oculus": {
+                "version_added": "5.0"
+              },
+              "opera": {
+                "version_added": "7"
+              },
+              "opera_android": {
+                "version_added": "10.1"
+              },
+              "safari": {
+                "version_added": "1"
+              },
+              "safari_ios": {
+                "version_added": "1"
+              },
+              "samsunginternet_android": {
+                "version_added": "1.0"
+              },
+              "webview_android": {
+                "version_added": "4.4"
+              },
+              "webview_ios": {
+                "version_added": "1"
+              }
+            },
+            "tags": [
+              "web-features:display"
+            ]
+          }
+        }
+      }
+    },
+    "api": {
+      "Node": {
+        "baseURI": {
+          "__compat": {
+            "mdn_url": "https://developer.mozilla.org/docs/Web/API/Node/baseURI",
+            "source_file": "api/Node.json",
+            "spec_url": "https://dom.spec.whatwg.org/#ref-for-dom-node-baseuri①",
+            "status": {
+              "deprecated": false,
+              "experimental": false,
+              "standard_track": true
+            },
+            "support": {
+              "chrome": {
+                "version_added": "1"
+              },
+              "chrome_android": {
+                "version_added": "18"
+              },
+              "edge": {
+                "version_added": "12"
+              },
+              "firefox": {
+                "version_added": "1"
+              },
+              "firefox_android": {
+                "version_added": "4"
+              },
+              "ie": {
+                "version_added": false
+              },
+              "oculus": {
+                "version_added": "5.0"
+              },
+              "opera": {
+                "version_added": "≤12.1"
+              },
+              "opera_android": {
+                "version_added": "≤12.1"
+              },
+              "safari": {
+                "version_added": "≤4"
+              },
+              "safari_ios": {
+                "version_added": "1"
+              },
+              "samsunginternet_android": {
+                "version_added": "1.0"
+              },
+              "webview_android": {
+                "version_added": "4.4"
+              },
+              "webview_ios": {
+                "version_added": "1"
+              }
+            },
+            "tags": [
+              "web-features:dom"
+            ]
+          }
+        }
+      },
+      "AbortController": {
+        "__compat": {
+          "mdn_url": "https://developer.mozilla.org/docs/Web/API/AbortController",
+          "source_file": "api/AbortController.json",
+          "spec_url": "https://dom.spec.whatwg.org/#interface-abortcontroller",
+          "status": {
+            "deprecated": false,
+            "experimental": false,
+            "standard_track": true
+          },
+          "support": {
+            "bun": {
+              "version_added": "1.0.0"
+            },
+            "chrome": {
+              "version_added": "66"
+            },
+            "chrome_android": {
+              "version_added": "66"
+            },
+            "deno": {
+              "version_added": "1.0"
+            },
+            "edge": {
+              "version_added": "16"
+            },
+            "firefox": {
+              "version_added": "57"
+            },
+            "firefox_android": {
+              "version_added": "57"
+            },
+            "ie": {
+              "version_added": false
+            },
+            "nodejs": {
+              "version_added": "14.17.0"
+            },
+            "oculus": {
+              "version_added": "5.0"
+            },
+            "opera": {
+              "version_added": "53"
+            },
+            "opera_android": {
+              "version_added": "47"
+            },
+            "safari": [
+              {
+                "version_added": "12.1"
+              },
+              {
+                "notes": "Even though <code>window.AbortController</code> is defined, it doesn't really abort <code>fetch</code> requests. See <a href=\"https://webkit.org/b/174980\">bug 174980</a>.",
+                "partial_implementation": true,
+                "version_added": "11.1",
+                "version_last": "12",
+                "version_removed": "12.1"
+              }
+            ],
+            "safari_ios": [
+              {
+                "version_added": "12.2"
+              },
+              {
+                "notes": "Even though <code>window.AbortController</code> is defined, it doesn't really abort <code>fetch</code> requests. See <a href=\"https://webkit.org/b/174980\">bug 174980</a>.",
+                "partial_implementation": true,
+                "version_added": "11.3",
+                "version_last": "12",
+                "version_removed": "12.2"
+              }
+            ],
+            "samsunginternet_android": {
+              "version_added": "9.0"
+            },
+            "webview_android": {
+              "version_added": "66"
+            },
+            "webview_ios": [
+              {
+                "version_added": "12.2"
+              },
+              {
+                "notes": "Even though <code>window.AbortController</code> is defined, it doesn't really abort <code>fetch</code> requests. See <a href=\"https://webkit.org/b/174980\">bug 174980</a>.",
+                "partial_implementation": true,
+                "version_added": "11.3",
+                "version_last": "12",
+                "version_removed": "12.2"
+              }
+            ]
+          },
+          "tags": [
+            "web-features:aborting"
+          ]
+        }
+      }
+    },
+    "javascript": {
+      "builtins": {
+        "Promise": {
+          "all": {
+            "__compat": {
+              "description": "<code>all()</code>",
+              "mdn_url": "https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Promise/all",
+              "source_file": "javascript/builtins/Promise.json",
+              "spec_url": "https://tc39.es/ecma262/multipage/control-abstraction-objects.html#sec-promise.all",
+              "status": {
+                "deprecated": false,
+                "experimental": false,
+                "standard_track": true
+              },
+              "support": {
+                "bun": {
+                  "version_added": "1.0.0"
+                },
+                "chrome": {
+                  "version_added": "32"
+                },
+                "chrome_android": {
+                  "version_added": "32"
+                },
+                "deno": {
+                  "version_added": "1.0"
+                },
+                "edge": {
+                  "version_added": "12"
+                },
+                "firefox": {
+                  "version_added": "29"
+                },
+                "firefox_android": {
+                  "version_added": "29"
+                },
+                "ie": {
+                  "version_added": false
+                },
+                "nodejs": {
+                  "version_added": "0.12.0"
+                },
+                "oculus": {
+                  "version_added": "5.0"
+                },
+                "opera": {
+                  "version_added": "19"
+                },
+                "opera_android": {
+                  "version_added": "19"
+                },
+                "safari": {
+                  "version_added": "8"
+                },
+                "safari_ios": {
+                  "version_added": "8"
+                },
+                "samsunginternet_android": {
+                  "version_added": "2.0"
+                },
+                "webview_android": {
+                  "version_added": "4.4.3"
+                },
+                "webview_ios": {
+                  "version_added": "8"
+                }
+              },
+              "tags": [
+                "web-features:promise",
+                "web-features:snapshot:ecmascript-2015"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "html": {
+      "elements": {
+        "dialog": {
+          "__compat": {
+            "mdn_url": "https://developer.mozilla.org/docs/Web/HTML/Reference/Elements/dialog",
+            "source_file": "html/elements/dialog.json",
+            "spec_url": "https://html.spec.whatwg.org/multipage/interactive-elements.html#the-dialog-element",
+            "status": {
+              "deprecated": false,
+              "experimental": false,
+              "standard_track": true
+            },
+            "support": {
+              "chrome": {
+                "version_added": "37"
+              },
+              "chrome_android": {
+                "version_added": "37"
+              },
+              "edge": {
+                "version_added": "79"
+              },
+              "firefox": {
+                "version_added": "98"
+              },
+              "firefox_android": {
+                "version_added": "98"
+              },
+              "ie": {
+                "version_added": false
+              },
+              "oculus": {
+                "version_added": "5.0"
+              },
+              "opera": {
+                "version_added": "24"
+              },
+              "opera_android": {
+                "version_added": "24"
+              },
+              "safari": {
+                "version_added": "15.4"
+              },
+              "safari_ios": {
+                "version_added": "15.4"
+              },
+              "samsunginternet_android": {
+                "version_added": "3.0"
+              },
+              "webview_android": {
+                "version_added": "37"
+              },
+              "webview_ios": {
+                "version_added": "15.4"
+              }
+            },
+            "tags": [
+              "web-features:dialog"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "pages": {
+    "web/css/reference/selectors/_colon_has": {
+      "slug": "Web/CSS/Reference/Selectors/:has",
+      "text": "CSS 函数式[伪类](/zh-CN/docs/Web/CSS/Reference/Selectors/Pseudo-classes) **`:has()`** 表示一个元素，如果作为参数传递的任何[相对选择器](/zh-CN/docs/Web/CSS/Guides/Selectors#relative_selector)在锚定到该元素时，至少匹配一个元素。这个伪类通过把[可容错相对选择器列表](/zh-CN/docs/Web/CSS/Reference/Selectors/Selector_list#可容错相对选择器列表)作为参数，提供了一种针对引用元素选择父元素或者先前的兄弟元素的方法。"
+    },
+    "web/css/reference/properties/display": {
+      "slug": "Web/CSS/Reference/Properties/display",
+      "text": "[CSS](/zh-CN/docs/Web/CSS) **`display`** 属性设置元素是否被视为[块级或行级盒子](/zh-CN/docs/Web/CSS/Guides/Display/Flow_layout)以及用于子元素的布局，例如[流式布局](/zh-CN/docs/Web/CSS/Guides/Display/Flow_layout)、[网格布局](/zh-CN/docs/Web/CSS/Guides/Grid_layout)或[弹性布局](/zh-CN/docs/Web/CSS/Guides/Flexible_box_layout)。"
+    },
+    "web/api/node/baseuri": {
+      "slug": "Web/API/Node/baseURI",
+      "text": "{{APIRef(\"DOM\")}}"
+    },
+    "web/html/reference/elements/dialog": {
+      "slug": "Web/HTML/Reference/Elements/dialog",
+      "text": "[HTML](/zh-CN/docs/Web/HTML) **`<dialog>`** 元素表示一个对话框或其他交互式组件，例如一个可关闭警告、检查器或者窗口。"
+    },
+    "web/api/abortcontroller": {
+      "slug": "Web/API/AbortController",
+      "text": "{{APIRef(\"DOM\")}}{{AvailableInWorkers}}"
+    },
+    "web/javascript/reference/global_objects/promise/all": {
+      "slug": "Web/JavaScript/Reference/Global_Objects/Promise/all",
+      "text": "**`Promise.all()`** 静态方法接受一个 Promise 可迭代对象作为输入，并返回一个 {{jsxref(\"Promise\")}}。当所有输入的 Promise 都被兑现时，返回的 Promise 也将被兑现（即使传入的是一个空的可迭代对象），并返回一个包含所有兑现值的数组。如果输入的任何 Promise 被拒绝，则返回的 Promise 将被拒绝，并带有第一个被拒绝的原因。"
+    }
+  }
+}

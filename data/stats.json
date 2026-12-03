@@ -1,0 +1,46 @@
+{
+  "mode": "full",
+  "chinese_input_pages": 6008,
+  "historical_method": {
+    "pairs": 12985,
+    "features": 4908,
+    "pages": 4377
+  },
+  "slug_method": {
+    "pairs": 13222,
+    "features": 5005,
+    "pages": 4468
+  },
+  "added": {
+    "pairs": 237,
+    "features": 97,
+    "pages": 91
+  },
+  "classification": {
+    "exact": 13222,
+    "flag_required": 49,
+    "multiple_statements": 875,
+    "no_chinese_page": 5564,
+    "no_mdn_url": 6281,
+    "other_qualification": 458,
+    "partial": 36,
+    "unknown": 17,
+    "unsupported": 1126,
+    "upper_bound": 57
+  },
+  "browsers": {
+    "chrome": 4708,
+    "safari": 4291,
+    "firefox": 4223
+  },
+  "splits": {
+    "dev": {
+      "qa": 10739,
+      "pages": 3593
+    },
+    "test": {
+      "qa": 2483,
+      "pages": 875
+    }
+  }
+}
