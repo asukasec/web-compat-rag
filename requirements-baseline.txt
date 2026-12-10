@@ -1,0 +1,9 @@
+# Python 3.11, on top of a CUDA-compatible torch 2.9.0 installation
+transformers==4.57.1
+accelerate==1.11.0
+numpy==2.2.6
+faiss-cpu==1.12.0
+gradio==5.49.1
+fastapi==0.163.2
+starlette==0.52.1
+uvicorn==0.55.0

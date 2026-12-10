@@ -1,0 +1,2029 @@
+{
+  "split": "dev",
+  "dev_sha256": "b5d6fd0580a467d500312722f48ee7de71449ffa4220caa229575cb4a18ad5fa",
+  "query": "current_question",
+  "top_k": 5,
+  "model": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "encoder_fingerprint": {
+    "config.json": "bc00af31a4a31b74040d73370aa83b62da34c90b75eb77bfa7db039d90abd591",
+    "model.safetensors": "c7c1988aae201f80cf91a5dbbd5866409503b89dcaba877ca6dba7dd0a5167d7",
+    "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+    "tokenizer_config.json": "9261e7d79b44c8195c1cada2b453e55b00aeb81e907a6664974b4d7776172ab3",
+    "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "index": {
+    "corpus": {
+      "corpus/pages.jsonl.gz": "84ead7fa1ad2c55825be6da52341d30283ef9d32d388d60a83ff0a4fd118d9d2",
+      "corpus/facts.jsonl.gz": "e4dc9553fef4182154a8323ffca93f413fed475042331c1220a4d48e57ce02ea"
+    },
+    "encoder": {
+      "config.json": "bc00af31a4a31b74040d73370aa83b62da34c90b75eb77bfa7db039d90abd591",
+      "model.safetensors": "c7c1988aae201f80cf91a5dbbd5866409503b89dcaba877ca6dba7dd0a5167d7",
+      "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+      "tokenizer_config.json": "9261e7d79b44c8195c1cada2b453e55b00aeb81e907a6664974b4d7776172ab3",
+      "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+      "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+    },
+    "dimension": 768,
+    "vectors": 52047,
+    "fact_cards": 5005,
+    "page_chunks": 47042,
+    "query_prefix": "Represent this sentence for searching relevant passages: "
+  },
+  "retrieval": {
+    "total": 10739,
+    "hits": 10732,
+    "recall_at_k": 0.9993481702206909,
+    "seconds": 27.71
+  },
+  "sample_method": "每个领域按 SHA-256(baseline-v1/ + BCD 指针) 排序取前 10 题",
+  "sample_domains": {
+    "api": 10,
+    "css": 10,
+    "html": 10,
+    "javascript": 10
+  },
+  "generation_seconds": 25.23,
+  "metrics": {
+    "questions": 40,
+    "submitted": 40,
+    "correct": 39,
+    "accuracy": 0.975,
+    "citation_micro_f1": 0.9078947368421053,
+    "strict_correct_with_reference": 34,
+    "incorrect_refusals": 0,
+    "parse_errors": 1,
+    "unsupported_version_claims": 3
+  },
+  "examples": [
+    {
+      "question": "桌面 Firefox 从哪个版本开始支持 Web API XMLHttpRequest.timeout？",
+      "pointer": "/api/XMLHttpRequest/timeout/__compat/support/firefox",
+      "expected": {
+        "status": "supported",
+        "version_added": "12"
+      },
+      "prediction": {
+        "answer": "桌面 Firefox 从版本 12 开始支持 Web API XMLHttpRequest.timeout。",
+        "status": "supported",
+        "version_added": "12",
+        "citations": [
+          "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/xmlhttprequest/timeout/index.md",
+          "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/XMLHttpRequest.json#/api/XMLHttpRequest/timeout/__compat/support/firefox"
+        ],
+        "reference": {
+          "zh": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/xmlhttprequest/timeout/index.md",
+          "bcd": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/XMLHttpRequest.json",
+          "pointer": "/api/XMLHttpRequest/timeout/__compat/support/firefox",
+          "version": "12"
+        },
+        "parse_error": false,
+        "raw": "{\n  \"answer\": \"桌面 Firefox 从版本 12 开始支持 Web API XMLHttpRequest.timeout。\",\n  \"status\": \"supported\",\n  \"version_added\": \"12\",\n  \"source\": \"1.firefox\"\n}"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "Web API XMLHttpRequest.timeout"
+        },
+        {
+          "kind": "page",
+          "title": "Web/API/XMLHttpRequest/timeout"
+        },
+        {
+          "kind": "fact",
+          "title": "Web API XMLHttpRequest.timeout_event"
+        },
+        {
+          "kind": "fact",
+          "title": "Web API XMLHttpRequestUpload.timeout_event"
+        },
+        {
+          "kind": "page",
+          "title": "Web/API/XMLHttpRequestEventTarget/timeout_event"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": true,
+      "unsupported_version_claim": false
+    },
+    {
+      "question": "桌面 Safari 从哪个版本开始支持 Web API WritableStream.abort？",
+      "pointer": "/api/WritableStream/abort/__compat/support/safari",
+      "expected": {
+        "status": "supported",
+        "version_added": "14.1"
+      },
+      "prediction": {
+        "answer": "Safari 桌面从 14.1 版本开始支持 Web API WritableStream.abort。",
+        "status": "supported",
+        "version_added": "14.1",
+        "citations": [
+          "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/writablestreamdefaultwriter/abort/index.md",
+          "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/WritableStreamDefaultWriter.json#/api/WritableStreamDefaultWriter/abort/__compat/support/safari"
+        ],
+        "reference": {
+          "zh": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/writablestreamdefaultwriter/abort/index.md",
+          "bcd": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/WritableStreamDefaultWriter.json",
+          "pointer": "/api/WritableStreamDefaultWriter/abort/__compat/support/safari",
+          "version": "14.1"
+        },
+        "parse_error": false,
+        "raw": "{\n  \"answer\": \"Safari 桌面从 14.1 版本开始支持 Web API WritableStream.abort。\",\n  \"status\": \"supported\",\n  \"version_added\": \"14.1\",\n  \"source\": \"2.safari\"\n}"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "Web API WritableStream.abort"
+        },
+        {
+          "kind": "fact",
+          "title": "Web API WritableStreamDefaultWriter.abort"
+        },
+        {
+          "kind": "page",
+          "title": "Web/API/WritableStream/abort"
+        },
+        {
+          "kind": "page",
+          "title": "Web/API/WritableStream/abort"
+        },
+        {
+          "kind": "page",
+          "title": "Web/API/WritableStream/abort"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": false,
+      "unsupported_version_claim": false
+    },
+    {
+      "question": "桌面 Safari 从哪个版本开始支持 Web API HTMLOptionsCollection？",
+      "pointer": "/api/HTMLOptionsCollection/__compat/support/safari",
+      "expected": {
+        "status": "supported",
+        "version_added": "3"
+      },
+      "prediction": {
+        "answer": "桌面 Safari 从版本 3 开始支持 Web API HTMLOptionsCollection。",
+        "status": "supported",
+        "version_added": "3",
+        "citations": [
+          "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/htmloptionscollection/index.md",
+          "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/HTMLOptionsCollection.json#/api/HTMLOptionsCollection/__compat/support/safari"
+        ],
+        "reference": {
+          "zh": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/htmloptionscollection/index.md",
+          "bcd": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/HTMLOptionsCollection.json",
+          "pointer": "/api/HTMLOptionsCollection/__compat/support/safari",
+          "version": "3"
+        },
+        "parse_error": false,
+        "raw": "```json\n{\n  \"answer\": \"桌面 Safari 从版本 3 开始支持 Web API HTMLOptionsCollection。\",\n  \"status\": \"supported\",\n  \"version_added\": \"3\",\n  \"source\": \"1.safari\"\n}\n```"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "Web API HTMLOptionsCollection"
+        },
+        {
+          "kind": "page",
+          "title": "Web/API/HTMLOptionsCollection"
+        },
+        {
+          "kind": "fact",
+          "title": "Web API HTMLCollection"
+        },
+        {
+          "kind": "page",
+          "title": "Web/API/HTMLOptionsCollection"
+        },
+        {
+          "kind": "page",
+          "title": "Web/API/HTMLOptionsCollection"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": true,
+      "unsupported_version_claim": false
+    },
+    {
+      "question": "桌面 Firefox 从哪个版本开始支持 Web API HTMLScriptElement.text？",
+      "pointer": "/api/HTMLScriptElement/text/__compat/support/firefox",
+      "expected": {
+        "status": "supported",
+        "version_added": "1"
+      },
+      "prediction": {
+        "answer": "桌面 Firefox 从 1 版本开始支持 Web API HTMLScriptElement.text。",
+        "status": "supported",
+        "version_added": "1",
+        "citations": [
+          "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/htmlscriptelement/text/index.md",
+          "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/HTMLScriptElement.json#/api/HTMLScriptElement/text/__compat/support/firefox"
+        ],
+        "reference": {
+          "zh": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/htmlscriptelement/text/index.md",
+          "bcd": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/HTMLScriptElement.json",
+          "pointer": "/api/HTMLScriptElement/text/__compat/support/firefox",
+          "version": "1"
+        },
+        "parse_error": false,
+        "raw": "```json\n{\n  \"answer\": \"桌面 Firefox 从 1 版本开始支持 Web API HTMLScriptElement.text。\",\n  \"status\": \"supported\",\n  \"version_added\": \"1\",\n  \"source\": \"1.firefox\"\n}\n```"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "Web API HTMLScriptElement.text"
+        },
+        {
+          "kind": "fact",
+          "title": "Web API HTMLTitleElement.text"
+        },
+        {
+          "kind": "fact",
+          "title": "Web API HTMLScriptElement"
+        },
+        {
+          "kind": "fact",
+          "title": "Web API HTMLHtmlElement.version"
+        },
+        {
+          "kind": "fact",
+          "title": "Web API XMLHttpRequest.responseText"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": true,
+      "unsupported_version_claim": false
+    },
+    {
+      "question": "桌面 Firefox 从哪个版本开始支持 Web API PerformanceEntry.name？",
+      "pointer": "/api/PerformanceEntry/name/__compat/support/firefox",
+      "expected": {
+        "status": "supported",
+        "version_added": "35"
+      },
+      "prediction": {
+        "answer": "桌面 Firefox 从 35 版本开始支持 Web API PerformanceEntry.name。",
+        "status": "supported",
+        "version_added": "35",
+        "citations": [],
+        "reference": {},
+        "parse_error": false,
+        "raw": "{\n  \"answer\": \"桌面 Firefox 从 35 版本开始支持 Web API PerformanceEntry.name。\",\n  \"status\": \"supported\",\n  \"version_added\": \"35\",\n  \"source\": \"1\"\n}"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "Web API PerformanceEntry.name"
+        },
+        {
+          "kind": "fact",
+          "title": "Web API PerformanceEntry"
+        },
+        {
+          "kind": "fact",
+          "title": "Web API Performance.getEntriesByName"
+        },
+        {
+          "kind": "fact",
+          "title": "Web API Performance.mark"
+        },
+        {
+          "kind": "fact",
+          "title": "Web API PerformanceObserver"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": false,
+      "unsupported_version_claim": true
+    },
+    {
+      "question": "桌面 Firefox 从哪个版本开始支持 Web API HTMLStyleElement？",
+      "pointer": "/api/HTMLStyleElement/__compat/support/firefox",
+      "expected": {
+        "status": "supported",
+        "version_added": "1"
+      },
+      "prediction": {
+        "answer": "桌面 Firefox 从 1 版本开始支持 Web API HTMLStyleElement。",
+        "status": "supported",
+        "version_added": "1",
+        "citations": [
+          "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/htmlstyleelement/index.md",
+          "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/HTMLStyleElement.json#/api/HTMLStyleElement/__compat/support/firefox"
+        ],
+        "reference": {
+          "zh": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/htmlstyleelement/index.md",
+          "bcd": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/HTMLStyleElement.json",
+          "pointer": "/api/HTMLStyleElement/__compat/support/firefox",
+          "version": "1"
+        },
+        "parse_error": false,
+        "raw": "{\n  \"answer\": \"桌面 Firefox 从 1 版本开始支持 Web API HTMLStyleElement。\",\n  \"status\": \"supported\",\n  \"version_added\": \"1\",\n  \"source\": \"1.firefox\"\n}"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "Web API HTMLStyleElement"
+        },
+        {
+          "kind": "page",
+          "title": "Web/API/HTMLStyleElement"
+        },
+        {
+          "kind": "fact",
+          "title": "Web API HTMLHtmlElement.version"
+        },
+        {
+          "kind": "fact",
+          "title": "Web API HTMLFontElement"
+        },
+        {
+          "kind": "fact",
+          "title": "Web API HTMLFontElement.face"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": true,
+      "unsupported_version_claim": false
+    },
+    {
+      "question": "桌面 Firefox 从哪个版本开始支持 Web API ReadableStream.getReader？",
+      "pointer": "/api/ReadableStream/getReader/__compat/support/firefox",
+      "expected": {
+        "status": "supported",
+        "version_added": "65"
+      },
+      "prediction": {
+        "answer": "桌面 Firefox 从 65 版本开始支持 Web API ReadableStream.getReader。",
+        "status": "supported",
+        "version_added": "65",
+        "citations": [
+          "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/readablestream/getreader/index.md",
+          "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/ReadableStream.json#/api/ReadableStream/getReader/__compat/support/firefox"
+        ],
+        "reference": {
+          "zh": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/readablestream/getreader/index.md",
+          "bcd": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/ReadableStream.json",
+          "pointer": "/api/ReadableStream/getReader/__compat/support/firefox",
+          "version": "65"
+        },
+        "parse_error": false,
+        "raw": "{\n  \"answer\": \"桌面 Firefox 从 65 版本开始支持 Web API ReadableStream.getReader。\",\n  \"status\": \"supported\",\n  \"version_added\": \"65\",\n  \"source\": \"1.firefox\"\n}"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "Web API ReadableStream.getReader"
+        },
+        {
+          "kind": "page",
+          "title": "Web/API/ReadableStream/getReader"
+        },
+        {
+          "kind": "fact",
+          "title": "Web API ReadableStreamDefaultReader.read"
+        },
+        {
+          "kind": "page",
+          "title": "Web/API/ReadableStream/getReader"
+        },
+        {
+          "kind": "fact",
+          "title": "Web API ReadableStreamDefaultReader"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": true,
+      "unsupported_version_claim": false
+    },
+    {
+      "question": "桌面 Firefox 从哪个版本开始支持 Web API SpeechGrammar.src？",
+      "pointer": "/api/SpeechGrammar/src/__compat/support/firefox",
+      "expected": {
+        "status": "supported",
+        "version_added": "160"
+      },
+      "prediction": {
+        "answer": "桌面 Firefox 从版本 160 开始支持 Web API SpeechGrammar.src。",
+        "status": "supported",
+        "version_added": "160",
+        "citations": [
+          "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/speechgrammar/src/index.md",
+          "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/SpeechGrammar.json#/api/SpeechGrammar/src/__compat/support/firefox"
+        ],
+        "reference": {
+          "zh": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/speechgrammar/src/index.md",
+          "bcd": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/SpeechGrammar.json",
+          "pointer": "/api/SpeechGrammar/src/__compat/support/firefox",
+          "version": "160"
+        },
+        "parse_error": false,
+        "raw": "{\n  \"answer\": \"桌面 Firefox 从版本 160 开始支持 Web API SpeechGrammar.src。\",\n  \"status\": \"supported\",\n  \"version_added\": \"160\",\n  \"source\": \"1.firefox\"\n}"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "Web API SpeechGrammar.src"
+        },
+        {
+          "kind": "page",
+          "title": "Web/API/SpeechGrammar/src"
+        },
+        {
+          "kind": "page",
+          "title": "Web/API/SpeechGrammar/src"
+        },
+        {
+          "kind": "fact",
+          "title": "Web API SpeechGrammar.weight"
+        },
+        {
+          "kind": "page",
+          "title": "Web/API/SpeechGrammar/src"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": true,
+      "unsupported_version_claim": false
+    },
+    {
+      "question": "桌面 Firefox 从哪个版本开始支持 Web API DOMMatrix.a？",
+      "pointer": "/api/DOMMatrix/a/__compat/support/firefox",
+      "expected": {
+        "status": "supported",
+        "version_added": "33"
+      },
+      "prediction": {
+        "answer": "桌面 Firefox 从版本 33 开始支持 Web API DOMMatrix.a。",
+        "status": "supported",
+        "version_added": "33",
+        "citations": [
+          "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/dommatrix/index.md",
+          "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/DOMMatrix.json#/api/DOMMatrix/f/__compat/support/firefox"
+        ],
+        "reference": {
+          "zh": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/dommatrix/index.md",
+          "bcd": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/DOMMatrix.json",
+          "pointer": "/api/DOMMatrix/f/__compat/support/firefox",
+          "version": "33"
+        },
+        "parse_error": false,
+        "raw": "```json\n{\n  \"answer\": \"桌面 Firefox 从版本 33 开始支持 Web API DOMMatrix.a。\",\n  \"status\": \"supported\",\n  \"version_added\": \"33\",\n  \"source\": \"1.firefox\"\n}\n```"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "Web API DOMMatrix.f"
+        },
+        {
+          "kind": "fact",
+          "title": "Web API DOMMatrix.a"
+        },
+        {
+          "kind": "fact",
+          "title": "Web API DOMMatrix.d"
+        },
+        {
+          "kind": "fact",
+          "title": "Web API DOMMatrix.e"
+        },
+        {
+          "kind": "fact",
+          "title": "Web API DOMMatrix.b"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": false,
+      "unsupported_version_claim": false
+    },
+    {
+      "question": "桌面 Chrome 从哪个版本开始支持 Web API HTMLElement.offsetTop？",
+      "pointer": "/api/HTMLElement/offsetTop/__compat/support/chrome",
+      "expected": {
+        "status": "supported",
+        "version_added": "1"
+      },
+      "prediction": {
+        "answer": "桌面 Chrome 从版本 1 开始支持 Web API HTMLElement.offsetTop。",
+        "status": "supported",
+        "version_added": "1",
+        "citations": [
+          "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/htmlelement/offsettop/index.md",
+          "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/HTMLElement.json#/api/HTMLElement/offsetTop/__compat/support/chrome"
+        ],
+        "reference": {
+          "zh": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/htmlelement/offsettop/index.md",
+          "bcd": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/HTMLElement.json",
+          "pointer": "/api/HTMLElement/offsetTop/__compat/support/chrome",
+          "version": "1"
+        },
+        "parse_error": false,
+        "raw": "{\n  \"answer\": \"桌面 Chrome 从版本 1 开始支持 Web API HTMLElement.offsetTop。\",\n  \"status\": \"supported\",\n  \"version_added\": \"1\",\n  \"source\": \"1.chrome\"\n}"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "Web API HTMLElement.offsetTop"
+        },
+        {
+          "kind": "page",
+          "title": "Web/API/HTMLElement/offsetTop"
+        },
+        {
+          "kind": "fact",
+          "title": "Web API HTMLElement.offsetParent"
+        },
+        {
+          "kind": "fact",
+          "title": "Web API VisualViewport.offsetTop"
+        },
+        {
+          "kind": "page",
+          "title": "Web/API/HTMLElement/offsetTop"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": true,
+      "unsupported_version_claim": false
+    },
+    {
+      "question": "桌面 Firefox 从哪个版本开始支持 CSS 属性 scroll-snap-align？",
+      "pointer": "/css/properties/scroll-snap-align/__compat/support/firefox",
+      "expected": {
+        "status": "supported",
+        "version_added": "68"
+      },
+      "prediction": {
+        "answer": "桌面 Firefox 从版本 68 开始支持 CSS 属性 scroll-snap-align。",
+        "status": "supported",
+        "version_added": "68",
+        "citations": [
+          "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/properties/scroll-snap-align/index.md",
+          "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/properties/scroll-snap-align.json#/css/properties/scroll-snap-align/__compat/support/firefox"
+        ],
+        "reference": {
+          "zh": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/properties/scroll-snap-align/index.md",
+          "bcd": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/properties/scroll-snap-align.json",
+          "pointer": "/css/properties/scroll-snap-align/__compat/support/firefox",
+          "version": "68"
+        },
+        "parse_error": false,
+        "raw": "{\n  \"answer\": \"桌面 Firefox 从版本 68 开始支持 CSS 属性 scroll-snap-align。\",\n  \"status\": \"supported\",\n  \"version_added\": \"68\",\n  \"source\": \"1.firefox\"\n}"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "CSS 属性 scroll-snap-align"
+        },
+        {
+          "kind": "page",
+          "title": "Web/CSS/Reference/Properties/scroll-snap-align"
+        },
+        {
+          "kind": "page",
+          "title": "Web/CSS/Reference/Properties/scroll-snap-align"
+        },
+        {
+          "kind": "fact",
+          "title": "CSS 属性 scroll-snap-stop"
+        },
+        {
+          "kind": "page",
+          "title": "Web/CSS/Reference/Properties/scroll-snap-align"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": true,
+      "unsupported_version_claim": false
+    },
+    {
+      "question": "桌面 Chrome 从哪个版本开始支持 CSS 属性 gap？",
+      "pointer": "/css/properties/gap/__compat/support/chrome",
+      "expected": {
+        "status": "supported",
+        "version_added": "57"
+      },
+      "prediction": {
+        "answer": "桌面 Chrome 从 57 版本开始支持 CSS 属性 gap。",
+        "status": "supported",
+        "version_added": "57",
+        "citations": [
+          "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/properties/gap/index.md",
+          "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/properties/gap.json#/css/properties/gap/__compat/support/chrome"
+        ],
+        "reference": {
+          "zh": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/properties/gap/index.md",
+          "bcd": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/properties/gap.json",
+          "pointer": "/css/properties/gap/__compat/support/chrome",
+          "version": "57"
+        },
+        "parse_error": false,
+        "raw": "{\n  \"answer\": \"桌面 Chrome 从 57 版本开始支持 CSS 属性 gap。\",\n  \"status\": \"supported\",\n  \"version_added\": \"57\",\n  \"source\": \"1.chrome\"\n}"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "CSS 属性 gap"
+        },
+        {
+          "kind": "page",
+          "title": "Web/CSS/Reference/Properties/gap"
+        },
+        {
+          "kind": "page",
+          "title": "Web/CSS/Reference/Properties/gap"
+        },
+        {
+          "kind": "page",
+          "title": "Web/CSS/Reference/Properties/gap"
+        },
+        {
+          "kind": "fact",
+          "title": "CSS 属性 row-gap"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": true,
+      "unsupported_version_claim": false
+    },
+    {
+      "question": "桌面 Chrome 从哪个版本开始支持 Web 特性 css.selectors.nth-last-child？",
+      "pointer": "/css/selectors/nth-last-child/__compat/support/chrome",
+      "expected": {
+        "status": "supported",
+        "version_added": "4"
+      },
+      "prediction": {
+        "answer": "桌面 Chrome 从版本 4 开始支持 `:nth-last-child()`。",
+        "status": "supported",
+        "version_added": "4",
+        "citations": [
+          "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/selectors/_colon_nth-last-child/index.md",
+          "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/selectors/nth-last-child.json#/css/selectors/nth-last-child/__compat/support/chrome"
+        ],
+        "reference": {
+          "zh": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/selectors/_colon_nth-last-child/index.md",
+          "bcd": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/selectors/nth-last-child.json",
+          "pointer": "/css/selectors/nth-last-child/__compat/support/chrome",
+          "version": "4"
+        },
+        "parse_error": false,
+        "raw": "```json\n{\n  \"answer\": \"桌面 Chrome 从版本 4 开始支持 `:nth-last-child()`。\",\n  \"status\": \"supported\",\n  \"version_added\": \"4\",\n  \"source\": \"1.chrome\"\n}\n```"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "Web 特性 css.selectors.nth-last-child"
+        },
+        {
+          "kind": "fact",
+          "title": "Web 特性 css.selectors.nth-last-of-type"
+        },
+        {
+          "kind": "page",
+          "title": "Web/CSS/Reference/Selectors/:nth-last-child"
+        },
+        {
+          "kind": "page",
+          "title": "Web/CSS/Reference/Selectors/:nth-last-child"
+        },
+        {
+          "kind": "fact",
+          "title": "Web 特性 css.selectors.nth-child"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": true,
+      "unsupported_version_claim": false
+    },
+    {
+      "question": "桌面 Chrome 从哪个版本开始支持 CSS 属性 text-underline-position？",
+      "pointer": "/css/properties/text-underline-position/__compat/support/chrome",
+      "expected": {
+        "status": "supported",
+        "version_added": "33"
+      },
+      "prediction": {
+        "answer": "从 Chrome 33 版本开始支持 CSS 属性 text-underline-position。",
+        "status": "supported",
+        "version_added": "33",
+        "citations": [
+          "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/properties/text-underline-position/index.md",
+          "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/properties/text-underline-position.json#/css/properties/text-underline-position/__compat/support/chrome"
+        ],
+        "reference": {
+          "zh": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/properties/text-underline-position/index.md",
+          "bcd": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/properties/text-underline-position.json",
+          "pointer": "/css/properties/text-underline-position/__compat/support/chrome",
+          "version": "33"
+        },
+        "parse_error": false,
+        "raw": "{\n  \"answer\": \"从 Chrome 33 版本开始支持 CSS 属性 text-underline-position。\",\n  \"status\": \"supported\",\n  \"version_added\": \"33\",\n  \"source\": \"1.chrome\"\n}"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "CSS 属性 text-underline-position"
+        },
+        {
+          "kind": "fact",
+          "title": "CSS 属性 text-underline-offset"
+        },
+        {
+          "kind": "page",
+          "title": "Web/CSS/Reference/Properties/text-underline-position"
+        },
+        {
+          "kind": "page",
+          "title": "Web/CSS/Reference/Properties/text-underline-position"
+        },
+        {
+          "kind": "page",
+          "title": "Web/CSS/Reference/Properties/text-underline-position"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": true,
+      "unsupported_version_claim": false
+    },
+    {
+      "question": "桌面 Safari 从哪个版本开始支持 Web 特性 css.types.attr.attr-name_accepts_namespaces？",
+      "pointer": "/css/types/attr/attr-name_accepts_namespaces/__compat/support/safari",
+      "expected": {
+        "status": "supported",
+        "version_added": "27.3"
+      },
+      "prediction": {
+        "answer": "Safari 从 27.3 版本开始支持 Web 特性 css.types.attr.attr-name_accepts_namespaces。",
+        "status": "supported",
+        "version_added": "27.3",
+        "citations": [
+          "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/values/attr/index.md",
+          "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/types/attr.json#/css/types/attr/attr-name_accepts_namespaces/__compat/support/safari"
+        ],
+        "reference": {
+          "zh": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/values/attr/index.md",
+          "bcd": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/types/attr.json",
+          "pointer": "/css/types/attr/attr-name_accepts_namespaces/__compat/support/safari",
+          "version": "27.3"
+        },
+        "parse_error": false,
+        "raw": "{\n  \"answer\": \"Safari 从 27.3 版本开始支持 Web 特性 css.types.attr.attr-name_accepts_namespaces。\",\n  \"status\": \"supported\",\n  \"version_added\": \"27.3\",\n  \"source\": \"1.safari\"\n}"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "Web 特性 css.types.attr.attr-name_accepts_namespaces"
+        },
+        {
+          "kind": "fact",
+          "title": "Web 特性 css.at-rules.namespace"
+        },
+        {
+          "kind": "fact",
+          "title": "Web 特性 css.selectors.namespace"
+        },
+        {
+          "kind": "fact",
+          "title": "Web API Attr.namespaceURI"
+        },
+        {
+          "kind": "fact",
+          "title": "Web API CSSNamespaceRule.namespaceURI"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": true,
+      "unsupported_version_claim": false
+    },
+    {
+      "question": "桌面 Firefox 从哪个版本开始支持 CSS 属性 text-indent？",
+      "pointer": "/css/properties/text-indent/__compat/support/firefox",
+      "expected": {
+        "status": "supported",
+        "version_added": "1"
+      },
+      "prediction": {
+        "answer": "桌面 Firefox 从第 1 版本开始支持 CSS 属性 text-indent。",
+        "status": "supported",
+        "version_added": "1",
+        "citations": [
+          "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/properties/text-indent/index.md",
+          "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/properties/text-indent.json#/css/properties/text-indent/__compat/support/firefox"
+        ],
+        "reference": {
+          "zh": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/properties/text-indent/index.md",
+          "bcd": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/properties/text-indent.json",
+          "pointer": "/css/properties/text-indent/__compat/support/firefox",
+          "version": "1"
+        },
+        "parse_error": false,
+        "raw": "{\n  \"answer\": \"桌面 Firefox 从第 1 版本开始支持 CSS 属性 text-indent。\",\n  \"status\": \"supported\",\n  \"version_added\": \"1\",\n  \"source\": \"1.firefox\"\n}"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "CSS 属性 text-indent"
+        },
+        {
+          "kind": "page",
+          "title": "Web/CSS/Reference/Properties/text-indent"
+        },
+        {
+          "kind": "page",
+          "title": "Web/CSS/Reference/Properties/text-indent"
+        },
+        {
+          "kind": "page",
+          "title": "Web/CSS/Reference/Properties/text-indent"
+        },
+        {
+          "kind": "fact",
+          "title": "CSS 属性 text-transform"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": true,
+      "unsupported_version_claim": false
+    },
+    {
+      "question": "桌面 Chrome 从哪个版本开始支持 Web 特性 css.selectors.only-child？",
+      "pointer": "/css/selectors/only-child/__compat/support/chrome",
+      "expected": {
+        "status": "supported",
+        "version_added": "2"
+      },
+      "prediction": {
+        "answer": "桌面 Chrome 从版本 2 开始支持 `:only-child` 伪类。",
+        "status": "supported",
+        "version_added": "2",
+        "citations": [
+          "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/selectors/_colon_only-child/index.md",
+          "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/selectors/only-child.json#/css/selectors/only-child/__compat/support/chrome"
+        ],
+        "reference": {
+          "zh": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/selectors/_colon_only-child/index.md",
+          "bcd": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/selectors/only-child.json",
+          "pointer": "/css/selectors/only-child/__compat/support/chrome",
+          "version": "2"
+        },
+        "parse_error": false,
+        "raw": "```json\n{\n  \"answer\": \"桌面 Chrome 从版本 2 开始支持 `:only-child` 伪类。\",\n  \"status\": \"supported\",\n  \"version_added\": \"2\",\n  \"source\": \"1.chrome\"\n}\n```"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "Web 特性 css.selectors.only-child"
+        },
+        {
+          "kind": "page",
+          "title": "Web/CSS/Reference/Selectors/:only-child"
+        },
+        {
+          "kind": "page",
+          "title": "Web/CSS/Reference/Selectors/:only-child"
+        },
+        {
+          "kind": "page",
+          "title": "Web/CSS/Reference/Selectors/:only-child"
+        },
+        {
+          "kind": "fact",
+          "title": "Web 特性 css.selectors.read-only"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": true,
+      "unsupported_version_claim": false
+    },
+    {
+      "question": "桌面 Firefox 从哪个版本开始支持 CSS 属性 margin-inline？",
+      "pointer": "/css/properties/margin-inline/__compat/support/firefox",
+      "expected": {
+        "status": "supported",
+        "version_added": "66"
+      },
+      "prediction": {
+        "answer": "桌面 Firefox 从版本 66 开始支持 CSS 属性 margin-inline。",
+        "status": "supported",
+        "version_added": "66",
+        "citations": [
+          "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/properties/margin-inline/index.md",
+          "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/properties/margin-inline.json#/css/properties/margin-inline/__compat/support/firefox"
+        ],
+        "reference": {
+          "zh": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/properties/margin-inline/index.md",
+          "bcd": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/properties/margin-inline.json",
+          "pointer": "/css/properties/margin-inline/__compat/support/firefox",
+          "version": "66"
+        },
+        "parse_error": false,
+        "raw": "{\n  \"answer\": \"桌面 Firefox 从版本 66 开始支持 CSS 属性 margin-inline。\",\n  \"status\": \"supported\",\n  \"version_added\": \"66\",\n  \"source\": \"1.firefox\"\n}"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "CSS 属性 margin-inline"
+        },
+        {
+          "kind": "page",
+          "title": "Web/CSS/Reference/Properties/margin-inline"
+        },
+        {
+          "kind": "page",
+          "title": "Web/CSS/Reference/Properties/margin-inline"
+        },
+        {
+          "kind": "fact",
+          "title": "CSS 属性 margin-block-start"
+        },
+        {
+          "kind": "fact",
+          "title": "CSS 属性 margin-block-end"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": true,
+      "unsupported_version_claim": false
+    },
+    {
+      "question": "桌面 Safari 从哪个版本开始支持 Web 特性 css.types.pow？",
+      "pointer": "/css/types/pow/__compat/support/safari",
+      "expected": {
+        "status": "supported",
+        "version_added": "15.4"
+      },
+      "prediction": {
+        "answer": "桌面 Safari 从版本 15.4 开始支持 Web 特性 css.types.pow。",
+        "status": "supported",
+        "version_added": "15.4",
+        "citations": [
+          "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/values/pow/index.md",
+          "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/types/pow.json#/css/types/pow/__compat/support/safari"
+        ],
+        "reference": {
+          "zh": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/values/pow/index.md",
+          "bcd": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/types/pow.json",
+          "pointer": "/css/types/pow/__compat/support/safari",
+          "version": "15.4"
+        },
+        "parse_error": false,
+        "raw": "{\n  \"answer\": \"桌面 Safari 从版本 15.4 开始支持 Web 特性 css.types.pow。\",\n  \"status\": \"supported\",\n  \"version_added\": \"15.4\",\n  \"source\": \"1.safari\"\n}"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "Web 特性 css.types.pow"
+        },
+        {
+          "kind": "fact",
+          "title": "Web 特性 css.types.var"
+        },
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 Math.pow"
+        },
+        {
+          "kind": "fact",
+          "title": "Web 特性 css.types.exp"
+        },
+        {
+          "kind": "fact",
+          "title": "Web 特性 css.types.resolution"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": true,
+      "unsupported_version_claim": false
+    },
+    {
+      "question": "桌面 Firefox 从哪个版本开始支持 CSS 属性 mask-image？",
+      "pointer": "/css/properties/mask-image/__compat/support/firefox",
+      "expected": {
+        "status": "supported",
+        "version_added": "53"
+      },
+      "prediction": {
+        "answer": "桌面 Firefox 从 53 版本开始支持 CSS 属性 mask-image。",
+        "status": "supported",
+        "version_added": "53",
+        "citations": [],
+        "reference": {},
+        "parse_error": false,
+        "raw": "{\n  \"answer\": \"桌面 Firefox 从 53 版本开始支持 CSS 属性 mask-image。\",\n  \"status\": \"supported\",\n  \"version_added\": \"53\",\n  \"source\": \"1\"\n}"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "CSS 属性 mask-image"
+        },
+        {
+          "kind": "fact",
+          "title": "CSS 属性 mask-mode"
+        },
+        {
+          "kind": "page",
+          "title": "Web/CSS/Reference/Properties/mask-image"
+        },
+        {
+          "kind": "page",
+          "title": "Web/CSS/Reference/Properties/mask-image"
+        },
+        {
+          "kind": "page",
+          "title": "Web/CSS/Reference/Properties/mask-image"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": false,
+      "unsupported_version_claim": true
+    },
+    {
+      "question": "桌面 Chrome 从哪个版本开始支持 HTML 元素 <video>？",
+      "pointer": "/html/elements/video/__compat/support/chrome",
+      "expected": {
+        "status": "supported",
+        "version_added": "3"
+      },
+      "prediction": {
+        "answer": "桌面 Chrome 从版本 3 开始支持 HTML 元素 <video>。",
+        "status": "supported",
+        "version_added": "3",
+        "citations": [
+          "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/elements/video/index.md",
+          "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/video.json#/html/elements/video/__compat/support/chrome"
+        ],
+        "reference": {
+          "zh": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/elements/video/index.md",
+          "bcd": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/video.json",
+          "pointer": "/html/elements/video/__compat/support/chrome",
+          "version": "3"
+        },
+        "parse_error": false,
+        "raw": "{\n  \"answer\": \"桌面 Chrome 从版本 3 开始支持 HTML 元素 <video>。\",\n  \"status\": \"supported\",\n  \"version_added\": \"3\",\n  \"source\": \"1.chrome\"\n}"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "HTML 元素 <video>"
+        },
+        {
+          "kind": "fact",
+          "title": "Web 特性 html.elements.video.crossorigin"
+        },
+        {
+          "kind": "page",
+          "title": "Web/HTML/Reference/Elements/video"
+        },
+        {
+          "kind": "page",
+          "title": "Web/HTML/Reference/Elements/video"
+        },
+        {
+          "kind": "fact",
+          "title": "HTML 元素 <iframe>"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": true,
+      "unsupported_version_claim": false
+    },
+    {
+      "question": "桌面 Chrome 从哪个版本开始支持 Web 特性 html.elements.input.type_range.list？",
+      "pointer": "/html/elements/input/type_range/list/__compat/support/chrome",
+      "expected": {
+        "status": "supported",
+        "version_added": "20"
+      },
+      "prediction": {
+        "answer": "模型返回的答案格式无法解析。",
+        "status": "invalid",
+        "version_added": null,
+        "citations": [],
+        "reference": {},
+        "parse_error": true,
+        "raw": "{\n  \"answer\": \"桌面 Chrome 从版本 20 开始支持 `type=\"range\"`。\",\n  \"status\": \"supported\",\n  \"version_added\": \"20\",\n  \"source\": \"1.chrome\"\n}"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "Web 特性 html.elements.input.type_range.list"
+        },
+        {
+          "kind": "fact",
+          "title": "Web 特性 html.elements.input.type_range"
+        },
+        {
+          "kind": "fact",
+          "title": "Web 特性 html.elements.input.type_text.list"
+        },
+        {
+          "kind": "fact",
+          "title": "Web 特性 html.elements.input.type_search.list"
+        },
+        {
+          "kind": "fact",
+          "title": "Web 特性 html.elements.input.type_url.list"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": false,
+      "unsupported_version_claim": false
+    },
+    {
+      "question": "桌面 Firefox 从哪个版本开始支持 HTML 元素 <small>？",
+      "pointer": "/html/elements/small/__compat/support/firefox",
+      "expected": {
+        "status": "supported",
+        "version_added": "1"
+      },
+      "prediction": {
+        "answer": "桌面 Firefox 从版本 1 开始支持 HTML 元素 <small>。",
+        "status": "supported",
+        "version_added": "1",
+        "citations": [
+          "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/elements/small/index.md",
+          "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/small.json#/html/elements/small/__compat/support/firefox"
+        ],
+        "reference": {
+          "zh": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/elements/small/index.md",
+          "bcd": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/small.json",
+          "pointer": "/html/elements/small/__compat/support/firefox",
+          "version": "1"
+        },
+        "parse_error": false,
+        "raw": "{\n  \"answer\": \"桌面 Firefox 从版本 1 开始支持 HTML 元素 <small>。\",\n  \"status\": \"supported\",\n  \"version_added\": \"1\",\n  \"source\": \"1.firefox\"\n}"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "HTML 元素 <small>"
+        },
+        {
+          "kind": "fact",
+          "title": "HTML 元素 <rt>"
+        },
+        {
+          "kind": "fact",
+          "title": "HTML 元素 <html>"
+        },
+        {
+          "kind": "fact",
+          "title": "HTML 元素 <article>"
+        },
+        {
+          "kind": "page",
+          "title": "Web/HTML/Reference/Elements/small"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": true,
+      "unsupported_version_claim": false
+    },
+    {
+      "question": "桌面 Firefox 从哪个版本开始支持 HTML 元素 <h3>？",
+      "pointer": "/html/elements/h3/__compat/support/firefox",
+      "expected": {
+        "status": "supported",
+        "version_added": "1"
+      },
+      "prediction": {
+        "answer": "桌面 Firefox 从版本 1 开始支持 HTML 元素 <h3>。",
+        "status": "supported",
+        "version_added": "1",
+        "citations": [
+          "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/elements/heading_elements/index.md",
+          "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/h3.json#/html/elements/h3/__compat/support/firefox"
+        ],
+        "reference": {
+          "zh": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/elements/heading_elements/index.md",
+          "bcd": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/h3.json",
+          "pointer": "/html/elements/h3/__compat/support/firefox",
+          "version": "1"
+        },
+        "parse_error": false,
+        "raw": "{\n  \"answer\": \"桌面 Firefox 从版本 1 开始支持 HTML 元素 <h3>。\",\n  \"status\": \"supported\",\n  \"version_added\": \"1\",\n  \"source\": \"1.firefox\"\n}"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "HTML 元素 <h3>"
+        },
+        {
+          "kind": "fact",
+          "title": "HTML 元素 <rt>"
+        },
+        {
+          "kind": "fact",
+          "title": "HTML 元素 <h5>"
+        },
+        {
+          "kind": "fact",
+          "title": "HTML 元素 <h4>"
+        },
+        {
+          "kind": "fact",
+          "title": "HTML 元素 <h2>"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": true,
+      "unsupported_version_claim": false
+    },
+    {
+      "question": "桌面 Firefox 从哪个版本开始支持 HTML 元素 <head>？",
+      "pointer": "/html/elements/head/__compat/support/firefox",
+      "expected": {
+        "status": "supported",
+        "version_added": "1"
+      },
+      "prediction": {
+        "answer": "桌面 Firefox 从版本 1 开始支持 HTML 元素 <head>。",
+        "status": "supported",
+        "version_added": "1",
+        "citations": [
+          "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/elements/head/index.md",
+          "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/head.json#/html/elements/head/__compat/support/firefox"
+        ],
+        "reference": {
+          "zh": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/elements/head/index.md",
+          "bcd": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/head.json",
+          "pointer": "/html/elements/head/__compat/support/firefox",
+          "version": "1"
+        },
+        "parse_error": false,
+        "raw": "{\n  \"answer\": \"桌面 Firefox 从版本 1 开始支持 HTML 元素 <head>。\",\n  \"status\": \"supported\",\n  \"version_added\": \"1\",\n  \"source\": \"1.firefox\"\n}"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "HTML 元素 <head>"
+        },
+        {
+          "kind": "fact",
+          "title": "HTML 元素 <rt>"
+        },
+        {
+          "kind": "fact",
+          "title": "HTML 元素 <header>"
+        },
+        {
+          "kind": "page",
+          "title": "Web/HTML/Reference/Elements/main"
+        },
+        {
+          "kind": "fact",
+          "title": "HTML 元素 <pre>"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": true,
+      "unsupported_version_claim": false
+    },
+    {
+      "question": "桌面 Chrome 从哪个版本开始支持 Web 特性 html.elements.input.type_checkbox？",
+      "pointer": "/html/elements/input/type_checkbox/__compat/support/chrome",
+      "expected": {
+        "status": "supported",
+        "version_added": "1"
+      },
+      "prediction": {
+        "answer": "桌面 Chrome 从版本 1 开始支持 `checkbox` 类型的 `<input>` 元素。",
+        "status": "supported",
+        "version_added": "1",
+        "citations": [
+          "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/elements/input/checkbox/index.md",
+          "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/input/checkbox.json#/html/elements/input/type_checkbox/__compat/support/chrome"
+        ],
+        "reference": {
+          "zh": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/elements/input/checkbox/index.md",
+          "bcd": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/input/checkbox.json",
+          "pointer": "/html/elements/input/type_checkbox/__compat/support/chrome",
+          "version": "1"
+        },
+        "parse_error": false,
+        "raw": "{\n  \"answer\": \"桌面 Chrome 从版本 1 开始支持 `checkbox` 类型的 `<input>` 元素。\",\n  \"status\": \"supported\",\n  \"version_added\": \"1\",\n  \"source\": \"1.chrome\"\n}"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "Web 特性 html.elements.input.type_checkbox"
+        },
+        {
+          "kind": "fact",
+          "title": "Web 特性 html.elements.input.checked"
+        },
+        {
+          "kind": "page",
+          "title": "Web/HTML/Reference/Elements/input/checkbox"
+        },
+        {
+          "kind": "fact",
+          "title": "Web 特性 html.elements.input.type_submit"
+        },
+        {
+          "kind": "page",
+          "title": "Web/HTML/Reference/Elements/input/checkbox"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": true,
+      "unsupported_version_claim": false
+    },
+    {
+      "question": "桌面 Chrome 从哪个版本开始支持 Web 特性 html.global_attributes.virtualkeyboardpolicy？",
+      "pointer": "/html/global_attributes/virtualkeyboardpolicy/__compat/support/chrome",
+      "expected": {
+        "status": "supported",
+        "version_added": "94"
+      },
+      "prediction": {
+        "answer": "从 Chrome 94 版本开始支持",
+        "status": "supported",
+        "version_added": "94",
+        "citations": [],
+        "reference": {},
+        "parse_error": false,
+        "raw": "{\n  \"answer\": \"从 Chrome 94 版本开始支持\",\n  \"status\": \"supported\",\n  \"version_added\": \"94\",\n  \"source\": \"1\"\n}"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "Web 特性 html.global_attributes.virtualkeyboardpolicy"
+        },
+        {
+          "kind": "page",
+          "title": "Web/HTML/Reference/Global_attributes/virtualkeyboardpolicy"
+        },
+        {
+          "kind": "page",
+          "title": "Web/HTML/Reference/Global_attributes/virtualkeyboardpolicy"
+        },
+        {
+          "kind": "fact",
+          "title": "Web API HTMLElement.virtualKeyboardPolicy"
+        },
+        {
+          "kind": "page",
+          "title": "Web/API/HTMLElement/virtualKeyboardPolicy"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": false,
+      "unsupported_version_claim": true
+    },
+    {
+      "question": "桌面 Chrome 从哪个版本开始支持 HTML 元素 <s>？",
+      "pointer": "/html/elements/s/__compat/support/chrome",
+      "expected": {
+        "status": "supported",
+        "version_added": "1"
+      },
+      "prediction": {
+        "answer": "<s> 元素在桌面 Chrome 中从版本 1 开始支持。",
+        "status": "supported",
+        "version_added": "1",
+        "citations": [
+          "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/elements/s/index.md",
+          "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/s.json#/html/elements/s/__compat/support/chrome"
+        ],
+        "reference": {
+          "zh": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/elements/s/index.md",
+          "bcd": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/s.json",
+          "pointer": "/html/elements/s/__compat/support/chrome",
+          "version": "1"
+        },
+        "parse_error": false,
+        "raw": "{\n  \"answer\": \"<s> 元素在桌面 Chrome 中从版本 1 开始支持。\",\n  \"status\": \"supported\",\n  \"version_added\": \"1\",\n  \"source\": \"1.chrome\"\n}"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "HTML 元素 <s>"
+        },
+        {
+          "kind": "fact",
+          "title": "HTML 元素 <tt>"
+        },
+        {
+          "kind": "fact",
+          "title": "HTML 元素 <pre>"
+        },
+        {
+          "kind": "fact",
+          "title": "HTML 元素 <em>"
+        },
+        {
+          "kind": "fact",
+          "title": "HTML 元素 <html>"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": true,
+      "unsupported_version_claim": false
+    },
+    {
+      "question": "桌面 Firefox 从哪个版本开始支持 HTML 元素 <base>？",
+      "pointer": "/html/elements/base/__compat/support/firefox",
+      "expected": {
+        "status": "supported",
+        "version_added": "1"
+      },
+      "prediction": {
+        "answer": "桌面 Firefox 从版本 1 开始支持 HTML 元素 <base>。",
+        "status": "supported",
+        "version_added": "1",
+        "citations": [
+          "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/elements/base/index.md",
+          "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/base.json#/html/elements/base/__compat/support/firefox"
+        ],
+        "reference": {
+          "zh": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/elements/base/index.md",
+          "bcd": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/base.json",
+          "pointer": "/html/elements/base/__compat/support/firefox",
+          "version": "1"
+        },
+        "parse_error": false,
+        "raw": "{\n  \"answer\": \"桌面 Firefox 从版本 1 开始支持 HTML 元素 <base>。\",\n  \"status\": \"supported\",\n  \"version_added\": \"1\",\n  \"source\": \"1.firefox\"\n}"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "HTML 元素 <base>"
+        },
+        {
+          "kind": "fact",
+          "title": "HTML 元素 <rt>"
+        },
+        {
+          "kind": "fact",
+          "title": "HTML 元素 <footer>"
+        },
+        {
+          "kind": "fact",
+          "title": "HTML 元素 <html>"
+        },
+        {
+          "kind": "fact",
+          "title": "HTML 元素 <em>"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": true,
+      "unsupported_version_claim": false
+    },
+    {
+      "question": "桌面 Chrome 从哪个版本开始支持 Web 特性 html.global_attributes.dir？",
+      "pointer": "/html/global_attributes/dir/__compat/support/chrome",
+      "expected": {
+        "status": "supported",
+        "version_added": "1"
+      },
+      "prediction": {
+        "answer": "桌面 Chrome 从版本 1 开始支持 `dir` 全局属性。",
+        "status": "supported",
+        "version_added": "1",
+        "citations": [
+          "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/global_attributes/dir/index.md",
+          "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/global_attributes.json#/html/global_attributes/dir/__compat/support/chrome"
+        ],
+        "reference": {
+          "zh": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/global_attributes/dir/index.md",
+          "bcd": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/global_attributes.json",
+          "pointer": "/html/global_attributes/dir/__compat/support/chrome",
+          "version": "1"
+        },
+        "parse_error": false,
+        "raw": "{\n  \"answer\": \"桌面 Chrome 从版本 1 开始支持 `dir` 全局属性。\",\n  \"status\": \"supported\",\n  \"version_added\": \"1\",\n  \"source\": \"1.chrome\"\n}"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "Web 特性 html.global_attributes.dir"
+        },
+        {
+          "kind": "fact",
+          "title": "Web 特性 html.global_attributes.lang"
+        },
+        {
+          "kind": "fact",
+          "title": "Web 特性 html.global_attributes.title"
+        },
+        {
+          "kind": "fact",
+          "title": "Web 特性 html.global_attributes.class"
+        },
+        {
+          "kind": "fact",
+          "title": "Web 特性 html.global_attributes.part"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": true,
+      "unsupported_version_claim": false
+    },
+    {
+      "question": "桌面 Firefox 从哪个版本开始支持 JavaScript 内置特性 Array.splice？",
+      "pointer": "/javascript/builtins/Array/splice/__compat/support/firefox",
+      "expected": {
+        "status": "supported",
+        "version_added": "1"
+      },
+      "prediction": {
+        "answer": "桌面 Firefox 从版本 1 开始支持 JavaScript 内置特性 Array.splice。",
+        "status": "supported",
+        "version_added": "1",
+        "citations": [
+          "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/array/splice/index.md",
+          "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Array.json#/javascript/builtins/Array/splice/__compat/support/firefox"
+        ],
+        "reference": {
+          "zh": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/array/splice/index.md",
+          "bcd": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Array.json",
+          "pointer": "/javascript/builtins/Array/splice/__compat/support/firefox",
+          "version": "1"
+        },
+        "parse_error": false,
+        "raw": "```json\n{\n  \"answer\": \"桌面 Firefox 从版本 1 开始支持 JavaScript 内置特性 Array.splice。\",\n  \"status\": \"supported\",\n  \"version_added\": \"1\",\n  \"source\": \"1.firefox\"\n}\n```"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 Array.splice"
+        },
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 Array.toSpliced"
+        },
+        {
+          "kind": "page",
+          "title": "Web/JavaScript/Reference/Global_Objects/Array/splice"
+        },
+        {
+          "kind": "page",
+          "title": "Web/JavaScript/Reference/Global_Objects/Array/splice"
+        },
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 Array.slice"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": true,
+      "unsupported_version_claim": false
+    },
+    {
+      "question": "桌面 Safari 从哪个版本开始支持 JavaScript 内置特性 String.search？",
+      "pointer": "/javascript/builtins/String/search/__compat/support/safari",
+      "expected": {
+        "status": "supported",
+        "version_added": "1"
+      },
+      "prediction": {
+        "answer": "桌面 Safari 从 1.0 版本开始支持 JavaScript 内置特性 String.search。",
+        "status": "supported",
+        "version_added": "1",
+        "citations": [
+          "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/string/search/index.md",
+          "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/String.json#/javascript/builtins/String/search/__compat/support/safari"
+        ],
+        "reference": {
+          "zh": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/string/search/index.md",
+          "bcd": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/String.json",
+          "pointer": "/javascript/builtins/String/search/__compat/support/safari",
+          "version": "1"
+        },
+        "parse_error": false,
+        "raw": "{\n  \"answer\": \"桌面 Safari 从 1.0 版本开始支持 JavaScript 内置特性 String.search。\",\n  \"status\": \"supported\",\n  \"version_added\": \"1\",\n  \"source\": \"1.safari\"\n}"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 String.search"
+        },
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 String.String"
+        },
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 String"
+        },
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 String.match"
+        },
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 String.sup"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": true,
+      "unsupported_version_claim": false
+    },
+    {
+      "question": "桌面 Chrome 从哪个版本开始支持 JavaScript 内置特性 Math.asinh？",
+      "pointer": "/javascript/builtins/Math/asinh/__compat/support/chrome",
+      "expected": {
+        "status": "supported",
+        "version_added": "38"
+      },
+      "prediction": {
+        "answer": "桌面 Chrome 从 38 版本开始支持 JavaScript 内置特性 Math.asinh。",
+        "status": "supported",
+        "version_added": "38",
+        "citations": [
+          "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/math/asinh/index.md",
+          "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Math.json#/javascript/builtins/Math/asinh/__compat/support/chrome"
+        ],
+        "reference": {
+          "zh": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/math/asinh/index.md",
+          "bcd": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Math.json",
+          "pointer": "/javascript/builtins/Math/asinh/__compat/support/chrome",
+          "version": "38"
+        },
+        "parse_error": false,
+        "raw": "{\n  \"answer\": \"桌面 Chrome 从 38 版本开始支持 JavaScript 内置特性 Math.asinh。\",\n  \"status\": \"supported\",\n  \"version_added\": \"38\",\n  \"source\": \"1.chrome\"\n}"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 Math.asinh"
+        },
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 Math.asin"
+        },
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 Math.cos"
+        },
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 Math.tanh"
+        },
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 Math"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": true,
+      "unsupported_version_claim": false
+    },
+    {
+      "question": "桌面 Firefox 从哪个版本开始支持 JavaScript 内置特性 Date.parse？",
+      "pointer": "/javascript/builtins/Date/parse/__compat/support/firefox",
+      "expected": {
+        "status": "supported",
+        "version_added": "1"
+      },
+      "prediction": {
+        "answer": "桌面 Firefox 从版本 1 开始支持 JavaScript 内置特性 Date.parse。",
+        "status": "supported",
+        "version_added": "1",
+        "citations": [
+          "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/date/parse/index.md",
+          "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Date.json#/javascript/builtins/Date/parse/__compat/support/firefox"
+        ],
+        "reference": {
+          "zh": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/date/parse/index.md",
+          "bcd": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Date.json",
+          "pointer": "/javascript/builtins/Date/parse/__compat/support/firefox",
+          "version": "1"
+        },
+        "parse_error": false,
+        "raw": "```json\n{\n  \"answer\": \"桌面 Firefox 从版本 1 开始支持 JavaScript 内置特性 Date.parse。\",\n  \"status\": \"supported\",\n  \"version_added\": \"1\",\n  \"source\": \"1.firefox\"\n}\n```"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 Date.parse"
+        },
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 Date"
+        },
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 Date.getDate"
+        },
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 Date.Date"
+        },
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 Date.toJSON"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": true,
+      "unsupported_version_claim": false
+    },
+    {
+      "question": "桌面 Chrome 从哪个版本开始支持 JavaScript 内置特性 String.toLowerCase？",
+      "pointer": "/javascript/builtins/String/toLowerCase/__compat/support/chrome",
+      "expected": {
+        "status": "supported",
+        "version_added": "1"
+      },
+      "prediction": {
+        "answer": "桌面 Chrome 从版本 1 开始支持 JavaScript 内置特性 String.toLowerCase。",
+        "status": "supported",
+        "version_added": "1",
+        "citations": [
+          "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/string/tolowercase/index.md",
+          "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/String.json#/javascript/builtins/String/toLowerCase/__compat/support/chrome"
+        ],
+        "reference": {
+          "zh": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/string/tolowercase/index.md",
+          "bcd": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/String.json",
+          "pointer": "/javascript/builtins/String/toLowerCase/__compat/support/chrome",
+          "version": "1"
+        },
+        "parse_error": false,
+        "raw": "{\n  \"answer\": \"桌面 Chrome 从版本 1 开始支持 JavaScript 内置特性 String.toLowerCase。\",\n  \"status\": \"supported\",\n  \"version_added\": \"1\",\n  \"source\": \"1.chrome\"\n}"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 String.toLowerCase"
+        },
+        {
+          "kind": "page",
+          "title": "Web/JavaScript/Reference/Global_Objects/String/toLowerCase"
+        },
+        {
+          "kind": "page",
+          "title": "Web/JavaScript/Reference/Global_Objects/String/toLowerCase"
+        },
+        {
+          "kind": "page",
+          "title": "Web/JavaScript/Reference/Global_Objects/String/toLowerCase"
+        },
+        {
+          "kind": "page",
+          "title": "Web/JavaScript/Reference/Global_Objects/String/toLowerCase"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": true,
+      "unsupported_version_claim": false
+    },
+    {
+      "question": "桌面 Chrome 从哪个版本开始支持 JavaScript 内置特性 JSON.rawJSON？",
+      "pointer": "/javascript/builtins/JSON/rawJSON/__compat/support/chrome",
+      "expected": {
+        "status": "supported",
+        "version_added": "114"
+      },
+      "prediction": {
+        "answer": "桌面 Chrome 从版本 114 开始支持 JavaScript 内置特性 JSON.rawJSON。",
+        "status": "supported",
+        "version_added": "114",
+        "citations": [
+          "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/json/rawjson/index.md",
+          "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/JSON.json#/javascript/builtins/JSON/rawJSON/__compat/support/chrome"
+        ],
+        "reference": {
+          "zh": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/json/rawjson/index.md",
+          "bcd": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/JSON.json",
+          "pointer": "/javascript/builtins/JSON/rawJSON/__compat/support/chrome",
+          "version": "114"
+        },
+        "parse_error": false,
+        "raw": "{\n  \"answer\": \"桌面 Chrome 从版本 114 开始支持 JavaScript 内置特性 JSON.rawJSON。\",\n  \"status\": \"supported\",\n  \"version_added\": \"114\",\n  \"source\": \"1.chrome\"\n}"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 JSON.rawJSON"
+        },
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 JSON"
+        },
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 JSON.parse"
+        },
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 JSON.isRawJSON"
+        },
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 String.raw"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": true,
+      "unsupported_version_claim": false
+    },
+    {
+      "question": "桌面 Safari 从哪个版本开始支持 JavaScript 内置特性 Date.setUTCFullYear？",
+      "pointer": "/javascript/builtins/Date/setUTCFullYear/__compat/support/safari",
+      "expected": {
+        "status": "supported",
+        "version_added": "1"
+      },
+      "prediction": {
+        "answer": "Safari 从版本 1 开始支持 JavaScript 内置特性 Date.setUTCFullYear。",
+        "status": "supported",
+        "version_added": "1",
+        "citations": [
+          "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/date/setutcfullyear/index.md",
+          "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Date.json#/javascript/builtins/Date/setUTCFullYear/__compat/support/safari"
+        ],
+        "reference": {
+          "zh": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/date/setutcfullyear/index.md",
+          "bcd": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Date.json",
+          "pointer": "/javascript/builtins/Date/setUTCFullYear/__compat/support/safari",
+          "version": "1"
+        },
+        "parse_error": false,
+        "raw": "{\n  \"answer\": \"Safari 从版本 1 开始支持 JavaScript 内置特性 Date.setUTCFullYear。\",\n  \"status\": \"supported\",\n  \"version_added\": \"1\",\n  \"source\": \"1.safari\"\n}"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 Date.setUTCFullYear"
+        },
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 Date.setFullYear"
+        },
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 Date.getUTCFullYear"
+        },
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 Date.setUTCMonth"
+        },
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 Date.getFullYear"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": true,
+      "unsupported_version_claim": false
+    },
+    {
+      "question": "桌面 Firefox 从哪个版本开始支持 JavaScript 内置特性 TypedArray.byteLength？",
+      "pointer": "/javascript/builtins/TypedArray/byteLength/__compat/support/firefox",
+      "expected": {
+        "status": "supported",
+        "version_added": "4"
+      },
+      "prediction": {
+        "answer": "桌面 Firefox 从版本 4 开始支持 JavaScript 内置特性 TypedArray.byteLength。",
+        "status": "supported",
+        "version_added": "4",
+        "citations": [
+          "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/typedarray/bytelength/index.md",
+          "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/TypedArray.json#/javascript/builtins/TypedArray/byteLength/__compat/support/firefox"
+        ],
+        "reference": {
+          "zh": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/typedarray/bytelength/index.md",
+          "bcd": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/TypedArray.json",
+          "pointer": "/javascript/builtins/TypedArray/byteLength/__compat/support/firefox",
+          "version": "4"
+        },
+        "parse_error": false,
+        "raw": "{\n  \"answer\": \"桌面 Firefox 从版本 4 开始支持 JavaScript 内置特性 TypedArray.byteLength。\",\n  \"status\": \"supported\",\n  \"version_added\": \"4\",\n  \"source\": \"1.firefox\"\n}"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 TypedArray.byteLength"
+        },
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 ArrayBuffer.byteLength"
+        },
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 SharedArrayBuffer.byteLength"
+        },
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 TypedArray.length"
+        },
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 DataView.byteLength"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": true,
+      "unsupported_version_claim": false
+    },
+    {
+      "question": "桌面 Firefox 从哪个版本开始支持 JavaScript 内置特性 String.endsWith？",
+      "pointer": "/javascript/builtins/String/endsWith/__compat/support/firefox",
+      "expected": {
+        "status": "supported",
+        "version_added": "17"
+      },
+      "prediction": {
+        "answer": "桌面 Firefox 从 17 版本开始支持 JavaScript 内置特性 String.endsWith。",
+        "status": "supported",
+        "version_added": "17",
+        "citations": [
+          "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/string/endswith/index.md",
+          "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/String.json#/javascript/builtins/String/endsWith/__compat/support/firefox"
+        ],
+        "reference": {
+          "zh": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/string/endswith/index.md",
+          "bcd": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/String.json",
+          "pointer": "/javascript/builtins/String/endsWith/__compat/support/firefox",
+          "version": "17"
+        },
+        "parse_error": false,
+        "raw": "{\n  \"answer\": \"桌面 Firefox 从 17 版本开始支持 JavaScript 内置特性 String.endsWith。\",\n  \"status\": \"supported\",\n  \"version_added\": \"17\",\n  \"source\": \"1.firefox\"\n}"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 String.endsWith"
+        },
+        {
+          "kind": "page",
+          "title": "Web/JavaScript/Reference/Global_Objects/String/endsWith"
+        },
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 String.startsWith"
+        },
+        {
+          "kind": "page",
+          "title": "Web/JavaScript/Reference/Global_Objects/String/endsWith"
+        },
+        {
+          "kind": "fact",
+          "title": "JavaScript 内置特性 String.trimEnd"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": true,
+      "unsupported_version_claim": false
+    },
+    {
+      "question": "桌面 Firefox 从哪个版本开始支持 Web 特性 javascript.operators.bitwise_or_assignment？",
+      "pointer": "/javascript/operators/bitwise_or_assignment/__compat/support/firefox",
+      "expected": {
+        "status": "supported",
+        "version_added": "1"
+      },
+      "prediction": {
+        "answer": "桌面 Firefox 从版本 1 开始支持按位或赋值运算符 (`|=`)。",
+        "status": "supported",
+        "version_added": "1",
+        "citations": [
+          "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/operators/bitwise_or_assignment/index.md",
+          "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/operators/bitwise_or_assignment.json#/javascript/operators/bitwise_or_assignment/__compat/support/firefox"
+        ],
+        "reference": {
+          "zh": "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/operators/bitwise_or_assignment/index.md",
+          "bcd": "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/operators/bitwise_or_assignment.json",
+          "pointer": "/javascript/operators/bitwise_or_assignment/__compat/support/firefox",
+          "version": "1"
+        },
+        "parse_error": false,
+        "raw": "{\n  \"answer\": \"桌面 Firefox 从版本 1 开始支持按位或赋值运算符 (`|=`)。\",\n  \"status\": \"supported\",\n  \"version_added\": \"1\",\n  \"source\": \"1.firefox\"\n}"
+      },
+      "retrieved": [
+        {
+          "kind": "fact",
+          "title": "Web 特性 javascript.operators.bitwise_or_assignment"
+        },
+        {
+          "kind": "fact",
+          "title": "Web 特性 javascript.operators.bitwise_and_assignment"
+        },
+        {
+          "kind": "fact",
+          "title": "Web 特性 javascript.operators.bitwise_or"
+        },
+        {
+          "kind": "page",
+          "title": "Web/JavaScript/Reference/Operators/Bitwise_OR_assignment"
+        },
+        {
+          "kind": "page",
+          "title": "Web/JavaScript/Reference/Operators/Bitwise_OR_assignment"
+        }
+      ],
+      "gold_retrieved": true,
+      "correct_ref": true,
+      "unsupported_version_claim": false
+    }
+  ]
+}
