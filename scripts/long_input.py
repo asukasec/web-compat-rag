@@ -10,18 +10,21 @@ from pathlib import Path
 from source import load_pages, load_bcd, bcd_link, doc_link
 
 
-def idle_gpu():
+def idle_gpu(min_free_mib=22000):
     info = subprocess.check_output([
         "nvidia-smi", "--query-gpu=uuid,memory.free,utilization.gpu", "--format=csv,noheader,nounits"
     ], text=True)
+    available = []
     for line in info.splitlines():
         uuid, free, util = [v.strip() for v in line.split(",")]
-        if int(free) >= 22000 and int(util) == 0:
-            return uuid
-    raise RuntimeError("未找到空闲且至少有 22000 MiB 可用显存的 GPU")
+        if int(free) >= min_free_mib and int(util) == 0:
+            available.append((int(free), uuid))
+    if available:
+        return max(available)[1]
+    raise RuntimeError(f"未找到空闲且至少有 {min_free_mib} MiB 可用显存的 GPU")
 
 
-def make_prompt(tokenizer, inputs):
+def make_prompt(tokenizer, inputs, position="start"):
     pages = load_pages(inputs)
     target = "web/css/reference/selectors/_colon_has"
     record = load_bcd(inputs)["css"]["selectors"]["has"]["__compat"]
@@ -47,7 +50,8 @@ def make_prompt(tokenizer, inputs):
             break
 
     def encode(n):
-        content = "\n\n".join([intro, *parts[:n], question])
+        cut = {"start": 0, "middle": n // 2, "end": n}[position]
+        content = "\n\n".join([*parts[:cut], intro, *parts[cut:n], question])
         return tokenizer.apply_chat_template([{"role": "user", "content": content}],
                                              add_generation_prompt=True, tokenize=True)
     lo, hi = 0, len(parts)
@@ -71,7 +75,7 @@ def run(args):
     from transformers import AutoConfig, AutoModelForCausalLM, AutoTokenizer, DynamicCache
 
     tok = AutoTokenizer.from_pretrained(args.model, local_files_only=True)
-    ids, version, question, num_paragraphs = make_prompt(tok, args.inputs)
+    ids, version, question, num_paragraphs = make_prompt(tok, args.inputs, args.position)
     cfg = AutoConfig.from_pretrained(args.model, local_files_only=True)
     original = cfg.max_position_embeddings
     cfg.rope_scaling = {"rope_type": "yarn", "factor": 4.0, "original_max_position_embeddings": original}
@@ -104,7 +108,7 @@ def run(args):
                   engine=f"Transformers {transformers.__version__}", torch=torch.__version__,
                   gpu=torch.cuda.get_device_name(), dtype="bfloat16", attention="sdpa",
                   rope_scaling=cfg.rope_scaling, max_position_embeddings=cfg.max_position_embeddings,
-                  question=question, evidence_position="开头", mdn_background_paragraphs=num_paragraphs,
+                  question=question, evidence_position={"start": "开头", "middle": "中部", "end": "末尾"}[args.position], mdn_background_paragraphs=num_paragraphs,
                   input_ids_sha256=hashlib.sha256(json.dumps(ids).encode()).hexdigest(),
                   prompt_tokens=len(ids), forward_input_lengths=consumed, actual_input_tokens=cached_length,
                   truncated=(cached_length != len(ids) or sum(consumed) != len(ids)),
@@ -120,6 +124,11 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--model", type=Path, required=True)
     parser.add_argument("--inputs", type=Path, default=Path("inputs"))
-    parser.add_argument("--report", type=Path, default=Path("reports/long-input.json"))
+    parser.add_argument("--report", type=Path)
     parser.add_argument("--max-new-tokens", type=int, default=256)
-    run(parser.parse_args())
+    parser.add_argument("--position", choices=("start", "middle", "end"), default="start")
+    args = parser.parse_args()
+    if args.report is None:
+        suffix = "" if args.position == "start" else "-" + args.position
+        args.report = Path(f"reports/long-input{suffix}.json")
+    run(args)

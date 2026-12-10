@@ -1,6 +1,8 @@
 # Web 浏览器兼容性多轮问答系统
 
-2026 年方向 01，PR 1 数据交付。用 MDN 简体中文说明定位 Web 特性，再从同一特性的 BCD 桌面浏览器记录生成最低支持版本题。数据层仅用 Python 标准库，服务器实测 Python 3.13.9。长输入试验使用单独的已有推理环境。
+2026 年方向 01。项目现已完成数据准备及本地单轮检索基线。[单轮基线启动步骤](#单轮检索基线本地开发) · [开发集实测](reports/baseline.md)
+
+用 MDN 简体中文说明定位 Web 特性，再从同一特性的 BCD 桌面浏览器记录生成最低支持版本题。数据层仅用 Python 标准库，服务器实测 Python 3.13.9。长输入试验使用单独的已有推理环境。
 
 | 统计口径 | 特性 × 桌面浏览器 | 特性 | 中文页 |
 |---|---:|---:|---:|
@@ -94,3 +96,28 @@ python scripts/long_input.py --model "$MODEL_DIR" --max-new-tokens 256 --report 
 中文正文及小样本摘自 MDN Web Docs 中文贡献者，保留页面路径、固定修订与原文链接。正文适用 CC BY-SA 2.5，代码示例依上游许可。BCD 数据由 MDN browser-compat-data 贡献者提供，采用 CC0 1.0。[中文资料许可与代码示例条款](https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/LICENSE.md) · [BCD 许可](https://github.com/mdn/browser-compat-data/blob/v8.1.11/LICENSE)
 
 [服务器环境和运行记录](reports/run.md) · [本地 PR 标题和正文](PR1.md)
+
+## 单轮检索基线（本地开发）
+
+基线只编码当前问题。FAISS 在同一个索引中搜索中文正文分块与按特性汇总的 BCD 版本记录，按内积取前 5 项。Qwen2.5-7B-Instruct 根据这些资料生成中文回答，并选择资料编号。网页将编号解析成带固定版本的中文说明和 BCD 源文件，另附文件内 JSON Pointer。每条事实卡同时携带原文摘录及版本记录。索引只接受 manifest 声明的两份来源文件，构建前校验 SHA-256。
+
+在 Python 3.11、已有兼容 CUDA 的 PyTorch 2.9.0 环境中运行以下命令。`ENCODER` 和 `MODEL` 指向本机 Transformers 快照目录，需含 tokenizer、配置与权重。中文 BGE 下载脚本固定 BAAI/bge-small-zh-v1.5 的 7999e1d 修订，校验权重 SHA-256 和分词文件的 Git blob ID；总下载约 96 MB，可复用本地副本。建索引和查询使用同一嵌入模型。每次开启新终端需恢复变量。
+
+```bash
+~/miniconda3/envs/oracle/bin/python -m venv --system-site-packages scratch/baseline/venv
+PY=scratch/baseline/venv/bin/python
+"$PY" -m pip install -r requirements-baseline.txt
+MODEL="$HOME/.cache/huggingface/hub/models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28"
+"$PY" scripts/fetch_encoder.py
+ENCODER=inputs/bge-small-zh-v1.5/7999e1d3359715c523056ef9478215996d62a620
+INDEX=scratch/baseline/mdn.npz
+"$PY" scripts/vector_index.py --device cuda --encoder "$ENCODER" --index "$INDEX"
+"$PY" scripts/eval_baseline.py --encoder "$ENCODER" --model "$MODEL" --index "$INDEX"
+NO_PROXY=localhost,127.0.0.1 "$PY" scripts/app.py --encoder "$ENCODER" --model "$MODEL" --index "$INDEX"
+```
+
+浏览器打开 `http://127.0.0.1:7860`。在远程服务器上运行时，可用 SSH 本地端口转发。GPU 进程可通过 `CUDA_VISIBLE_DEVICES` 指定设备；未指定时脚本选择一张空闲卡。使用 CPU 时建库、评测和启动分别传 `--device cpu`。生成式评测固定使用每个领域 10 题的开发样本，同时计算整个开发集的检索召回。测试集继续冻结。运行基线回归用 `"$PY" -m unittest discover -s tests/baseline -v`。
+
+将原实验的长输入证据移至中部或末尾，可对同一模型运行 `"$PY" scripts/long_input.py --model "$MODEL" --position middle` 或 `--position end`。每次日志保留实际输入长度、耗时及原始回答。
+
+[开发集成绩、失败案例与长输入位置对照](reports/baseline.md) · [网页实测截图](reports/baseline-demo.png)
