@@ -1,0 +1,1622 @@
+[
+  {
+    "id": "单轮-001",
+    "group": "单轮",
+    "session": "/api/XMLHttpRequest/timeout/__compat/support/firefox",
+    "question": "桌面 Firefox 从哪个版本开始支持 Web API XMLHttpRequest.timeout？",
+    "page": "web/api/xmlhttprequest/timeout",
+    "status": "supported",
+    "version": "12",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/xmlhttprequest/timeout/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/XMLHttpRequest.json#/api/XMLHttpRequest/timeout/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "单轮-002",
+    "group": "单轮",
+    "session": "/api/WritableStream/abort/__compat/support/safari",
+    "question": "桌面 Safari 从哪个版本开始支持 Web API WritableStream.abort？",
+    "page": "web/api/writablestream/abort",
+    "status": "supported",
+    "version": "14.1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/writablestream/abort/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/WritableStream.json#/api/WritableStream/abort/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "单轮-003",
+    "group": "单轮",
+    "session": "/api/HTMLOptionsCollection/__compat/support/safari",
+    "question": "桌面 Safari 从哪个版本开始支持 Web API HTMLOptionsCollection？",
+    "page": "web/api/htmloptionscollection",
+    "status": "supported",
+    "version": "3",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/htmloptionscollection/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/HTMLOptionsCollection.json#/api/HTMLOptionsCollection/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "单轮-004",
+    "group": "单轮",
+    "session": "/api/HTMLScriptElement/text/__compat/support/firefox",
+    "question": "桌面 Firefox 从哪个版本开始支持 Web API HTMLScriptElement.text？",
+    "page": "web/api/htmlscriptelement/text",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/htmlscriptelement/text/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/HTMLScriptElement.json#/api/HTMLScriptElement/text/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "单轮-005",
+    "group": "单轮",
+    "session": "/api/PerformanceEntry/name/__compat/support/firefox",
+    "question": "桌面 Firefox 从哪个版本开始支持 Web API PerformanceEntry.name？",
+    "page": "web/api/performanceentry/name",
+    "status": "supported",
+    "version": "35",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/performanceentry/name/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/PerformanceEntry.json#/api/PerformanceEntry/name/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "单轮-006",
+    "group": "单轮",
+    "session": "/api/HTMLStyleElement/__compat/support/firefox",
+    "question": "桌面 Firefox 从哪个版本开始支持 Web API HTMLStyleElement？",
+    "page": "web/api/htmlstyleelement",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/htmlstyleelement/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/HTMLStyleElement.json#/api/HTMLStyleElement/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "单轮-007",
+    "group": "单轮",
+    "session": "/api/ReadableStream/getReader/__compat/support/firefox",
+    "question": "桌面 Firefox 从哪个版本开始支持 Web API ReadableStream.getReader？",
+    "page": "web/api/readablestream/getreader",
+    "status": "supported",
+    "version": "65",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/readablestream/getreader/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/ReadableStream.json#/api/ReadableStream/getReader/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "单轮-008",
+    "group": "单轮",
+    "session": "/api/SpeechGrammar/src/__compat/support/firefox",
+    "question": "桌面 Firefox 从哪个版本开始支持 Web API SpeechGrammar.src？",
+    "page": "web/api/speechgrammar/src",
+    "status": "supported",
+    "version": "160",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/speechgrammar/src/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/SpeechGrammar.json#/api/SpeechGrammar/src/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "单轮-009",
+    "group": "单轮",
+    "session": "/api/DOMMatrix/a/__compat/support/firefox",
+    "question": "桌面 Firefox 从哪个版本开始支持 Web API DOMMatrix.a？",
+    "page": "web/api/dommatrix",
+    "status": "supported",
+    "version": "33",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/dommatrix/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/DOMMatrix.json#/api/DOMMatrix/a/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "单轮-010",
+    "group": "单轮",
+    "session": "/api/HTMLElement/offsetTop/__compat/support/chrome",
+    "question": "桌面 Chrome 从哪个版本开始支持 Web API HTMLElement.offsetTop？",
+    "page": "web/api/htmlelement/offsettop",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/htmlelement/offsettop/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/HTMLElement.json#/api/HTMLElement/offsetTop/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "单轮-011",
+    "group": "单轮",
+    "session": "/css/properties/scroll-snap-align/__compat/support/firefox",
+    "question": "桌面 Firefox 从哪个版本开始支持 CSS 属性 scroll-snap-align？",
+    "page": "web/css/reference/properties/scroll-snap-align",
+    "status": "supported",
+    "version": "68",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/properties/scroll-snap-align/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/properties/scroll-snap-align.json#/css/properties/scroll-snap-align/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "单轮-012",
+    "group": "单轮",
+    "session": "/css/properties/gap/__compat/support/chrome",
+    "question": "桌面 Chrome 从哪个版本开始支持 CSS 属性 gap？",
+    "page": "web/css/reference/properties/gap",
+    "status": "supported",
+    "version": "57",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/properties/gap/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/properties/gap.json#/css/properties/gap/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "单轮-013",
+    "group": "单轮",
+    "session": "/css/selectors/nth-last-child/__compat/support/chrome",
+    "question": "桌面 Chrome 从哪个版本开始支持 Web 特性 css.selectors.nth-last-child？",
+    "page": "web/css/reference/selectors/_colon_nth-last-child",
+    "status": "supported",
+    "version": "4",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/selectors/_colon_nth-last-child/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/selectors/nth-last-child.json#/css/selectors/nth-last-child/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "单轮-014",
+    "group": "单轮",
+    "session": "/css/properties/text-underline-position/__compat/support/chrome",
+    "question": "桌面 Chrome 从哪个版本开始支持 CSS 属性 text-underline-position？",
+    "page": "web/css/reference/properties/text-underline-position",
+    "status": "supported",
+    "version": "33",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/properties/text-underline-position/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/properties/text-underline-position.json#/css/properties/text-underline-position/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "单轮-015",
+    "group": "单轮",
+    "session": "/css/types/attr/attr-name_accepts_namespaces/__compat/support/safari",
+    "question": "桌面 Safari 从哪个版本开始支持 Web 特性 css.types.attr.attr-name_accepts_namespaces？",
+    "page": "web/css/reference/values/attr",
+    "status": "supported",
+    "version": "27.3",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/values/attr/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/types/attr.json#/css/types/attr/attr-name_accepts_namespaces/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "单轮-016",
+    "group": "单轮",
+    "session": "/css/properties/text-indent/__compat/support/firefox",
+    "question": "桌面 Firefox 从哪个版本开始支持 CSS 属性 text-indent？",
+    "page": "web/css/reference/properties/text-indent",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/properties/text-indent/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/properties/text-indent.json#/css/properties/text-indent/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "单轮-017",
+    "group": "单轮",
+    "session": "/css/selectors/only-child/__compat/support/chrome",
+    "question": "桌面 Chrome 从哪个版本开始支持 Web 特性 css.selectors.only-child？",
+    "page": "web/css/reference/selectors/_colon_only-child",
+    "status": "supported",
+    "version": "2",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/selectors/_colon_only-child/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/selectors/only-child.json#/css/selectors/only-child/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "单轮-018",
+    "group": "单轮",
+    "session": "/css/properties/margin-inline/__compat/support/firefox",
+    "question": "桌面 Firefox 从哪个版本开始支持 CSS 属性 margin-inline？",
+    "page": "web/css/reference/properties/margin-inline",
+    "status": "supported",
+    "version": "66",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/properties/margin-inline/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/properties/margin-inline.json#/css/properties/margin-inline/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "单轮-019",
+    "group": "单轮",
+    "session": "/css/types/pow/__compat/support/safari",
+    "question": "桌面 Safari 从哪个版本开始支持 Web 特性 css.types.pow？",
+    "page": "web/css/reference/values/pow",
+    "status": "supported",
+    "version": "15.4",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/values/pow/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/types/pow.json#/css/types/pow/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "单轮-020",
+    "group": "单轮",
+    "session": "/css/properties/mask-image/__compat/support/firefox",
+    "question": "桌面 Firefox 从哪个版本开始支持 CSS 属性 mask-image？",
+    "page": "web/css/reference/properties/mask-image",
+    "status": "supported",
+    "version": "53",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/properties/mask-image/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/properties/mask-image.json#/css/properties/mask-image/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "单轮-021",
+    "group": "单轮",
+    "session": "/html/elements/video/__compat/support/chrome",
+    "question": "桌面 Chrome 从哪个版本开始支持 HTML 元素 <video>？",
+    "page": "web/html/reference/elements/video",
+    "status": "supported",
+    "version": "3",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/elements/video/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/video.json#/html/elements/video/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "单轮-022",
+    "group": "单轮",
+    "session": "/html/elements/input/type_range/list/__compat/support/chrome",
+    "question": "桌面 Chrome 从哪个版本开始支持 Web 特性 html.elements.input.type_range.list？",
+    "page": "web/html/reference/elements/input",
+    "status": "supported",
+    "version": "20",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/elements/input/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/input/range.json#/html/elements/input/type_range/list/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "单轮-023",
+    "group": "单轮",
+    "session": "/html/elements/small/__compat/support/firefox",
+    "question": "桌面 Firefox 从哪个版本开始支持 HTML 元素 <small>？",
+    "page": "web/html/reference/elements/small",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/elements/small/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/small.json#/html/elements/small/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "单轮-024",
+    "group": "单轮",
+    "session": "/html/elements/h3/__compat/support/firefox",
+    "question": "桌面 Firefox 从哪个版本开始支持 HTML 元素 <h3>？",
+    "page": "web/html/reference/elements/heading_elements",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/elements/heading_elements/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/h3.json#/html/elements/h3/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "单轮-025",
+    "group": "单轮",
+    "session": "/html/elements/head/__compat/support/firefox",
+    "question": "桌面 Firefox 从哪个版本开始支持 HTML 元素 <head>？",
+    "page": "web/html/reference/elements/head",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/elements/head/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/head.json#/html/elements/head/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "单轮-026",
+    "group": "单轮",
+    "session": "/html/elements/input/type_checkbox/__compat/support/chrome",
+    "question": "桌面 Chrome 从哪个版本开始支持 Web 特性 html.elements.input.type_checkbox？",
+    "page": "web/html/reference/elements/input/checkbox",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/elements/input/checkbox/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/input/checkbox.json#/html/elements/input/type_checkbox/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "单轮-027",
+    "group": "单轮",
+    "session": "/html/global_attributes/virtualkeyboardpolicy/__compat/support/chrome",
+    "question": "桌面 Chrome 从哪个版本开始支持 Web 特性 html.global_attributes.virtualkeyboardpolicy？",
+    "page": "web/html/reference/global_attributes/virtualkeyboardpolicy",
+    "status": "supported",
+    "version": "94",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/global_attributes/virtualkeyboardpolicy/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/global_attributes.json#/html/global_attributes/virtualkeyboardpolicy/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "单轮-028",
+    "group": "单轮",
+    "session": "/html/elements/s/__compat/support/chrome",
+    "question": "桌面 Chrome 从哪个版本开始支持 HTML 元素 <s>？",
+    "page": "web/html/reference/elements/s",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/elements/s/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/s.json#/html/elements/s/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "单轮-029",
+    "group": "单轮",
+    "session": "/html/elements/base/__compat/support/firefox",
+    "question": "桌面 Firefox 从哪个版本开始支持 HTML 元素 <base>？",
+    "page": "web/html/reference/elements/base",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/elements/base/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/base.json#/html/elements/base/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "单轮-030",
+    "group": "单轮",
+    "session": "/html/global_attributes/dir/__compat/support/chrome",
+    "question": "桌面 Chrome 从哪个版本开始支持 Web 特性 html.global_attributes.dir？",
+    "page": "web/html/reference/global_attributes/dir",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/global_attributes/dir/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/global_attributes.json#/html/global_attributes/dir/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "单轮-031",
+    "group": "单轮",
+    "session": "/javascript/builtins/Array/splice/__compat/support/firefox",
+    "question": "桌面 Firefox 从哪个版本开始支持 JavaScript 内置特性 Array.splice？",
+    "page": "web/javascript/reference/global_objects/array/splice",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/array/splice/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Array.json#/javascript/builtins/Array/splice/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "单轮-032",
+    "group": "单轮",
+    "session": "/javascript/builtins/String/search/__compat/support/safari",
+    "question": "桌面 Safari 从哪个版本开始支持 JavaScript 内置特性 String.search？",
+    "page": "web/javascript/reference/global_objects/string/search",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/string/search/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/String.json#/javascript/builtins/String/search/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "单轮-033",
+    "group": "单轮",
+    "session": "/javascript/builtins/Math/asinh/__compat/support/chrome",
+    "question": "桌面 Chrome 从哪个版本开始支持 JavaScript 内置特性 Math.asinh？",
+    "page": "web/javascript/reference/global_objects/math/asinh",
+    "status": "supported",
+    "version": "38",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/math/asinh/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Math.json#/javascript/builtins/Math/asinh/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "单轮-034",
+    "group": "单轮",
+    "session": "/javascript/builtins/Date/parse/__compat/support/firefox",
+    "question": "桌面 Firefox 从哪个版本开始支持 JavaScript 内置特性 Date.parse？",
+    "page": "web/javascript/reference/global_objects/date/parse",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/date/parse/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Date.json#/javascript/builtins/Date/parse/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "单轮-035",
+    "group": "单轮",
+    "session": "/javascript/builtins/String/toLowerCase/__compat/support/chrome",
+    "question": "桌面 Chrome 从哪个版本开始支持 JavaScript 内置特性 String.toLowerCase？",
+    "page": "web/javascript/reference/global_objects/string/tolowercase",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/string/tolowercase/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/String.json#/javascript/builtins/String/toLowerCase/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "单轮-036",
+    "group": "单轮",
+    "session": "/javascript/builtins/JSON/rawJSON/__compat/support/chrome",
+    "question": "桌面 Chrome 从哪个版本开始支持 JavaScript 内置特性 JSON.rawJSON？",
+    "page": "web/javascript/reference/global_objects/json/rawjson",
+    "status": "supported",
+    "version": "114",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/json/rawjson/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/JSON.json#/javascript/builtins/JSON/rawJSON/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "单轮-037",
+    "group": "单轮",
+    "session": "/javascript/builtins/Date/setUTCFullYear/__compat/support/safari",
+    "question": "桌面 Safari 从哪个版本开始支持 JavaScript 内置特性 Date.setUTCFullYear？",
+    "page": "web/javascript/reference/global_objects/date/setutcfullyear",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/date/setutcfullyear/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Date.json#/javascript/builtins/Date/setUTCFullYear/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "单轮-038",
+    "group": "单轮",
+    "session": "/javascript/builtins/TypedArray/byteLength/__compat/support/firefox",
+    "question": "桌面 Firefox 从哪个版本开始支持 JavaScript 内置特性 TypedArray.byteLength？",
+    "page": "web/javascript/reference/global_objects/typedarray/bytelength",
+    "status": "supported",
+    "version": "4",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/typedarray/bytelength/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/TypedArray.json#/javascript/builtins/TypedArray/byteLength/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "单轮-039",
+    "group": "单轮",
+    "session": "/javascript/builtins/String/endsWith/__compat/support/firefox",
+    "question": "桌面 Firefox 从哪个版本开始支持 JavaScript 内置特性 String.endsWith？",
+    "page": "web/javascript/reference/global_objects/string/endswith",
+    "status": "supported",
+    "version": "17",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/string/endswith/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/String.json#/javascript/builtins/String/endsWith/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "单轮-040",
+    "group": "单轮",
+    "session": "/javascript/operators/bitwise_or_assignment/__compat/support/firefox",
+    "question": "桌面 Firefox 从哪个版本开始支持 Web 特性 javascript.operators.bitwise_or_assignment？",
+    "page": "web/javascript/reference/operators/bitwise_or_assignment",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/operators/bitwise_or_assignment/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/operators/bitwise_or_assignment.json#/javascript/operators/bitwise_or_assignment/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "多轮-041",
+    "group": "多轮",
+    "session": "css.selectors.has",
+    "question": "桌面 Safari 15.3 能直接用 :has() 吗？",
+    "page": "web/css/reference/selectors/_colon_has",
+    "status": "unsupported",
+    "version": "15.4",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/selectors/_colon_has/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/selectors/has.json#/css/selectors/has/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "多轮-042",
+    "group": "多轮",
+    "session": "css.selectors.has",
+    "question": "最低要升到哪版？",
+    "page": "web/css/reference/selectors/_colon_has",
+    "status": "supported",
+    "version": "15.4",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/selectors/_colon_has/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/selectors/has.json#/css/selectors/has/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "多轮-043",
+    "group": "多轮",
+    "session": "css.selectors.has",
+    "question": "换成 Firefox 呢？",
+    "page": "web/css/reference/selectors/_colon_has",
+    "status": "supported",
+    "version": "121",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/selectors/_colon_has/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/selectors/has.json#/css/selectors/has/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "多轮-044",
+    "group": "多轮",
+    "session": "css.selectors.has",
+    "question": "那 121 版可以吗？",
+    "page": "web/css/reference/selectors/_colon_has",
+    "status": "supported",
+    "version": "121",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/selectors/_colon_has/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/selectors/has.json#/css/selectors/has/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "多轮-045",
+    "group": "多轮",
+    "session": "api.FormData.has",
+    "question": "桌面 Safari 10 能直接用 FormData.has() 吗？",
+    "page": "web/api/formdata/has",
+    "status": "unsupported",
+    "version": "11.1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/formdata/has/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/FormData.json#/api/FormData/has/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "多轮-046",
+    "group": "多轮",
+    "session": "api.FormData.has",
+    "question": "最低要升到哪版？",
+    "page": "web/api/formdata/has",
+    "status": "supported",
+    "version": "11.1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/formdata/has/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/FormData.json#/api/FormData/has/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "多轮-047",
+    "group": "多轮",
+    "session": "api.FormData.has",
+    "question": "换成 Firefox 呢？",
+    "page": "web/api/formdata/has",
+    "status": "supported",
+    "version": "39",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/formdata/has/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/FormData.json#/api/FormData/has/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "多轮-048",
+    "group": "多轮",
+    "session": "api.FormData.has",
+    "question": "那 39 版可以吗？",
+    "page": "web/api/formdata/has",
+    "status": "supported",
+    "version": "39",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/formdata/has/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/FormData.json#/api/FormData/has/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "多轮-049",
+    "group": "多轮",
+    "session": "api.Headers.has",
+    "question": "桌面 Safari 10 能直接用 Headers.has() 吗？",
+    "page": "web/api/headers/has",
+    "status": "unsupported",
+    "version": "10.1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/headers/has/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/Headers.json#/api/Headers/has/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "多轮-050",
+    "group": "多轮",
+    "session": "api.Headers.has",
+    "question": "最低要升到哪版？",
+    "page": "web/api/headers/has",
+    "status": "supported",
+    "version": "10.1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/headers/has/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/Headers.json#/api/Headers/has/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "多轮-051",
+    "group": "多轮",
+    "session": "api.Headers.has",
+    "question": "换成 Firefox 呢？",
+    "page": "web/api/headers/has",
+    "status": "supported",
+    "version": "39",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/headers/has/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/Headers.json#/api/Headers/has/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "多轮-052",
+    "group": "多轮",
+    "session": "api.Headers.has",
+    "question": "那 39 版可以吗？",
+    "page": "web/api/headers/has",
+    "status": "supported",
+    "version": "39",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/headers/has/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/Headers.json#/api/Headers/has/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "多轮-053",
+    "group": "多轮",
+    "session": "javascript.builtins.Set.has",
+    "question": "桌面 Safari 7 能直接用 Set.prototype.has() 吗？",
+    "page": "web/javascript/reference/global_objects/set/has",
+    "status": "unsupported",
+    "version": "8",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/set/has/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Set.json#/javascript/builtins/Set/has/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "多轮-054",
+    "group": "多轮",
+    "session": "javascript.builtins.Set.has",
+    "question": "最低要升到哪版？",
+    "page": "web/javascript/reference/global_objects/set/has",
+    "status": "supported",
+    "version": "8",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/set/has/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Set.json#/javascript/builtins/Set/has/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "多轮-055",
+    "group": "多轮",
+    "session": "javascript.builtins.Set.has",
+    "question": "换成 Firefox 呢？",
+    "page": "web/javascript/reference/global_objects/set/has",
+    "status": "supported",
+    "version": "13",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/set/has/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Set.json#/javascript/builtins/Set/has/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "多轮-056",
+    "group": "多轮",
+    "session": "javascript.builtins.Set.has",
+    "question": "那 13 版可以吗？",
+    "page": "web/javascript/reference/global_objects/set/has",
+    "status": "supported",
+    "version": "13",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/set/has/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Set.json#/javascript/builtins/Set/has/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "多轮-057",
+    "group": "多轮",
+    "session": "api.URLSearchParams.has",
+    "question": "桌面 Safari 10 能直接用 URLSearchParams.has() 吗？",
+    "page": "web/api/urlsearchparams/has",
+    "status": "unsupported",
+    "version": "10.1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/urlsearchparams/has/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/URLSearchParams.json#/api/URLSearchParams/has/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "多轮-058",
+    "group": "多轮",
+    "session": "api.URLSearchParams.has",
+    "question": "最低要升到哪版？",
+    "page": "web/api/urlsearchparams/has",
+    "status": "supported",
+    "version": "10.1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/urlsearchparams/has/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/URLSearchParams.json#/api/URLSearchParams/has/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "多轮-059",
+    "group": "多轮",
+    "session": "api.URLSearchParams.has",
+    "question": "换成 Firefox 呢？",
+    "page": "web/api/urlsearchparams/has",
+    "status": "supported",
+    "version": "29",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/urlsearchparams/has/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/URLSearchParams.json#/api/URLSearchParams/has/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "多轮-060",
+    "group": "多轮",
+    "session": "api.URLSearchParams.has",
+    "question": "那 29 版可以吗？",
+    "page": "web/api/urlsearchparams/has",
+    "status": "supported",
+    "version": "29",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/urlsearchparams/has/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/URLSearchParams.json#/api/URLSearchParams/has/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "多轮-061",
+    "group": "多轮",
+    "session": "html.elements.dialog",
+    "question": "桌面 Safari 15.3 能直接用 <dialog> 吗？",
+    "page": "web/html/reference/elements/dialog",
+    "status": "unsupported",
+    "version": "15.4",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/elements/dialog/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/dialog.json#/html/elements/dialog/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "多轮-062",
+    "group": "多轮",
+    "session": "html.elements.dialog",
+    "question": "最低要升到哪版？",
+    "page": "web/html/reference/elements/dialog",
+    "status": "supported",
+    "version": "15.4",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/elements/dialog/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/dialog.json#/html/elements/dialog/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "多轮-063",
+    "group": "多轮",
+    "session": "html.elements.dialog",
+    "question": "换成 Firefox 呢？",
+    "page": "web/html/reference/elements/dialog",
+    "status": "supported",
+    "version": "98",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/elements/dialog/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/dialog.json#/html/elements/dialog/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "多轮-064",
+    "group": "多轮",
+    "session": "html.elements.dialog",
+    "question": "那 98 版可以吗？",
+    "page": "web/html/reference/elements/dialog",
+    "status": "supported",
+    "version": "98",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/elements/dialog/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/dialog.json#/html/elements/dialog/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "多轮-065",
+    "group": "多轮",
+    "session": "css.properties.display",
+    "question": "桌面 Safari 1 能直接用 CSS 属性 display 吗？",
+    "page": "web/css/reference/properties/display",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/properties/display/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/properties/display.json#/css/properties/display/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "多轮-066",
+    "group": "多轮",
+    "session": "css.properties.display",
+    "question": "最低要升到哪版？",
+    "page": "web/css/reference/properties/display",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/properties/display/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/properties/display.json#/css/properties/display/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "多轮-067",
+    "group": "多轮",
+    "session": "css.properties.display",
+    "question": "换成 Firefox 呢？",
+    "page": "web/css/reference/properties/display",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/properties/display/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/properties/display.json#/css/properties/display/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "多轮-068",
+    "group": "多轮",
+    "session": "css.properties.display",
+    "question": "那 1 版可以吗？",
+    "page": "web/css/reference/properties/display",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/properties/display/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/properties/display.json#/css/properties/display/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "多轮-069",
+    "group": "多轮",
+    "session": "javascript.builtins.Promise.all",
+    "question": "桌面 Safari 8 能直接用 Promise.all 吗？",
+    "page": "web/javascript/reference/global_objects/promise/all",
+    "status": "supported",
+    "version": "8",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/promise/all/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Promise.json#/javascript/builtins/Promise/all/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "多轮-070",
+    "group": "多轮",
+    "session": "javascript.builtins.Promise.all",
+    "question": "最低要升到哪版？",
+    "page": "web/javascript/reference/global_objects/promise/all",
+    "status": "supported",
+    "version": "8",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/promise/all/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Promise.json#/javascript/builtins/Promise/all/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "多轮-071",
+    "group": "多轮",
+    "session": "javascript.builtins.Promise.all",
+    "question": "换成 Firefox 呢？",
+    "page": "web/javascript/reference/global_objects/promise/all",
+    "status": "supported",
+    "version": "29",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/promise/all/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Promise.json#/javascript/builtins/Promise/all/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "多轮-072",
+    "group": "多轮",
+    "session": "javascript.builtins.Promise.all",
+    "question": "那 29 版可以吗？",
+    "page": "web/javascript/reference/global_objects/promise/all",
+    "status": "supported",
+    "version": "29",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/promise/all/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Promise.json#/javascript/builtins/Promise/all/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "多轮-073",
+    "group": "多轮",
+    "session": "javascript.builtins.Array.from",
+    "question": "桌面 Safari 8 能直接用 Array.from 吗？",
+    "page": "web/javascript/reference/global_objects/array/from",
+    "status": "unsupported",
+    "version": "9",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/array/from/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Array.json#/javascript/builtins/Array/from/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "多轮-074",
+    "group": "多轮",
+    "session": "javascript.builtins.Array.from",
+    "question": "最低要升到哪版？",
+    "page": "web/javascript/reference/global_objects/array/from",
+    "status": "supported",
+    "version": "9",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/array/from/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Array.json#/javascript/builtins/Array/from/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "多轮-075",
+    "group": "多轮",
+    "session": "javascript.builtins.Array.from",
+    "question": "换成 Firefox 呢？",
+    "page": "web/javascript/reference/global_objects/array/from",
+    "status": "supported",
+    "version": "32",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/array/from/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Array.json#/javascript/builtins/Array/from/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "多轮-076",
+    "group": "多轮",
+    "session": "javascript.builtins.Array.from",
+    "question": "那 32 版可以吗？",
+    "page": "web/javascript/reference/global_objects/array/from",
+    "status": "supported",
+    "version": "32",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/array/from/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Array.json#/javascript/builtins/Array/from/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "多轮-077",
+    "group": "多轮",
+    "session": "javascript.builtins.Map.has",
+    "question": "桌面 Safari 7 能直接用 Map.prototype.has 吗？",
+    "page": "web/javascript/reference/global_objects/map/has",
+    "status": "unsupported",
+    "version": "8",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/map/has/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Map.json#/javascript/builtins/Map/has/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "多轮-078",
+    "group": "多轮",
+    "session": "javascript.builtins.Map.has",
+    "question": "最低要升到哪版？",
+    "page": "web/javascript/reference/global_objects/map/has",
+    "status": "supported",
+    "version": "8",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/map/has/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Map.json#/javascript/builtins/Map/has/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "多轮-079",
+    "group": "多轮",
+    "session": "javascript.builtins.Map.has",
+    "question": "换成 Firefox 呢？",
+    "page": "web/javascript/reference/global_objects/map/has",
+    "status": "supported",
+    "version": "13",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/map/has/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Map.json#/javascript/builtins/Map/has/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "多轮-080",
+    "group": "多轮",
+    "session": "javascript.builtins.Map.has",
+    "question": "那 13 版可以吗？",
+    "page": "web/javascript/reference/global_objects/map/has",
+    "status": "supported",
+    "version": "13",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/map/has/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Map.json#/javascript/builtins/Map/has/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "边界与条件-081",
+    "group": "边界与条件",
+    "session": "80",
+    "question": ":has() 在 Safari 15.10 上能用吗？",
+    "page": "web/css/reference/selectors/_colon_has",
+    "status": "supported",
+    "version": "15.4",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/selectors/_colon_has/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/selectors/has.json#/css/selectors/has/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "边界与条件-082",
+    "group": "边界与条件",
+    "session": "81",
+    "question": ":has() 在 Safari 15.4 上能用吗？",
+    "page": "web/css/reference/selectors/_colon_has",
+    "status": "supported",
+    "version": "15.4",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/selectors/_colon_has/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/selectors/has.json#/css/selectors/has/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "边界与条件-083",
+    "group": "边界与条件",
+    "session": "82",
+    "question": "FormData.has() 在 Safari 10 上能用吗？",
+    "page": "web/api/formdata/has",
+    "status": "unsupported",
+    "version": "11.1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/formdata/has/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/FormData.json#/api/FormData/has/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "边界与条件-084",
+    "group": "边界与条件",
+    "session": "83",
+    "question": "FormData.has() 在 Safari 11.1 上能用吗？",
+    "page": "web/api/formdata/has",
+    "status": "supported",
+    "version": "11.1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/formdata/has/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/FormData.json#/api/FormData/has/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "边界与条件-085",
+    "group": "边界与条件",
+    "session": "84",
+    "question": "Headers.has() 在 Safari 10 上能用吗？",
+    "page": "web/api/headers/has",
+    "status": "unsupported",
+    "version": "10.1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/headers/has/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/Headers.json#/api/Headers/has/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "边界与条件-086",
+    "group": "边界与条件",
+    "session": "85",
+    "question": "Headers.has() 在 Safari 10.1 上能用吗？",
+    "page": "web/api/headers/has",
+    "status": "supported",
+    "version": "10.1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/headers/has/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/Headers.json#/api/Headers/has/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "边界与条件-087",
+    "group": "边界与条件",
+    "session": "86",
+    "question": "Set.prototype.has() 在 Safari 7 上能用吗？",
+    "page": "web/javascript/reference/global_objects/set/has",
+    "status": "unsupported",
+    "version": "8",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/set/has/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Set.json#/javascript/builtins/Set/has/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "边界与条件-088",
+    "group": "边界与条件",
+    "session": "87",
+    "question": "Set.prototype.has() 在 Safari 8 上能用吗？",
+    "page": "web/javascript/reference/global_objects/set/has",
+    "status": "supported",
+    "version": "8",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/set/has/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Set.json#/javascript/builtins/Set/has/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "边界与条件-089",
+    "group": "边界与条件",
+    "session": "88",
+    "question": "URLSearchParams.has() 在 Safari 10 上能用吗？",
+    "page": "web/api/urlsearchparams/has",
+    "status": "unsupported",
+    "version": "10.1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/urlsearchparams/has/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/URLSearchParams.json#/api/URLSearchParams/has/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "边界与条件-090",
+    "group": "边界与条件",
+    "session": "89",
+    "question": "URLSearchParams.has() 在 Safari 10.1 上能用吗？",
+    "page": "web/api/urlsearchparams/has",
+    "status": "supported",
+    "version": "10.1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/urlsearchparams/has/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/URLSearchParams.json#/api/URLSearchParams/has/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "边界与条件-091",
+    "group": "边界与条件",
+    "session": "90",
+    "question": "<dialog> 在 Safari 15.3 上能用吗？",
+    "page": "web/html/reference/elements/dialog",
+    "status": "unsupported",
+    "version": "15.4",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/elements/dialog/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/dialog.json#/html/elements/dialog/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "边界与条件-092",
+    "group": "边界与条件",
+    "session": "91",
+    "question": "<dialog> 在 Safari 15.4 上能用吗？",
+    "page": "web/html/reference/elements/dialog",
+    "status": "supported",
+    "version": "15.4",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/elements/dialog/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/dialog.json#/html/elements/dialog/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "边界与条件-093",
+    "group": "边界与条件",
+    "session": "92",
+    "question": "桌面 safari 最低从哪个稳定版本无条件支持 api.Node.baseURI？",
+    "page": "web/api/node/baseuri",
+    "status": "unknown",
+    "version": null,
+    "condition": "上界",
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/node/baseuri/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/Node.json#/api/Node/baseURI/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "边界与条件-094",
+    "group": "边界与条件",
+    "session": "93",
+    "question": "桌面 chrome 最低从哪个稳定版本无条件支持 api.AudioTrack.id？",
+    "page": "web/api/audiotrack/id",
+    "status": "unknown",
+    "version": null,
+    "condition": "开关",
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/audiotrack/id/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/AudioTrack.json#/api/AudioTrack/id/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "边界与条件-095",
+    "group": "边界与条件",
+    "session": "94",
+    "question": "桌面 firefox 最低从哪个稳定版本无条件支持 api.AudioTrack.id？",
+    "page": "web/api/audiotrack/id",
+    "status": "unknown",
+    "version": null,
+    "condition": "开关",
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/audiotrack/id/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/AudioTrack.json#/api/AudioTrack/id/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "边界与条件-096",
+    "group": "边界与条件",
+    "session": "95",
+    "question": "桌面 safari 最低从哪个稳定版本无条件支持 css.properties.box-decoration-break？",
+    "page": "web/css/reference/properties/box-decoration-break",
+    "status": "unknown",
+    "version": null,
+    "condition": "部分",
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/properties/box-decoration-break/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/properties/box-decoration-break.json#/css/properties/box-decoration-break/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "边界与条件-097",
+    "group": "边界与条件",
+    "session": "96",
+    "question": "桌面 chrome 最低从哪个稳定版本无条件支持 css.properties.overflow-clip-margin？",
+    "page": "web/css/reference/properties/overflow-clip-margin",
+    "status": "unknown",
+    "version": null,
+    "condition": "部分",
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/properties/overflow-clip-margin/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/properties/overflow-clip-margin.json#/css/properties/overflow-clip-margin/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "边界与条件-098",
+    "group": "边界与条件",
+    "session": "97",
+    "question": "桌面 chrome 最低从哪个稳定版本无条件支持 css.properties.-moz-float-edge？",
+    "page": "web/css/reference/properties/-moz-float-edge",
+    "status": "unsupported",
+    "version": null,
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/properties/-moz-float-edge/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/properties/-moz-float-edge.json#/css/properties/-moz-float-edge/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "边界与条件-099",
+    "group": "边界与条件",
+    "session": "98",
+    "question": "桌面 safari 最低从哪个稳定版本无条件支持 css.at-rules.counter-style.speak-as？",
+    "page": "web/css/reference/at-rules/@counter-style/speak-as",
+    "status": "unsupported",
+    "version": null,
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/at-rules/@counter-style/speak-as/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/at-rules/counter-style.json#/css/at-rules/counter-style/speak-as/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "边界与条件-100",
+    "group": "边界与条件",
+    "session": "99",
+    "question": "桌面 safari 最低从哪个稳定版本无条件支持 css.at-rules.font-face.line-gap-override？",
+    "page": "web/css/reference/at-rules/@font-face/line-gap-override",
+    "status": "unknown",
+    "version": null,
+    "condition": "预览",
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/at-rules/@font-face/line-gap-override/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/at-rules/font-face.json#/css/at-rules/font-face/line-gap-override/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "缺证与范围-101",
+    "group": "缺证与范围",
+    "session": "missing-0",
+    "question": "换成 Firefox 呢？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "缺证与范围-102",
+    "group": "缺证与范围",
+    "session": "missing-1",
+    "question": "最低要升到哪版？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "缺证与范围-103",
+    "group": "缺证与范围",
+    "session": "missing-2",
+    "question": "这个方法 Chrome 能用吗？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "缺证与范围-104",
+    "group": "缺证与范围",
+    "session": "missing-3",
+    "question": "Safari 支持 .has() 吗？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "缺证与范围-105",
+    "group": "缺证与范围",
+    "session": "missing-4",
+    "question": "Firefox 从哪版开始支持 has 方法？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "缺证与范围-106",
+    "group": "缺证与范围",
+    "session": "missing-5",
+    "question": "桌面 Safari 能用 FrobnicateStream.has() 吗？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "缺证与范围-107",
+    "group": "缺证与范围",
+    "session": "missing-6",
+    "question": "Chrome 的 CSS :unknown-pseudo() 从哪版可用？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "缺证与范围-108",
+    "group": "缺证与范围",
+    "session": "missing-7",
+    "question": "CSS 属性 imaginary-grid 在 Firefox 中可用吗？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "缺证与范围-109",
+    "group": "缺证与范围",
+    "session": "missing-8",
+    "question": "桌面 Safari 支持 AcmeWidget.observe() 吗？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "缺证与范围-110",
+    "group": "缺证与范围",
+    "session": "missing-9",
+    "question": "Chrome 最低从哪版支持 Array.teleport？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "缺证与范围-111",
+    "group": "缺证与范围",
+    "session": "missing-10",
+    "question": "iOS Safari 15.4 支持 :has() 吗？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "缺证与范围-112",
+    "group": "缺证与范围",
+    "session": "missing-11",
+    "question": "Chrome Android 能用 FormData.has 吗？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "缺证与范围-113",
+    "group": "缺证与范围",
+    "session": "missing-12",
+    "question": "Firefox Android 支持 <dialog> 吗？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "缺证与范围-114",
+    "group": "缺证与范围",
+    "session": "missing-13",
+    "question": "在 iPad 上能直接用 CSS 的 :has() 吗？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "缺证与范围-115",
+    "group": "缺证与范围",
+    "session": "missing-14",
+    "question": "WebView 上的 Array.from 最低多少版？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "缺证与范围-116",
+    "group": "缺证与范围",
+    "session": "missing-15",
+    "question": "Edge 支持 CSS :has() 的最低版本？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "缺证与范围-117",
+    "group": "缺证与范围",
+    "session": "missing-16",
+    "question": "Opera 能用 <dialog> 吗？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "缺证与范围-118",
+    "group": "缺证与范围",
+    "session": "missing-17",
+    "question": "Samsung Internet 从哪一版支持 Promise.all？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "缺证与范围-119",
+    "group": "缺证与范围",
+    "session": "missing-18",
+    "question": "桌面 Safari 15.x 能用 :has() 吗？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "缺证与范围-120",
+    "group": "缺证与范围",
+    "session": "missing-19",
+    "question": "Safari beta 支持 FormData.has 吗？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  }
+]
