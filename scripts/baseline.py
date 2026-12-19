@@ -37,6 +37,11 @@ def evidence(docs):
                     "pointer": record["pointer"],
                     "version": record["version"],
                 }
+            for browser, record in doc.get("qualified", {}).items():
+                tag = f"{n}.{browser}"
+                raw = json.dumps(record["statement"], ensure_ascii=False, separators=(",", ":"))
+                lines.append(f"[{tag}] 桌面 {browser} 的原始支持条件：{raw[:1000]}")
+                refs[tag] = {"zh": doc["source"], "bcd": record["source"], "pointer": record["pointer"]}
             blocks.append("\n".join(lines))
     return "\n\n".join(blocks), refs
 

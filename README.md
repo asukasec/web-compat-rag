@@ -1,6 +1,6 @@
 # Web 浏览器兼容性多轮问答系统
 
-2026 年方向 01。项目现已完成数据准备及本地单轮检索基线。[单轮基线启动步骤](#单轮检索基线本地开发) · [开发集实测](reports/baseline.md)
+2026 年方向 01。项目已完成数据准备、单轮基线和本地多轮问答。参见[多轮开发集对照](reports/dialogue.md)。[单轮基线启动步骤](#单轮检索基线本地开发) · [开发集实测](reports/baseline.md)
 
 用 MDN 简体中文说明定位 Web 特性，再从同一特性的 BCD 桌面浏览器记录生成最低支持版本题。数据层仅用 Python 标准库，服务器实测 Python 3.13.9。长输入试验使用单独的已有推理环境。
 
@@ -121,3 +121,18 @@ NO_PROXY=localhost,127.0.0.1 "$PY" scripts/app.py --encoder "$ENCODER" --model "
 将原实验的长输入证据移至中部或末尾，可对同一模型运行 `"$PY" scripts/long_input.py --model "$MODEL" --position middle` 或 `--position end`。每次日志保留实际输入长度、耗时及原始回答。
 
 [开发集成绩、失败案例与长输入位置对照](reports/baseline.md) · [网页实测截图](reports/baseline-demo.png)
+
+## 多轮问答与开发集对照
+
+沿用上节的 `PY`、`ENCODER`、`MODEL` 和 `INDEX`。在项目根目录保留已校验的 BCD 归档，额外的浏览器条件在启动时从该归档读取。
+
+```bash
+python3 scripts/dialog_cases.py
+"$PY" -m unittest discover -s tests/baseline -v
+"$PY" scripts/eval_dialogue.py --encoder "$ENCODER" --model "$MODEL" --index "$INDEX" --batch-size 2
+NO_PROXY=localhost,127.0.0.1 "$PY" scripts/chat.py --encoder "$ENCODER" --model "$MODEL" --index "$INDEX"
+```
+
+在本机访问 `http://127.0.0.1:7860`，依次输入“Safari 15.3 能直接用 CSS :has() 吗？”“最低要升到哪版？”“换成 Firefox 呢？”。服务运行时可在另一个终端执行 `NO_PROXY=localhost,127.0.0.1 "$PY" scripts/check_chat.py`，验证两个独立客户端和清空操作。点击“新对话”清空当前会话的浏览器、特性与版本。支持的回答均可展开到中文原文与 BCD 文件内指针。遇到移动端、未知标识或无法确定的指代时，界面会提示补充信息。
+
+[120 个开发评分点](evaluation/dev-dialogues.json) · [同题对照与局限](reports/dialogue.md) · [第二阶段 PR 草稿](PR2.md) · [第三阶段 PR 草稿](PR3.md)
