@@ -29,10 +29,17 @@ UNPINNED = re.compile(
     re.IGNORECASE,
 )
 FOLLOW_WORDS = re.compile(
-    r"那么|如果|换成|换到|改成|改用|桌面|这个|沿用|同一|刚才|上次|这项|特性|最低|最早|"
+    r"放到|换作|这回|换用|的话|有没有|能用|还要|行不行|行|才|至少|得|升到|那么|如果|换成|换到|改成|改用|桌面|这个|沿用|同一|刚才|上次|这项|特性|最低|最早|"
     r"需要|升级到|升到|哪个|多少|版本|可以|支持|开始|直接|使用|那|换|的|它|该|要|哪|一|"
     r"个|版|能|吗|呢|从|也|在|上|用|是|[0-9.]+|[\s?？!！。,.，、]+"
 )
+# Familiar Chinese names with a single catalog target. Ambiguous terms such as “弹窗” need clarification.
+CHINESE_NAMES = {
+    "父选择器": "css.selectors.has",
+    "关系伪类": "css.selectors.has",
+    "对话框元素": "html.elements.dialog",
+    "表单数据对象": "api.FormData",
+}
 DOMAINS = {"css", "html", "javascript", "web", "api", "bcd", "mdn"}
 
 
@@ -99,6 +106,21 @@ class Catalog:
     def enrich(self, docs):
         return [self.cards[self.key(d)] if d["kind"] == "fact" else d for d in docs]
 
+    def retrieval_question(self, state):
+        title = self.cards[state.feature]["title"]
+        return f"桌面 {BROWSERS[state.browser]} {state.version or ''} " + (
+            f"可以直接使用 {title} 吗？最低从哪版支持？"
+            if state.version
+            else f"最低从哪个稳定版本无条件支持 {title}？"
+        )
+
+    def ranked(self, state, hits):
+        card = self.cards[state.feature]
+        return [
+            card,
+            *[d for d in self.enrich(hits) if d.get("feature") != state.feature],
+        ][:K]
+
     @staticmethod
     def key(doc):
         pointer = next(iter(doc["support"].values()))["pointer"]
@@ -123,7 +145,11 @@ class Catalog:
         if len(browsers) > 1:
             return State(), "请一次选择一个桌面浏览器。"
         remaining = BROWSER.sub(" ", text)
-        matches = set()
+        matches = {
+            key
+            for name, key in CHINESE_NAMES.items()
+            if name in remaining and key in self.cards
+        }
         unknown = []
 
         # Remove identifiers before extracting versions so digits inside h3 or an API cannot become a version.
@@ -284,29 +310,16 @@ class Dialogue:
                 )
                 continue
             card = self.catalog.cards[state.feature]
-            prompt = f"桌面 {BROWSERS[state.browser]} {state.version or ''} " + (
-                f"可以直接使用 {card['title']} 吗？最低从哪版支持？"
-                if state.version
-                else f"最低从哪个稳定版本无条件支持 {card['title']}？"
-            )
+            prompt = self.catalog.retrieval_question(state)
             pending.append((i, state, prompt, card))
         if pending:
             questions = [item[2] for item in pending]
-            groups = []
-            for (_, _, _, card), hits in zip(
-                pending, self.engine.search.batch(questions, K), strict=True
-            ):
-                # Keep the exact identifier hit, then fill the remaining places in dense rank order.
-                groups.append(
-                    [
-                        card,
-                        *[
-                            d
-                            for d in self.catalog.enrich(hits)
-                            if d.get("feature") != card["feature"]
-                        ],
-                    ][:K]
+            groups = [
+                self.catalog.ranked(state, hits)
+                for (_, state, _, _), hits in zip(
+                    pending, self.engine.search.batch(questions, K), strict=True
                 )
+            ]
             drafts = self.engine.answer_batch(questions, groups)
             for (i, state, _, card), docs, draft in zip(
                 pending, groups, drafts, strict=True

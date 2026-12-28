@@ -1,8 +1,12 @@
 # Web 浏览器兼容性多轮问答系统
 
-2026 年方向 01。项目已完成数据准备、单轮基线和本地多轮问答。参见[多轮开发集对照](reports/dialogue.md)。[单轮基线启动步骤](#单轮检索基线本地开发) · [开发集实测](reports/baseline.md)
+2026 年方向 01。CompatLens 用 MDN 中文说明与 BCD 记录回答桌面浏览器支持问题。[最终实验报告](reports/SX2624008-卜红伟-01-NLP.md)。参见[多轮开发集对照](reports/dialogue.md)。[单轮基线启动步骤](#单轮检索基线本地开发) · [开发集实测](reports/baseline.md)
 
-用 MDN 简体中文说明定位 Web 特性，再从同一特性的 BCD 桌面浏览器记录生成最低支持版本题。数据层仅用 Python 标准库，服务器实测 Python 3.13.9。长输入试验使用单独的已有推理环境。
+无需模型即可打开 [三轮实测回放](reports/demo.html)。请先将 HTML 文件下载到本地，再用浏览器打开。点击任一轮回答可查看当时的浏览器版本和来源。实时提问见[多轮问答与开发集对照](#多轮问答与开发集对照)。
+
+![CompatLens 浏览器兼容性问答与来源核查](reports/final-demo.png)
+
+数据层仅用 Python 标准库，服务器实测 Python 3.13.9。长输入试验使用单独的已有推理环境。
 
 | 统计口径 | 特性 × 桌面浏览器 | 特性 | 中文页 |
 |---|---:|---:|---:|
@@ -133,6 +137,35 @@ python3 scripts/dialog_cases.py
 NO_PROXY=localhost,127.0.0.1 "$PY" scripts/chat.py --encoder "$ENCODER" --model "$MODEL" --index "$INDEX"
 ```
 
-在本机访问 `http://127.0.0.1:7860`，依次输入“Safari 15.3 能直接用 CSS :has() 吗？”“最低要升到哪版？”“换成 Firefox 呢？”。服务运行时可在另一个终端执行 `NO_PROXY=localhost,127.0.0.1 "$PY" scripts/check_chat.py`，验证两个独立客户端和清空操作。点击“新对话”清空当前会话的浏览器、特性与版本。支持的回答均可展开到中文原文与 BCD 文件内指针。遇到移动端、未知标识或无法确定的指代时，界面会提示补充信息。
+FastAPI 首页位于 `http://127.0.0.1:7860/`，原 Gradio 页面与客户端入口移至 `http://127.0.0.1:7860/gradio/`。两者共用同一套模型。依次输入“Safari 15.3 能直接用 CSS :has() 吗？”“最低要升到哪版？”“换成 Firefox 呢？”。点击任一轮的“查看依据”可回看对应原始记录。选择右侧任一浏览器可按该特性发起新查询，底部追问延续最近一轮。服务运行时可在另一个终端执行 `NO_PROXY=localhost,127.0.0.1 "$PY" scripts/check_chat.py`，验证两个独立客户端和清空操作。点击“新对话”清空当前会话的浏览器、特性与版本。支持的回答均可展开到中文原文与 BCD 文件内指针。遇到移动端、未知标识或无法确定的指代时，界面会提示补充信息。
 
 [120 个开发评分点](evaluation/dev-dialogues.json) · [同题对照与局限](reports/dialogue.md) · [第二阶段 PR 草稿](PR2.md) · [第三阶段 PR 草稿](PR3.md)
+
+## 冻结测试与最终报告
+
+评测前已固定[对话处理逻辑](scripts/dialogue.py)与[测试抽样规则](scripts/final_cases.py)。先按“本地复现”准备固定快照，再按“单轮检索基线”准备模型、环境和索引。以下命令在项目根目录运行，沿用该节定义的变量。完整留出集运行检索评测；端到端推理使用实施计划中的 120 个评分点。
+
+```bash
+python3 scripts/final_cases.py
+"$PY" scripts/test_recall.py --encoder "$ENCODER" --index "$INDEX"
+"$PY" scripts/eval_dialogue.py --encoder "$ENCODER" --model "$MODEL" --index "$INDEX" \
+  --batch-size 2 --suite evaluation/test-dialogues.json --output reports/final-test.json
+"$PY" scripts/analyze_final.py
+"$PY" scripts/plot_final.py
+NO_PROXY=localhost,127.0.0.1 "$PY" scripts/chat.py --encoder "$ENCODER" --model "$MODEL" --index "$INDEX"
+```
+
+绘图使用 Matplotlib 3.10.3，可在同一环境通过 `"$PY" -m pip install matplotlib==3.10.3` 安装。Demo 默认在本机 7860 端口运行。另开终端恢复 `PY` 后执行 `NO_PROXY=localhost,127.0.0.1 "$PY" scripts/check_chat.py` 可重跑两个客户端的验证。远程使用可用 SSH 的 `-L 7860:127.0.0.1:7860` 参数做本地端口转发。
+
+### 复核得分和演示
+
+已有逐轮记录时，直接运行上面的 `analyze_final.py` 和 `plot_final.py` 即可复算并绘图，不需要加载模型。前者对照原评分逐轮复核，保留未调用模型时的澄清决定，再将有草稿的轮次替换成核对前的原始输出。[配对分析](reports/final-analysis.json)包含各领域召回数、核对前后发生变化的题号和各段对话的逐轮得分。
+
+以下第一条命令需要本地服务运行，默认端口 7860，可加 `--port`。它向实时接口提出三个问题，检查两条来源和浏览器路径，再生成包含样式、脚本及实测内容的离线 HTML。第二条命令可独立运行，用仓库已有的图片和回放生成带目录的本地阅读版，保存在 `scratch/final/course-report.html`。阅读版需要 `markdown-it-py`（本地 4.0.0）。查看原始实验文件链接时请保持项目目录结构。
+
+```bash
+"$PY" scripts/export_demo.py
+"$PY" scripts/preview_report.py
+```
+
+[最终实验报告](reports/SX2624008-卜红伟-01-NLP.md) · [测试题单](evaluation/test-dialogues.json) · [逐轮 A/B 输出](reports/final-test.json) · [全量检索排名](reports/test-recall.json) · [最终 PR 草稿](PR4.md)

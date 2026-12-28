@@ -2,17 +2,23 @@
 
 import os
 from html import escape
+from threading import Lock
 
 os.environ.setdefault("GRADIO_ANALYTICS_ENABLED", "False")
 
 import gradio as gr
+import uvicorn
 from baseline import Baseline, arguments
 from dialogue import Dialogue, State
+from presentation import create_site
 
 
-def create_app(dialogue):
+def create_app(dialogue, lock=None):
+    lock = lock or Lock()
+
     def respond(question, saved, history):
-        reply = dialogue.batch([(question, State(**(saved or {})))])[0]
+        with lock:
+            reply = dialogue.batch([(question, State(**(saved or {})))])[0]
         text = escape(reply["answer"])
         ref = reply["reference"]
         if ref:
@@ -61,6 +67,13 @@ if __name__ == "__main__":
     parser.add_argument("--port", type=int, default=7860)
     args = parser.parse_args()
     engine = Baseline(args.index, args.encoder, args.model, args.device)
-    create_app(Dialogue(engine)).queue(max_size=8).launch(
-        server_name="127.0.0.1", server_port=args.port, share=False, show_api=False
+    dialogue = Dialogue(engine)
+    lock = Lock()
+    site = create_site(dialogue, lock)
+    gr.mount_gradio_app(
+        site,
+        create_app(dialogue, lock).queue(max_size=8),
+        path="/gradio",
+        show_api=False,
     )
+    uvicorn.run(site, host="127.0.0.1", port=args.port)
