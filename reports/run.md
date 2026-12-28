@@ -1,6 +1,6 @@
 # PR 1 本地运行记录
 
-2026-12-02 接手。工作区只见交接包的 HANDOFF、启动提示和两份 PDF；父目录和交接包执行 Git 状态检查均返回非仓库，未发现适用的 AGENTS.md。代码存入平级新目录 `/data1/hwbu/projects/web-compat-rag`，以本地分支 `pr1-data` 交接。仓库无远端配置。
+2026-12-02 在项目目录 `web-compat-rag` 完成固定快照下载、问答生成与首次长输入实验。以下为当次运行环境和复核结果。
 
 ## 资源实测
 
@@ -51,4 +51,4 @@ python3 scripts/score.py data/qa/dev.jsonl.gz scratch/example-predictions.jsonl
 
 ## 下一项工作
 
-PR 2 以 manifest 的两份来源语料建索引，连接 BGE-small-zh-v1.5、FAISS 和单轮检索，用开发集测准确率与引用 F1。测试集按页冻结。长上下文后续在中部和末尾放置同一证据，复测并列出三个位置的差异。课程报名、目标仓库和远程发布等待项目负责人的指示。
+PR 2 以 manifest 的两份来源语料建索引，连接 BGE-small-zh-v1.5、FAISS 和单轮检索，用开发集测准确率与引用 F1。测试集按页冻结。长上下文后续在中部和末尾放置同一证据，复测并列出三个位置的差异。

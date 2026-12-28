@@ -34,7 +34,7 @@ def check(url):
     if first.predict(api_name="/reset")[0] != []:
         raise AssertionError("重置后仍有对话记录")
     ask(first, "最低要升到哪版？", [], "请提供完整名称")
-    ask(first, "桌面 Firefox 最早从哪版支持父选择器？", [], "请提供完整名称")
+    ask(first, "桌面 Firefox 最早从哪版支持父选择器？", [], "121")
     return log
 
 
@@ -42,11 +42,11 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--port", type=int, default=7860)
     parser.add_argument(
-        "--output", type=Path, default=Path("reports/dialogue-web.json")
+        "--output", type=Path, default=Path("reports/final-web.json")
     )
     args = parser.parse_args()
     args.output.write_text(
-        json.dumps(check(f"http://127.0.0.1:{args.port}"), ensure_ascii=False, indent=2)
+        json.dumps(check(f"http://127.0.0.1:{args.port}/gradio"), ensure_ascii=False, indent=2)
         + "\n",
         encoding="utf-8",
     )

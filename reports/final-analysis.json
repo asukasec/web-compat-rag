@@ -1,0 +1,535 @@
+{
+  "stages": {
+    "single": {
+      "全部": {
+        "n": 120,
+        "correct": 47,
+        "strict": 46,
+        "citation_micro_f1": 0.6242,
+        "parse_errors": 11
+      },
+      "单轮": {
+        "n": 40,
+        "correct": 30,
+        "strict": 30,
+        "citation_micro_f1": 0.8571,
+        "parse_errors": 0
+      },
+      "多轮": {
+        "n": 40,
+        "correct": 1,
+        "strict": 1,
+        "citation_micro_f1": 0.2391,
+        "parse_errors": 4
+      },
+      "边界与条件": {
+        "n": 20,
+        "correct": 6,
+        "strict": 5,
+        "citation_micro_f1": 0.6875,
+        "parse_errors": 5
+      },
+      "缺证与范围": {
+        "n": 20,
+        "correct": 10,
+        "strict": 10,
+        "citation_micro_f1": 0.0,
+        "parse_errors": 2
+      },
+      "诊断": {
+        "unsupported_status_or_version": 31,
+        "unsupported_version_assertions": 16,
+        "all_turns": 120,
+        "missing_refused": 10,
+        "missing": 20,
+        "false_refusals": 29,
+        "definite": 94
+      }
+    },
+    "before_check": {
+      "全部": {
+        "n": 120,
+        "correct": 91,
+        "strict": 88,
+        "citation_micro_f1": 0.914,
+        "parse_errors": 1
+      },
+      "单轮": {
+        "n": 40,
+        "correct": 39,
+        "strict": 38,
+        "citation_micro_f1": 0.9744,
+        "parse_errors": 1
+      },
+      "多轮": {
+        "n": 40,
+        "correct": 24,
+        "strict": 24,
+        "citation_micro_f1": 0.8571,
+        "parse_errors": 0
+      },
+      "边界与条件": {
+        "n": 20,
+        "correct": 8,
+        "strict": 6,
+        "citation_micro_f1": 0.8947,
+        "parse_errors": 0
+      },
+      "缺证与范围": {
+        "n": 20,
+        "correct": 20,
+        "strict": 20,
+        "citation_micro_f1": null,
+        "parse_errors": 0
+      },
+      "诊断": {
+        "unsupported_status_or_version": 16,
+        "unsupported_version_assertions": 11,
+        "all_turns": 120,
+        "missing_refused": 20,
+        "missing": 20,
+        "false_refusals": 10,
+        "definite": 94
+      }
+    },
+    "final": {
+      "全部": {
+        "n": 120,
+        "correct": 109,
+        "strict": 109,
+        "citation_micro_f1": 0.9474,
+        "parse_errors": 0
+      },
+      "单轮": {
+        "n": 40,
+        "correct": 40,
+        "strict": 40,
+        "citation_micro_f1": 1.0,
+        "parse_errors": 0
+      },
+      "多轮": {
+        "n": 40,
+        "correct": 30,
+        "strict": 30,
+        "citation_micro_f1": 0.8571,
+        "parse_errors": 0
+      },
+      "边界与条件": {
+        "n": 20,
+        "correct": 19,
+        "strict": 19,
+        "citation_micro_f1": 1.0,
+        "parse_errors": 0
+      },
+      "缺证与范围": {
+        "n": 20,
+        "correct": 20,
+        "strict": 20,
+        "citation_micro_f1": null,
+        "parse_errors": 0
+      },
+      "诊断": {
+        "unsupported_status_or_version": 0,
+        "unsupported_version_assertions": 0,
+        "all_turns": 120,
+        "missing_refused": 20,
+        "missing": 20,
+        "false_refusals": 10,
+        "definite": 94
+      }
+    }
+  },
+  "routes": {
+    "verified": 67,
+    "corrected": 23,
+    "clarify": 30
+  },
+  "strict_transitions": {
+    "1->1": [
+      "T001",
+      "T002",
+      "T003",
+      "T004",
+      "T005",
+      "T006",
+      "T007",
+      "T009",
+      "T010",
+      "T011",
+      "T012",
+      "T013",
+      "T014",
+      "T015",
+      "T016",
+      "T017",
+      "T018",
+      "T019",
+      "T020",
+      "T021",
+      "T022",
+      "T023",
+      "T024",
+      "T025",
+      "T026",
+      "T027",
+      "T028",
+      "T030",
+      "T031",
+      "T032",
+      "T033",
+      "T034",
+      "T035",
+      "T036",
+      "T037",
+      "T038",
+      "T039",
+      "T040",
+      "T041",
+      "T042",
+      "T043",
+      "T044",
+      "T048",
+      "T050",
+      "T051",
+      "T052",
+      "T053",
+      "T056",
+      "T058",
+      "T059",
+      "T060",
+      "T064",
+      "T065",
+      "T066",
+      "T067",
+      "T068",
+      "T072",
+      "T073",
+      "T074",
+      "T075",
+      "T076",
+      "T080",
+      "T082",
+      "T085",
+      "T086",
+      "T090",
+      "T091",
+      "T092",
+      "T101",
+      "T102",
+      "T103",
+      "T104",
+      "T105",
+      "T106",
+      "T107",
+      "T108",
+      "T109",
+      "T110",
+      "T111",
+      "T112",
+      "T113",
+      "T114",
+      "T115",
+      "T116",
+      "T117",
+      "T118",
+      "T119",
+      "T120"
+    ],
+    "0->1": [
+      "T008",
+      "T029",
+      "T045",
+      "T049",
+      "T057",
+      "T061",
+      "T069",
+      "T077",
+      "T081",
+      "T083",
+      "T084",
+      "T087",
+      "T088",
+      "T089",
+      "T093",
+      "T094",
+      "T095",
+      "T097",
+      "T098",
+      "T099",
+      "T100"
+    ],
+    "0->0": [
+      "T046",
+      "T047",
+      "T054",
+      "T055",
+      "T062",
+      "T063",
+      "T070",
+      "T071",
+      "T078",
+      "T079",
+      "T096"
+    ]
+  },
+  "sessions": {
+    "episode-1": [
+      [
+        false,
+        true,
+        true
+      ],
+      [
+        false,
+        true,
+        true
+      ],
+      [
+        false,
+        true,
+        true
+      ],
+      [
+        false,
+        true,
+        true
+      ]
+    ],
+    "episode-2": [
+      [
+        false,
+        false,
+        true
+      ],
+      [
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        true,
+        true
+      ]
+    ],
+    "episode-3": [
+      [
+        false,
+        false,
+        true
+      ],
+      [
+        false,
+        true,
+        true
+      ],
+      [
+        false,
+        true,
+        true
+      ],
+      [
+        false,
+        true,
+        true
+      ]
+    ],
+    "episode-4": [
+      [
+        false,
+        true,
+        true
+      ],
+      [
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        true,
+        true
+      ]
+    ],
+    "episode-5": [
+      [
+        false,
+        false,
+        true
+      ],
+      [
+        false,
+        true,
+        true
+      ],
+      [
+        false,
+        true,
+        true
+      ],
+      [
+        false,
+        true,
+        true
+      ]
+    ],
+    "episode-6": [
+      [
+        false,
+        false,
+        true
+      ],
+      [
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        true,
+        true
+      ]
+    ],
+    "episode-7": [
+      [
+        false,
+        true,
+        true
+      ],
+      [
+        false,
+        true,
+        true
+      ],
+      [
+        false,
+        true,
+        true
+      ],
+      [
+        false,
+        true,
+        true
+      ]
+    ],
+    "episode-8": [
+      [
+        false,
+        false,
+        true
+      ],
+      [
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        true,
+        true
+      ]
+    ],
+    "episode-9": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        false,
+        true,
+        true
+      ],
+      [
+        false,
+        true,
+        true
+      ],
+      [
+        false,
+        true,
+        true
+      ]
+    ],
+    "episode-10": [
+      [
+        false,
+        false,
+        true
+      ],
+      [
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        true,
+        true
+      ]
+    ]
+  },
+  "complete_sessions": {
+    "single": 0,
+    "before_check": 3,
+    "final": 5
+  },
+  "retrieval_by_domain": {
+    "css": {
+      "n": 291,
+      "single": 288,
+      "dialogue": 291
+    },
+    "api": {
+      "n": 1629,
+      "single": 655,
+      "dialogue": 1615
+    },
+    "javascript": {
+      "n": 440,
+      "single": 229,
+      "dialogue": 440
+    },
+    "html": {
+      "n": 123,
+      "single": 123,
+      "dialogue": 123
+    }
+  },
+  "misses_by_feature": {
+    "/api/CSS": 3,
+    "/api/DeviceMotionEventRotationRate/beta": 2,
+    "/api/DeviceOrientationEvent/beta": 3,
+    "/api/Performance": 3,
+    "/api/crypto": 3
+  },
+  "inputs": {
+    "final-test.json": "783b0fc3f43cc5ebbd98d2f30a30c33cd974babc4d1d567525e356bb2146fe49",
+    "test-recall.json": "b8ffefb91be7763a226344f7fe560c81b5dd47738812eafc28863a63e9f384ab"
+  }
+}

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CompatLens · 课程实验报告</title>
+<style>
+*{box-sizing:border-box}
+body{--ink:#193154;--blue:#2653b9;--rule:#dce6f1;margin:0;color:#273b53;font:16px/1.88 "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;background:#f3f6fb}
+header{background:linear-gradient(120deg,#0b1d3e,#194896);color:#fff;padding:42px 5% 36px}
+header>div,main{max-width:1200px;margin:auto}
+header small{color:#8fedde;letter-spacing:1px;font-weight:600}
+h1{font-size:clamp(23px,3vw,34px);line-height:1.45;margin:16px 0 8px}
+header p{margin:0;color:#d7eaff}
+main{display:grid;grid-template-columns:225px 1fr;gap:34px;padding:32px 18px}
+aside{position:sticky;top:22px;align-self:start}
+nav a{color:#435c79;display:block;text-decoration:none;border-left:2px solid #d7e1f2;padding:7px 0 7px 15px;font-size:14px}
+nav a:hover,nav a.current{background:#e3eeff;color:#154bbe;border-color:#2653b9}
+article{padding:30px clamp(18px,4vw,56px) 52px;min-width:0;background:white;border-radius:16px;border:1px solid var(--rule)}
+h2,h3{color:var(--ink);line-height:1.5;break-after:avoid}
+h2{margin:42px 0 15px;border-bottom:1px solid var(--rule);padding-bottom:12px;scroll-margin-top:20px;font-size:23px}
+h2:first-child{margin-top:0}
+h3{font-size:18px;margin:24px 0 10px}
+a{color:var(--blue);text-underline-offset:4px}
+code{font: .91em/1.5 monospace;background:#eff4fa;color:#16467a;border-radius:3px;padding:1px 4px;overflow-wrap:anywhere}
+strong{color:#1150ae}
+.table{overflow:auto;margin:22px 0}
+table{width:100%;border-collapse:collapse;white-space:normal;font-size:14px}
+th{text-align:left;color:#274d88;background:#e8f1ff}
+td,th{padding:9px 13px;border-bottom:1px solid var(--rule)}
+tr:nth-child(even){background:#f8faff}
+img{display:block;width:100%;margin:22px auto 0}
+p:has(img){break-after:avoid;margin-bottom:5px}
+p:has(em:only-child){text-align:center;margin-top:0}
+em{font-style:normal;color:#516580;font-size:14px}
+button{border:0;padding:10px 14px;background:#2355c3;color:white;border-radius:8px;cursor:pointer;font:inherit;font-size:14px}
+aside button{margin-top:20px;width:100%}
+dialog{border:none;background:#f3f6fb;padding:0;border-radius:14px;width:min(96vw,1320px);max-height:96vh}
+dialog::backdrop{background:#061430b0}
+dialog button{position:fixed;top:8px;right:10px;z-index:1}
+iframe{width:100%;height:92vh;display:block;border:0}
+@media(max-width:900px){main{display:block;padding:14px}aside{position:static;margin:0 0 12px}nav{display:none}aside button{margin:0}th,td{padding:6px}body{font-size:15px}}
+@media print{aside,dialog,button{display:none}header,main,article{display:block;background:white;color:var(--ink);border:none;padding:0}header small,header p{color:var(--ink)}body{font-size:11pt;line-height:1.72;background:white}p{orphans:3;widows:3}h2{margin-top:20px}table,.table,img{break-inside:avoid}a{text-decoration:none}}
+</style>
+<header><div><small>CompatLens　 /　 2026　自然语言处理　 ·　 实验报告</small>{{title}}</div></header>
+<main><aside><nav>{{nav}}</nav><button onclick="showDemo()">查看交互回放 ↗</button></aside>
+<article>{{content}}</article></main>
+<dialog><button onclick="this.parentElement.close()">关闭回放　×</button><iframe title="实测对话" srcdoc="{{demo}}"></iframe></dialog>
+<script>
+function showDemo(){document.querySelector('dialog').showModal()}
+function highlight(){
+ const titles=[...document.querySelectorAll('h2')];
+ const active=titles.filter(h=>h.getBoundingClientRect().top<innerHeight*.32).pop()||titles[0];
+ document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('current',a.hash==='#'+active.id));
+}
+addEventListener('scroll',highlight,{passive:true});highlight();
+</script>
+</html>

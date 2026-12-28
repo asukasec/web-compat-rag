@@ -1,0 +1,1622 @@
+[
+  {
+    "id": "T001",
+    "group": "单轮",
+    "session": "case-1",
+    "question": "桌面 Firefox 从哪个版本开始支持 Web API CanvasRenderingContext2D.arcTo？",
+    "page": "web/api/canvasrenderingcontext2d/arcto",
+    "status": "supported",
+    "version": "1.5",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/canvasrenderingcontext2d/arcto/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/CanvasRenderingContext2D.json#/api/CanvasRenderingContext2D/arcTo/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "T002",
+    "group": "单轮",
+    "session": "case-2",
+    "question": "桌面 Chrome 从哪个版本开始支持 Web API RTCStatsReport.type_candidate-pair.lastPacketReceivedTimestamp？",
+    "page": "web/api/rtcicecandidatepairstats/lastpacketreceivedtimestamp",
+    "status": "supported",
+    "version": "109",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/rtcicecandidatepairstats/lastpacketreceivedtimestamp/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/RTCStatsReport.json#/api/RTCStatsReport/type_candidate-pair/lastPacketReceivedTimestamp/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "T003",
+    "group": "单轮",
+    "session": "case-3",
+    "question": "桌面 Firefox 从哪个版本开始支持 Web API OffscreenCanvasRenderingContext2D.shadowOffsetY？",
+    "page": "web/api/canvasrenderingcontext2d/shadowoffsety",
+    "status": "supported",
+    "version": "105",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/canvasrenderingcontext2d/shadowoffsety/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/OffscreenCanvasRenderingContext2D.json#/api/OffscreenCanvasRenderingContext2D/shadowOffsetY/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "T004",
+    "group": "单轮",
+    "session": "case-4",
+    "question": "桌面 Safari 从哪个版本开始支持 Web API History.forward？",
+    "page": "web/api/history/forward",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/history/forward/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/History.json#/api/History/forward/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T005",
+    "group": "单轮",
+    "session": "case-5",
+    "question": "桌面 Chrome 从哪个版本开始支持 Web API WebGLRenderingContext.deleteProgram？",
+    "page": "web/api/webglrenderingcontext/deleteprogram",
+    "status": "supported",
+    "version": "9",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/webglrenderingcontext/deleteprogram/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/WebGLRenderingContext.json#/api/WebGLRenderingContext/deleteProgram/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "T006",
+    "group": "单轮",
+    "session": "case-6",
+    "question": "桌面 Safari 从哪个版本开始支持 Web API Element.removeAttributeNode？",
+    "page": "web/api/element/removeattributenode",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/element/removeattributenode/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/Element.json#/api/Element/removeAttributeNode/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T007",
+    "group": "单轮",
+    "session": "case-7",
+    "question": "桌面 Safari 从哪个版本开始支持 Web API Element.attachShadow.options_delegatesFocus_parameter？",
+    "page": "web/api/element/attachshadow",
+    "status": "supported",
+    "version": "13.1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/element/attachshadow/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/Element.json#/api/Element/attachShadow/options_delegatesFocus_parameter/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T008",
+    "group": "单轮",
+    "session": "case-8",
+    "question": "桌面 Firefox 从哪个版本开始支持 Web API Window？",
+    "page": "web/api/window",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/window/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/Window.json#/api/Window/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "T009",
+    "group": "单轮",
+    "session": "case-9",
+    "question": "桌面 Safari 从哪个版本开始支持 Web API CustomEvent.detail？",
+    "page": "web/api/customevent/detail",
+    "status": "supported",
+    "version": "5",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/customevent/detail/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/CustomEvent.json#/api/CustomEvent/detail/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T010",
+    "group": "单轮",
+    "session": "case-10",
+    "question": "桌面 Chrome 从哪个版本开始支持 Web API WebGLRenderingContext.activeTexture？",
+    "page": "web/api/webglrenderingcontext/activetexture",
+    "status": "supported",
+    "version": "9",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/webglrenderingcontext/activetexture/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/WebGLRenderingContext.json#/api/WebGLRenderingContext/activeTexture/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "T011",
+    "group": "单轮",
+    "session": "case-11",
+    "question": "桌面 Chrome 从哪个版本开始支持 Web 特性 css.selectors.scope？",
+    "page": "web/css/reference/selectors/_colon_scope",
+    "status": "supported",
+    "version": "27",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/selectors/_colon_scope/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/selectors/scope.json#/css/selectors/scope/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "T012",
+    "group": "单轮",
+    "session": "case-12",
+    "question": "桌面 Firefox 从哪个版本开始支持 CSS 属性 top？",
+    "page": "web/css/reference/properties/top",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/properties/top/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/properties/top.json#/css/properties/top/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "T013",
+    "group": "单轮",
+    "session": "case-13",
+    "question": "桌面 Chrome 从哪个版本开始支持 CSS 属性 pointer-events？",
+    "page": "web/css/reference/properties/pointer-events",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/properties/pointer-events/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/properties/pointer-events.json#/css/properties/pointer-events/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "T014",
+    "group": "单轮",
+    "session": "case-14",
+    "question": "桌面 Safari 从哪个版本开始支持 CSS 属性 border-width？",
+    "page": "web/css/reference/properties/border-width",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/properties/border-width/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/properties/border-width.json#/css/properties/border-width/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T015",
+    "group": "单轮",
+    "session": "case-15",
+    "question": "桌面 Chrome 从哪个版本开始支持 CSS 属性 font-palette？",
+    "page": "web/css/reference/properties/font-palette",
+    "status": "supported",
+    "version": "101",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/properties/font-palette/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/properties/font-palette.json#/css/properties/font-palette/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "T016",
+    "group": "单轮",
+    "session": "case-16",
+    "question": "桌面 Chrome 从哪个版本开始支持 Web 特性 css.selectors.defined？",
+    "page": "web/css/reference/selectors/_colon_defined",
+    "status": "supported",
+    "version": "54",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/selectors/_colon_defined/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/selectors/defined.json#/css/selectors/defined/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "T017",
+    "group": "单轮",
+    "session": "case-17",
+    "question": "桌面 Chrome 从哪个版本开始支持 Web 特性 css.at-rules.media.orientation？",
+    "page": "web/css/reference/at-rules/@media/orientation",
+    "status": "supported",
+    "version": "3",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/at-rules/@media/orientation/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/at-rules/media.json#/css/at-rules/media/orientation/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "T018",
+    "group": "单轮",
+    "session": "case-18",
+    "question": "桌面 Safari 从哪个版本开始支持 Web 特性 css.selectors.picture-in-picture？",
+    "page": "web/css/reference/selectors/_colon_picture-in-picture",
+    "status": "supported",
+    "version": "13.1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/selectors/_colon_picture-in-picture/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/selectors/picture-in-picture.json#/css/selectors/picture-in-picture/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T019",
+    "group": "单轮",
+    "session": "case-19",
+    "question": "桌面 Firefox 从哪个版本开始支持 Web 特性 css.at-rules.counter-style？",
+    "page": "web/css/reference/at-rules/@counter-style",
+    "status": "supported",
+    "version": "33",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/at-rules/@counter-style/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/at-rules/counter-style.json#/css/at-rules/counter-style/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "T020",
+    "group": "单轮",
+    "session": "case-20",
+    "question": "桌面 Safari 从哪个版本开始支持 Web 特性 css.selectors.left？",
+    "page": "web/css/reference/selectors/_colon_left",
+    "status": "supported",
+    "version": "5",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/selectors/_colon_left/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/selectors/left.json#/css/selectors/left/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T021",
+    "group": "单轮",
+    "session": "case-21",
+    "question": "桌面 Chrome 从哪个版本开始支持 HTML 元素 <td>？",
+    "page": "web/html/reference/elements/td",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/elements/td/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/td.json#/html/elements/td/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "T022",
+    "group": "单轮",
+    "session": "case-22",
+    "question": "桌面 Safari 从哪个版本开始支持 Web 特性 html.elements.input.disabled？",
+    "page": "web/html/reference/attributes/disabled",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/attributes/disabled/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/input.json#/html/elements/input/disabled/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T023",
+    "group": "单轮",
+    "session": "case-23",
+    "question": "桌面 Safari 从哪个版本开始支持 Web 特性 html.elements.input.accept？",
+    "page": "web/html/reference/attributes/accept",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/attributes/accept/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/input.json#/html/elements/input/accept/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T024",
+    "group": "单轮",
+    "session": "case-24",
+    "question": "桌面 Firefox 从哪个版本开始支持 Web 特性 html.elements.textarea.form？",
+    "page": "web/html/reference/attributes/form",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/attributes/form/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/textarea.json#/html/elements/textarea/form/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "T025",
+    "group": "单轮",
+    "session": "case-25",
+    "question": "桌面 Chrome 从哪个版本开始支持 Web 特性 html.global_attributes.draggable？",
+    "page": "web/html/reference/global_attributes/draggable",
+    "status": "supported",
+    "version": "4",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/global_attributes/draggable/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/global_attributes.json#/html/global_attributes/draggable/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "T026",
+    "group": "单轮",
+    "session": "case-26",
+    "question": "桌面 Chrome 从哪个版本开始支持 Web 特性 html.elements.a.rel.noreferrer？",
+    "page": "web/html/reference/attributes/rel/noreferrer",
+    "status": "supported",
+    "version": "16",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/attributes/rel/noreferrer/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/a.json#/html/elements/a/rel/noreferrer/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "T027",
+    "group": "单轮",
+    "session": "case-27",
+    "question": "桌面 Safari 从哪个版本开始支持 Web 特性 html.elements.form.rel？",
+    "page": "web/html/reference/attributes/rel",
+    "status": "supported",
+    "version": "15.4",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/attributes/rel/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/form.json#/html/elements/form/rel/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T028",
+    "group": "单轮",
+    "session": "case-28",
+    "question": "桌面 Safari 从哪个版本开始支持 HTML 元素 <title>？",
+    "page": "web/html/reference/elements/title",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/elements/title/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/title.json#/html/elements/title/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T029",
+    "group": "单轮",
+    "session": "case-29",
+    "question": "桌面 Firefox 从哪个版本开始支持 Web 特性 html.elements.script.type.importmap？",
+    "page": "web/html/reference/elements/script/type/importmap",
+    "status": "supported",
+    "version": "108",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/elements/script/type/importmap/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/script.json#/html/elements/script/type/importmap/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "T030",
+    "group": "单轮",
+    "session": "case-30",
+    "question": "桌面 Chrome 从哪个版本开始支持 HTML 元素 <style>？",
+    "page": "web/html/reference/elements/style",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/elements/style/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/style.json#/html/elements/style/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "T031",
+    "group": "单轮",
+    "session": "case-31",
+    "question": "桌面 Safari 从哪个版本开始支持 Web 特性 javascript.operators.yield？",
+    "page": "web/javascript/reference/operators/yield",
+    "status": "supported",
+    "version": "10",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/operators/yield/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/operators/yield.json#/javascript/operators/yield/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T032",
+    "group": "单轮",
+    "session": "case-32",
+    "question": "桌面 Firefox 从哪个版本开始支持 JavaScript 内置特性 Symbol.iterator？",
+    "page": "web/javascript/reference/global_objects/symbol/iterator",
+    "status": "supported",
+    "version": "36",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/symbol/iterator/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Symbol.json#/javascript/builtins/Symbol/iterator/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "T033",
+    "group": "单轮",
+    "session": "case-33",
+    "question": "桌面 Firefox 从哪个版本开始支持 JavaScript 内置特性 parseFloat？",
+    "page": "web/javascript/reference/global_objects/parsefloat",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/parsefloat/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/globals.json#/javascript/builtins/parseFloat/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "T034",
+    "group": "单轮",
+    "session": "case-34",
+    "question": "桌面 Safari 从哪个版本开始支持 JavaScript 内置特性 Atomics.wait？",
+    "page": "web/javascript/reference/global_objects/atomics/wait",
+    "status": "supported",
+    "version": "15.2",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/atomics/wait/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Atomics.json#/javascript/builtins/Atomics/wait/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T035",
+    "group": "单轮",
+    "session": "case-35",
+    "question": "桌面 Chrome 从哪个版本开始支持 JavaScript 内置特性 BigInt64Array.BigInt64Array？",
+    "page": "web/javascript/reference/global_objects/bigint64array/bigint64array",
+    "status": "supported",
+    "version": "67",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/bigint64array/bigint64array/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/BigInt64Array.json#/javascript/builtins/BigInt64Array/BigInt64Array/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "T036",
+    "group": "单轮",
+    "session": "case-36",
+    "question": "桌面 Firefox 从哪个版本开始支持 Web 特性 javascript.operators.exponentiation_assignment？",
+    "page": "web/javascript/reference/operators/exponentiation_assignment",
+    "status": "supported",
+    "version": "52",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/operators/exponentiation_assignment/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/operators/exponentiation_assignment.json#/javascript/operators/exponentiation_assignment/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "T037",
+    "group": "单轮",
+    "session": "case-37",
+    "question": "桌面 Chrome 从哪个版本开始支持 JavaScript 内置特性 Reflect.setPrototypeOf？",
+    "page": "web/javascript/reference/global_objects/reflect/setprototypeof",
+    "status": "supported",
+    "version": "49",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/reflect/setprototypeof/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Reflect.json#/javascript/builtins/Reflect/setPrototypeOf/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "T038",
+    "group": "单轮",
+    "session": "case-38",
+    "question": "桌面 Safari 从哪个版本开始支持 JavaScript 内置特性 Object.isSealed？",
+    "page": "web/javascript/reference/global_objects/object/issealed",
+    "status": "supported",
+    "version": "5.1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/object/issealed/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Object.json#/javascript/builtins/Object/isSealed/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T039",
+    "group": "单轮",
+    "session": "case-39",
+    "question": "桌面 Firefox 从哪个版本开始支持 JavaScript 内置特性 String.blink？",
+    "page": "web/javascript/reference/global_objects/string/blink",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/string/blink/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/String.json#/javascript/builtins/String/blink/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "T040",
+    "group": "单轮",
+    "session": "case-40",
+    "question": "桌面 Safari 从哪个版本开始支持 Web 特性 javascript.classes.constructor？",
+    "page": "web/javascript/reference/classes/constructor",
+    "status": "supported",
+    "version": "9",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/classes/constructor/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/classes.json#/javascript/classes/constructor/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T041",
+    "group": "多轮",
+    "session": "episode-1",
+    "question": "我们还在用 Safari 7。Web API PerformanceTiming.loadEventEnd 已经能用了吗？",
+    "page": "web/api/performancetiming/loadeventend",
+    "status": "unsupported",
+    "version": "8",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/performancetiming/loadeventend/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/PerformanceTiming.json#/api/PerformanceTiming/loadEventEnd/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T042",
+    "group": "多轮",
+    "session": "episode-1",
+    "question": "最低得升到哪个版本？",
+    "page": "web/api/performancetiming/loadeventend",
+    "status": "supported",
+    "version": "8",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/performancetiming/loadeventend/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/PerformanceTiming.json#/api/PerformanceTiming/loadEventEnd/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T043",
+    "group": "多轮",
+    "session": "episode-1",
+    "question": "换成火狐呢？",
+    "page": "web/api/performancetiming/loadeventend",
+    "status": "supported",
+    "version": "7",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/performancetiming/loadeventend/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/PerformanceTiming.json#/api/PerformanceTiming/loadEventEnd/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "T044",
+    "group": "多轮",
+    "session": "episode-1",
+    "question": "改查Web API HTMLMediaElement.currentSrc，还是刚才那个浏览器。",
+    "page": "web/api/htmlmediaelement/currentsrc",
+    "status": "supported",
+    "version": "3.5",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/htmlmediaelement/currentsrc/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/HTMLMediaElement.json#/api/HTMLMediaElement/currentSrc/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "T045",
+    "group": "多轮",
+    "session": "episode-2",
+    "question": "我们还在用 Safari 1。Web 特性 javascript.statements.do_while 已经能用了吗？",
+    "page": "web/javascript/reference/statements/do...while",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/statements/do...while/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/statements.json#/javascript/statements/do_while/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T046",
+    "group": "多轮",
+    "session": "episode-2",
+    "question": "老版本不行的话，起步要哪版？",
+    "page": "web/javascript/reference/statements/do...while",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/statements/do...while/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/statements.json#/javascript/statements/do_while/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T047",
+    "group": "多轮",
+    "session": "episode-2",
+    "question": "同事用 Firefox，也帮我看下。",
+    "page": "web/javascript/reference/statements/do...while",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/statements/do...while/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/statements.json#/javascript/statements/do_while/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "T048",
+    "group": "多轮",
+    "session": "episode-2",
+    "question": "改查JavaScript 内置特性 Date.getUTCSeconds，还是刚才那个浏览器。",
+    "page": "web/javascript/reference/global_objects/date/getutcseconds",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/date/getutcseconds/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Date.json#/javascript/builtins/Date/getUTCSeconds/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "T049",
+    "group": "多轮",
+    "session": "episode-3",
+    "question": "我们还在用 Safari 9。Web 特性 javascript.statements.class 已经能用了吗？",
+    "page": "web/javascript/reference/statements/class",
+    "status": "unsupported",
+    "version": "10.1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/statements/class/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/statements.json#/javascript/statements/class/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T050",
+    "group": "多轮",
+    "session": "episode-3",
+    "question": "最低得升到哪个版本？",
+    "page": "web/javascript/reference/statements/class",
+    "status": "supported",
+    "version": "10.1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/statements/class/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/statements.json#/javascript/statements/class/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T051",
+    "group": "多轮",
+    "session": "episode-3",
+    "question": "换成火狐呢？",
+    "page": "web/javascript/reference/statements/class",
+    "status": "supported",
+    "version": "45",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/statements/class/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/statements.json#/javascript/statements/class/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "T052",
+    "group": "多轮",
+    "session": "episode-3",
+    "question": "改查Web API XMLHttpRequest.response，还是刚才那个浏览器。",
+    "page": "web/api/xmlhttprequest/response",
+    "status": "supported",
+    "version": "6",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/xmlhttprequest/response/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/XMLHttpRequest.json#/api/XMLHttpRequest/response/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "T053",
+    "group": "多轮",
+    "session": "episode-4",
+    "question": "我们还在用 Safari 1。Web 特性 javascript.operators.object_initializer 已经能用了吗？",
+    "page": "web/javascript/reference/operators/object_initializer",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/operators/object_initializer/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/operators/object_initializer.json#/javascript/operators/object_initializer/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T054",
+    "group": "多轮",
+    "session": "episode-4",
+    "question": "老版本不行的话，起步要哪版？",
+    "page": "web/javascript/reference/operators/object_initializer",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/operators/object_initializer/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/operators/object_initializer.json#/javascript/operators/object_initializer/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T055",
+    "group": "多轮",
+    "session": "episode-4",
+    "question": "同事用 Firefox，也帮我看下。",
+    "page": "web/javascript/reference/operators/object_initializer",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/operators/object_initializer/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/operators/object_initializer.json#/javascript/operators/object_initializer/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "T056",
+    "group": "多轮",
+    "session": "episode-4",
+    "question": "改查Web API DOMPoint.z，还是刚才那个浏览器。",
+    "page": "web/api/dompoint/z",
+    "status": "supported",
+    "version": "31",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/dompoint/z/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/DOMPoint.json#/api/DOMPoint/z/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "T057",
+    "group": "多轮",
+    "session": "episode-5",
+    "question": "我们还在用 Safari 14。Web API WebGL2RenderingContext.getTexParameter 已经能用了吗？",
+    "page": "web/api/webglrenderingcontext/gettexparameter",
+    "status": "unsupported",
+    "version": "15",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/webglrenderingcontext/gettexparameter/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/WebGL2RenderingContext.json#/api/WebGL2RenderingContext/getTexParameter/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T058",
+    "group": "多轮",
+    "session": "episode-5",
+    "question": "最低得升到哪个版本？",
+    "page": "web/api/webglrenderingcontext/gettexparameter",
+    "status": "supported",
+    "version": "15",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/webglrenderingcontext/gettexparameter/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/WebGL2RenderingContext.json#/api/WebGL2RenderingContext/getTexParameter/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T059",
+    "group": "多轮",
+    "session": "episode-5",
+    "question": "换成火狐呢？",
+    "page": "web/api/webglrenderingcontext/gettexparameter",
+    "status": "supported",
+    "version": "51",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/webglrenderingcontext/gettexparameter/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/WebGL2RenderingContext.json#/api/WebGL2RenderingContext/getTexParameter/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "T060",
+    "group": "多轮",
+    "session": "episode-5",
+    "question": "改查JavaScript 内置特性 RegExp.@@match，还是刚才那个浏览器。",
+    "page": "web/javascript/reference/global_objects/regexp/symbol.match",
+    "status": "supported",
+    "version": "49",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/regexp/symbol.match/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/RegExp.json#/javascript/builtins/RegExp/@@match/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "T061",
+    "group": "多轮",
+    "session": "episode-6",
+    "question": "我们还在用 Safari 2。Web API HTMLTableCellElement.abbr 已经能用了吗？",
+    "page": "web/api/htmltablecellelement/abbr",
+    "status": "unsupported",
+    "version": "3",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/htmltablecellelement/abbr/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/HTMLTableCellElement.json#/api/HTMLTableCellElement/abbr/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T062",
+    "group": "多轮",
+    "session": "episode-6",
+    "question": "老版本不行的话，起步要哪版？",
+    "page": "web/api/htmltablecellelement/abbr",
+    "status": "supported",
+    "version": "3",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/htmltablecellelement/abbr/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/HTMLTableCellElement.json#/api/HTMLTableCellElement/abbr/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T063",
+    "group": "多轮",
+    "session": "episode-6",
+    "question": "同事用 Firefox，也帮我看下。",
+    "page": "web/api/htmltablecellelement/abbr",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/htmltablecellelement/abbr/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/HTMLTableCellElement.json#/api/HTMLTableCellElement/abbr/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "T064",
+    "group": "多轮",
+    "session": "episode-6",
+    "question": "改查JavaScript 内置特性 Intl，还是刚才那个浏览器。",
+    "page": "web/javascript/reference/global_objects/intl",
+    "status": "supported",
+    "version": "29",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/intl/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Intl.json#/javascript/builtins/Intl/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "T065",
+    "group": "多轮",
+    "session": "episode-7",
+    "question": "我们还在用 Safari 10。Web API FetchEvent 已经能用了吗？",
+    "page": "web/api/fetchevent",
+    "status": "unsupported",
+    "version": "11.1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/fetchevent/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/FetchEvent.json#/api/FetchEvent/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T066",
+    "group": "多轮",
+    "session": "episode-7",
+    "question": "最低得升到哪个版本？",
+    "page": "web/api/fetchevent",
+    "status": "supported",
+    "version": "11.1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/fetchevent/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/FetchEvent.json#/api/FetchEvent/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T067",
+    "group": "多轮",
+    "session": "episode-7",
+    "question": "换成火狐呢？",
+    "page": "web/api/fetchevent",
+    "status": "supported",
+    "version": "44",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/fetchevent/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/FetchEvent.json#/api/FetchEvent/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "T068",
+    "group": "多轮",
+    "session": "episode-7",
+    "question": "改查JavaScript 内置特性 Symbol.toPrimitive，还是刚才那个浏览器。",
+    "page": "web/javascript/reference/global_objects/symbol/toprimitive",
+    "status": "supported",
+    "version": "44",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/global_objects/symbol/toprimitive/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/builtins/Symbol.json#/javascript/builtins/Symbol/toPrimitive/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "T069",
+    "group": "多轮",
+    "session": "episode-8",
+    "question": "我们还在用 Safari 3。Web API CSSKeyframeRule.keyText 已经能用了吗？",
+    "page": "web/api/csskeyframerule/keytext",
+    "status": "unsupported",
+    "version": "4",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/csskeyframerule/keytext/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/CSSKeyframeRule.json#/api/CSSKeyframeRule/keyText/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T070",
+    "group": "多轮",
+    "session": "episode-8",
+    "question": "老版本不行的话，起步要哪版？",
+    "page": "web/api/csskeyframerule/keytext",
+    "status": "supported",
+    "version": "4",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/csskeyframerule/keytext/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/CSSKeyframeRule.json#/api/CSSKeyframeRule/keyText/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T071",
+    "group": "多轮",
+    "session": "episode-8",
+    "question": "同事用 Firefox，也帮我看下。",
+    "page": "web/api/csskeyframerule/keytext",
+    "status": "supported",
+    "version": "5",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/csskeyframerule/keytext/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/CSSKeyframeRule.json#/api/CSSKeyframeRule/keyText/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "T072",
+    "group": "多轮",
+    "session": "episode-8",
+    "question": "改查Web 特性 javascript.operators.spread.spread_in_function_calls，还是刚才那个浏览器。",
+    "page": "web/javascript/reference/operators/spread_syntax",
+    "status": "supported",
+    "version": "27",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/javascript/reference/operators/spread_syntax/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/javascript/operators/spread.json#/javascript/operators/spread/spread_in_function_calls/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "T073",
+    "group": "多轮",
+    "session": "episode-9",
+    "question": "我们还在用 Safari 1。Web 特性 css.selectors.class 已经能用了吗？",
+    "page": "web/css/reference/selectors/class_selectors",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/selectors/class_selectors/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/selectors/class.json#/css/selectors/class/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T074",
+    "group": "多轮",
+    "session": "episode-9",
+    "question": "最低得升到哪个版本？",
+    "page": "web/css/reference/selectors/class_selectors",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/selectors/class_selectors/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/selectors/class.json#/css/selectors/class/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T075",
+    "group": "多轮",
+    "session": "episode-9",
+    "question": "换成火狐呢？",
+    "page": "web/css/reference/selectors/class_selectors",
+    "status": "supported",
+    "version": "1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/selectors/class_selectors/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/selectors/class.json#/css/selectors/class/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "T076",
+    "group": "多轮",
+    "session": "episode-9",
+    "question": "改查Web API TrustedScriptURL.toString，还是刚才那个浏览器。",
+    "page": "web/api/trustedscripturl/tostring",
+    "status": "supported",
+    "version": "148",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/trustedscripturl/tostring/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/TrustedScriptURL.json#/api/TrustedScriptURL/toString/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "T077",
+    "group": "多轮",
+    "session": "episode-10",
+    "question": "我们还在用 Safari 14。Web API WebGL2RenderingContext.texImage2D 已经能用了吗？",
+    "page": "web/api/webglrenderingcontext/teximage2d",
+    "status": "unsupported",
+    "version": "15",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/webglrenderingcontext/teximage2d/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/WebGL2RenderingContext.json#/api/WebGL2RenderingContext/texImage2D/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T078",
+    "group": "多轮",
+    "session": "episode-10",
+    "question": "老版本不行的话，起步要哪版？",
+    "page": "web/api/webglrenderingcontext/teximage2d",
+    "status": "supported",
+    "version": "15",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/webglrenderingcontext/teximage2d/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/WebGL2RenderingContext.json#/api/WebGL2RenderingContext/texImage2D/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T079",
+    "group": "多轮",
+    "session": "episode-10",
+    "question": "同事用 Firefox，也帮我看下。",
+    "page": "web/api/webglrenderingcontext/teximage2d",
+    "status": "supported",
+    "version": "51",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/webglrenderingcontext/teximage2d/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/WebGL2RenderingContext.json#/api/WebGL2RenderingContext/texImage2D/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "T080",
+    "group": "多轮",
+    "session": "episode-10",
+    "question": "改查Web API Window.visualViewport，还是刚才那个浏览器。",
+    "page": "web/api/window/visualviewport",
+    "status": "supported",
+    "version": "91",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/window/visualviewport/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/Window.json#/api/Window/visualViewport/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "T081",
+    "group": "边界与条件",
+    "session": "case-81",
+    "question": "只部署在 Safari 14，Web API WebGL2RenderingContext.uniformMatrix4fv 可以直接用吗？",
+    "page": "web/api/webglrenderingcontext/uniformmatrix",
+    "status": "unsupported",
+    "version": "15",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/webglrenderingcontext/uniformmatrix/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/WebGL2RenderingContext.json#/api/WebGL2RenderingContext/uniformMatrix4fv/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T082",
+    "group": "边界与条件",
+    "session": "case-82",
+    "question": "只部署在 Safari 15，Web API WebGL2RenderingContext.uniformMatrix4fv 可以直接用吗？",
+    "page": "web/api/webglrenderingcontext/uniformmatrix",
+    "status": "supported",
+    "version": "15",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/webglrenderingcontext/uniformmatrix/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/WebGL2RenderingContext.json#/api/WebGL2RenderingContext/uniformMatrix4fv/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T083",
+    "group": "边界与条件",
+    "session": "case-83",
+    "question": "只部署在 Safari 12.0，CSS 属性 border-inline-end-style 可以直接用吗？",
+    "page": "web/css/reference/properties/border-inline-end-style",
+    "status": "unsupported",
+    "version": "12.1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/properties/border-inline-end-style/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/properties/border-inline-end-style.json#/css/properties/border-inline-end-style/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T084",
+    "group": "边界与条件",
+    "session": "case-84",
+    "question": "只部署在 Safari 12.1，CSS 属性 border-inline-end-style 可以直接用吗？",
+    "page": "web/css/reference/properties/border-inline-end-style",
+    "status": "supported",
+    "version": "12.1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/properties/border-inline-end-style/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/properties/border-inline-end-style.json#/css/properties/border-inline-end-style/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T085",
+    "group": "边界与条件",
+    "session": "case-85",
+    "question": "只部署在 Safari 11.0，Web API PaymentAddress.city 可以直接用吗？",
+    "page": "web/api/paymentaddress/city",
+    "status": "unsupported",
+    "version": "11.1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/paymentaddress/city/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/PaymentAddress.json#/api/PaymentAddress/city/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T086",
+    "group": "边界与条件",
+    "session": "case-86",
+    "question": "只部署在 Safari 11.1，Web API PaymentAddress.city 可以直接用吗？",
+    "page": "web/api/paymentaddress/city",
+    "status": "supported",
+    "version": "11.1",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/paymentaddress/city/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/PaymentAddress.json#/api/PaymentAddress/city/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T087",
+    "group": "边界与条件",
+    "session": "case-87",
+    "question": "只部署在 Safari 7，Web API IDBCursor.direction 可以直接用吗？",
+    "page": "web/api/idbcursor/direction",
+    "status": "unsupported",
+    "version": "8",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/idbcursor/direction/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/IDBCursor.json#/api/IDBCursor/direction/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T088",
+    "group": "边界与条件",
+    "session": "case-88",
+    "question": "只部署在 Safari 8，Web API IDBCursor.direction 可以直接用吗？",
+    "page": "web/api/idbcursor/direction",
+    "status": "supported",
+    "version": "8",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/idbcursor/direction/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/IDBCursor.json#/api/IDBCursor/direction/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T089",
+    "group": "边界与条件",
+    "session": "case-89",
+    "question": "只部署在 Chrome 56，CSS 属性 grid-auto-flow 可以直接用吗？",
+    "page": "web/css/reference/properties/grid-auto-flow",
+    "status": "unsupported",
+    "version": "57",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/properties/grid-auto-flow/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/properties/grid-auto-flow.json#/css/properties/grid-auto-flow/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "T090",
+    "group": "边界与条件",
+    "session": "case-90",
+    "question": "只部署在 Chrome 57，CSS 属性 grid-auto-flow 可以直接用吗？",
+    "page": "web/css/reference/properties/grid-auto-flow",
+    "status": "supported",
+    "version": "57",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/properties/grid-auto-flow/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/properties/grid-auto-flow.json#/css/properties/grid-auto-flow/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "T091",
+    "group": "边界与条件",
+    "session": "case-91",
+    "question": "只部署在 Chrome 66，Web API Accelerometer.x 可以直接用吗？",
+    "page": "web/api/accelerometer/x",
+    "status": "unsupported",
+    "version": "67",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/accelerometer/x/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/Accelerometer.json#/api/Accelerometer/x/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "T092",
+    "group": "边界与条件",
+    "session": "case-92",
+    "question": "只部署在 Chrome 67，Web API Accelerometer.x 可以直接用吗？",
+    "page": "web/api/accelerometer/x",
+    "status": "supported",
+    "version": "67",
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/accelerometer/x/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/Accelerometer.json#/api/Accelerometer/x/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "T093",
+    "group": "边界与条件",
+    "session": "case-93",
+    "question": "如果什么开关都不动，Chrome 最早哪一版可以用HTML 元素 <bdo>？",
+    "page": "web/html/reference/elements/bdo",
+    "status": "unknown",
+    "version": null,
+    "condition": "上界",
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/elements/bdo/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/bdo.json#/html/elements/bdo/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "T094",
+    "group": "边界与条件",
+    "session": "case-94",
+    "question": "如果什么开关都不动，Safari 最早哪一版可以用HTML 元素 <label>？",
+    "page": "web/html/reference/elements/label",
+    "status": "unknown",
+    "version": null,
+    "condition": "上界",
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/html/reference/elements/label/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/html/elements/label.json#/html/elements/label/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T095",
+    "group": "边界与条件",
+    "session": "case-95",
+    "question": "如果什么开关都不动，Chrome 最早哪一版可以用Web API AudioTrack？",
+    "page": "web/api/audiotrack",
+    "status": "unknown",
+    "version": null,
+    "condition": "开关",
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/audiotrack/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/AudioTrack.json#/api/AudioTrack/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "T096",
+    "group": "边界与条件",
+    "session": "case-96",
+    "question": "如果什么开关都不动，Safari 最早哪一版可以用Web API IdleDeadline.timeRemaining？",
+    "page": "web/api/idledeadline/timeremaining",
+    "status": "unknown",
+    "version": null,
+    "condition": "开关",
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/idledeadline/timeremaining/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/IdleDeadline.json#/api/IdleDeadline/timeRemaining/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T097",
+    "group": "边界与条件",
+    "session": "case-97",
+    "question": "如果什么开关都不动，Safari 最早哪一版可以用CSS 属性 mask-mode？",
+    "page": "web/css/reference/properties/mask-mode",
+    "status": "unknown",
+    "version": null,
+    "condition": "部分",
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/css/reference/properties/mask-mode/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/css/properties/mask-mode.json#/css/properties/mask-mode/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T098",
+    "group": "边界与条件",
+    "session": "case-98",
+    "question": "如果什么开关都不动，Safari 最早哪一版可以用Web API KeyboardEvent.isComposing？",
+    "page": "web/api/keyboardevent/iscomposing",
+    "status": "unknown",
+    "version": null,
+    "condition": "部分",
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/keyboardevent/iscomposing/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/KeyboardEvent.json#/api/KeyboardEvent/isComposing/__compat/support/safari"
+    ]
+  },
+  {
+    "id": "T099",
+    "group": "边界与条件",
+    "session": "case-99",
+    "question": "如果什么开关都不动，Chrome 最早哪一版可以用Web API Navigator.taintEnabled？",
+    "page": "web/api/navigator/taintenabled",
+    "status": "unsupported",
+    "version": null,
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/navigator/taintenabled/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/Navigator.json#/api/Navigator/taintEnabled/__compat/support/chrome"
+    ]
+  },
+  {
+    "id": "T100",
+    "group": "边界与条件",
+    "session": "case-100",
+    "question": "如果什么开关都不动，Firefox 最早哪一版可以用Web API PaintRenderingContext2D.isPointInStroke？",
+    "page": "web/api/canvasrenderingcontext2d/ispointinstroke",
+    "status": "unsupported",
+    "version": null,
+    "condition": null,
+    "citations": [
+      "https://github.com/mdn/translated-content/blob/5aa44e5cb2dd8f50315c23eedb978693dc21b9e4/files/zh-cn/web/api/canvasrenderingcontext2d/ispointinstroke/index.md",
+      "https://github.com/mdn/browser-compat-data/blob/v8.1.11/api/PaintRenderingContext2D.json#/api/PaintRenderingContext2D/isPointInStroke/__compat/support/firefox"
+    ]
+  },
+  {
+    "id": "T101",
+    "group": "缺证与范围",
+    "session": "case-101",
+    "question": "我上次聊的那个功能，最低要求多少？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "T102",
+    "group": "缺证与范围",
+    "session": "case-102",
+    "question": "Firefox 得升到哪版才行？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "T103",
+    "group": "缺证与范围",
+    "session": "case-103",
+    "question": "官网只写了一个方法名，Safari 支持 .open() 吗？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "T104",
+    "group": "缺证与范围",
+    "session": "case-104",
+    "question": "Chrome 能不能用我自己封装的 FancyGrid.draw？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "T105",
+    "group": "缺证与范围",
+    "session": "case-105",
+    "question": "浏览器里的选择器最低从哪版开始有？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "T106",
+    "group": "缺证与范围",
+    "session": "case-106",
+    "question": "Safari 支持 :made-up-feature() 吗？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "T107",
+    "group": "缺证与范围",
+    "session": "case-107",
+    "question": "桌面 Chrome 里 AcmeCanvas.paint 从哪版开始？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "T108",
+    "group": "缺证与范围",
+    "session": "case-108",
+    "question": "谷歌浏览器支持 css.properties.future-paint-mode 吗？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "T109",
+    "group": "缺证与范围",
+    "session": "case-109",
+    "question": "Opera 桌面可以使用 <textarea> 吗？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "T110",
+    "group": "缺证与范围",
+    "session": "case-110",
+    "question": "安卓的火狐能否用 Array.isArray？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "T111",
+    "group": "缺证与范围",
+    "session": "case-111",
+    "question": "手机 Safari 的 <input> 能直接用吗？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "T112",
+    "group": "缺证与范围",
+    "session": "case-112",
+    "question": "Edge 的桌面版本什么时候加的 JSON.stringify？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "T113",
+    "group": "缺证与范围",
+    "session": "case-113",
+    "question": "iPhone 上的 Safari 支持 WebSocket 吗？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "T114",
+    "group": "缺证与范围",
+    "session": "case-114",
+    "question": "WebView 可以用 Array.from 吗？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "T115",
+    "group": "缺证与范围",
+    "session": "case-115",
+    "question": "Firefox 夜间版会支持 <dialog> 吗？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "T116",
+    "group": "缺证与范围",
+    "session": "case-116",
+    "question": "Chrome 最新版本对 <details> 的支持怎么样？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "T117",
+    "group": "缺证与范围",
+    "session": "case-117",
+    "question": "Safari 15.x 能直接使用 Uint8Array 吗？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "T118",
+    "group": "缺证与范围",
+    "session": "case-118",
+    "question": "桌面 Safari 和 Chrome 都从哪一版支持 Map？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "T119",
+    "group": "缺证与范围",
+    "session": "case-119",
+    "question": "Firefox 60 或 72，具体哪一版能用 Proxy？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  },
+  {
+    "id": "T120",
+    "group": "缺证与范围",
+    "session": "case-120",
+    "question": "Safari 上说的那个事件，能不能用？",
+    "page": null,
+    "status": "unknown",
+    "version": null,
+    "condition": null,
+    "citations": []
+  }
+]

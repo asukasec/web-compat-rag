@@ -1,4 +1,4 @@
-"""Replay independent development conversations against dense single-turn and evidence-checked RAG."""
+"""Replay independent conversations against dense single-turn and evidence-checked RAG."""
 
 import hashlib
 import json
@@ -88,7 +88,15 @@ def metrics(items):
             )
             for c, a in rows
         )
+        # A definite status or numeric minimum requires the matching fact and both source IDs.
+        unsupported_claims = sum(
+            (a["status"] in ("supported", "unsupported") or a["version_added"] is not None)
+            and (not c["citations"] or a["status"] != c["status"] or
+                 (a["version_added"] is not None and not same_version(a["version_added"], c["version"])) or
+                 set(c["citations"]) != set(a["citations"]))
+            for c, a in rows)
         groups["诊断"] = {
+            "unsupported_status_or_version": unsupported_claims,
             "unsupported_version_assertions": ungrounded,
             "all_turns": len(rows),
             "missing_refused": sum(
@@ -110,10 +118,11 @@ def main():
     parser.add_argument(
         "--output", type=Path, default=Path("reports/dialogue-dev.json")
     )
+    parser.add_argument("--suite", type=Path, default=SUITE)
     args = parser.parse_args()
     if args.batch_size < 1:
         parser.error("--batch-size must be positive")
-    cases = json.loads(SUITE.read_bytes())
+    cases = json.loads(args.suite.read_bytes())
     items = [{"case": c} for c in cases]
     engine = Baseline(args.index, args.encoder, args.model, args.device)
     dialogue = Dialogue(engine)
@@ -150,7 +159,7 @@ def main():
     json_file(
         args.output,
         {
-            "suite_sha256": hashlib.sha256(SUITE.read_bytes()).hexdigest(),
+            "suite_sha256": hashlib.sha256(args.suite.read_bytes()).hexdigest(),
             "encoder": args.encoder.name,
             "model": args.model.name,
             "index": str(args.index),
